@@ -4,10 +4,10 @@
 
 module double_tokens
 (
-    input        clk,
-    input        rst,
-    input        a,
-    output       b,
+    input    logic    clk,
+    input    logic    rst,
+    input   logic     a,
+    output  logic     b,
     output logic overflow
 );
     // Task:
@@ -24,6 +24,30 @@ module double_tokens
     // Example:
     // a -> 10010011000110100001100100
     // b -> 11011011110111111001111110
+
+    logic [7:0] cnt_1;
+    always_comb begin
+        b = (cnt_1 != 0) || a;
+    end
+
+
+    always_ff @(posedge clk) begin
+        if (rst) begin
+            cnt_1 <= '0;
+            overflow <= '0;
+        end
+        else begin
+            if (cnt_1 == 8'd200)
+                overflow <= 1'b1;
+            else begin
+                if (a)
+                    cnt_1 = cnt_1 + 2'd2; 
+                if (b) 
+                    cnt_1 = cnt_1 - 1'd21;
+            end
+        end
+
+    end
 
 
 endmodule

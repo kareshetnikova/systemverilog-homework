@@ -4,17 +4,17 @@
 
 module gearbox_1_to_2
 # (
-    parameter width = 0
+    parameter width = 8
 )
 (
-    input                    clk,
-    input                    rst,
+    input   logic                 clk,
+    input   logic                 rst,
 
-    input                    up_vld,    // upstream
-    input  [    width - 1:0] up_data,
+    input  logic                  up_vld,    // upstream
+    input logic [    width - 1:0] up_data,
 
-    output                   down_vld,  // downstream
-    output [2 * width - 1:0] down_data
+    output logic                  down_vld,  // downstream
+    output logic [2 * width - 1:0] down_data
 );
     // Task:
     // Implement a module that transforms a stream of data
@@ -26,6 +26,43 @@ module gearbox_1_to_2
     //
     // The module should work properly with reset 'rst'
     // and valid 'vld' signals
+
+    logic cnt_up_vld;
+    always_ff @(posedge clk) begin
+        if (rst) 
+            cnt_up_vld <= 0;
+        
+        else if (up_vld) 
+            cnt_up_vld <= ~cnt_up_vld;
+    end
+
+
+    logic [width - 1:0] up_data_reg;
+    always_ff @(posedge clk) begin
+        if (rst) 
+            up_data_reg <= '0;
+        
+        else if (up_vld) 
+            up_data_reg <= up_data;  
+    end
+
+
+    always_ff @(posedge clk) begin
+        if (rst) begin
+           down_data <= '0;
+           down_vld <= 1'b0;
+        end
+
+        else if (up_vld && cnt_up_vld) begin
+            down_data <= {up_data_reg, up_data};
+            down_vld <= 1'b1;
+        end
+
+        else begin
+            down_data <= '0;
+            down_vld <= 1'b0;
+        end
+    end
 
 
 endmodule
