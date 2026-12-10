@@ -1,0 +1,223 @@
+OpenROAD v2.0-4994-g0d653c681 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0222] Reading LEF file: ./platforms/nangate45/lef/NangateOpenCellLibrary.tech.lef
+[INFO ODB-0223]     Created 22 technology layers
+[INFO ODB-0224]     Created 27 technology vias
+[INFO ODB-0226] Finished LEF file:  ./platforms/nangate45/lef/NangateOpenCellLibrary.tech.lef
+[INFO ODB-0222] Reading LEF file: ./platforms/nangate45/lef/NangateOpenCellLibrary.macro.mod.lef
+[INFO ODB-0225]     Created 135 library cells
+[INFO ODB-0226] Finished LEF file:  ./platforms/nangate45/lef/NangateOpenCellLibrary.macro.mod.lef
+number instances in verilog is 27524
+[WARNING IFP-0028] Core area lower left (1.000, 1.000) snapped to (1.140, 1.400).
+[INFO IFP-0001] Added 220 rows of 1627 sites.
+[INFO RSZ-0026] Removed 2673 buffers.
+Default units for flow
+ time 1ns
+ capacitance 1fF
+ resistance 1kohm
+ voltage 1v
+ current 1mA
+ power 1nW
+ distance 1um
+
+==========================================================================
+floorplan final report_tns
+--------------------------------------------------------------------------
+tns -205.29
+
+==========================================================================
+floorplan final report_wns
+--------------------------------------------------------------------------
+wns -10.81
+
+==========================================================================
+floorplan final report_worst_slack
+--------------------------------------------------------------------------
+worst slack -10.81
+
+==========================================================================
+floorplan final report_checks -path_delay min
+--------------------------------------------------------------------------
+Startpoint: _50996_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _50444_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                  0.00    0.00    0.00 ^ _50996_/CK (DFF_X1)
+                  0.01    0.06    0.06 ^ _50996_/QN (DFF_X1)
+     1    1.97                           _00007_ (net)
+                  0.01    0.00    0.06 ^ _39278_/A2 (NOR3_X1)
+                  0.01    0.01    0.07 v _39278_/ZN (NOR3_X1)
+     1    1.37                           _00298_ (net)
+                  0.01    0.00    0.07 v _50444_/D (DFF_X1)
+                                  0.07   data arrival time
+
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          0.00    0.00   clock reconvergence pessimism
+                                  0.00 ^ _50444_/CK (DFF_X1)
+                          0.00    0.00   library hold time
+                                  0.00   data required time
+-----------------------------------------------------------------------------
+                                  0.00   data required time
+                                 -0.07   data arrival time
+-----------------------------------------------------------------------------
+                                  0.07   slack (MET)
+
+
+
+==========================================================================
+floorplan final report_checks -path_delay max
+--------------------------------------------------------------------------
+Startpoint: read_addr[0] (input port clocked by core_clock)
+Endpoint: _55035_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          1.00    1.00 v input external delay
+                  0.00    0.00    1.00 v read_addr[0] (in)
+  2433 5870.11                           read_addr[0] (net)
+                  0.00    0.00    1.00 v _39327_/A (INV_X1)
+                 13.80   14.51   15.51 ^ _39327_/ZN (INV_X1)
+  2432 6044.46                           _11694_ (net)
+                 13.80    0.00   15.51 ^ _41117_/A1 (NAND2_X1)
+                  1.98   -0.34   15.16 v _41117_/ZN (NAND2_X1)
+     1    1.87                           _13482_ (net)
+                  1.98    0.00   15.16 v _41119_/A1 (NAND3_X1)
+                  0.38    0.29   15.45 ^ _41119_/ZN (NAND3_X1)
+     1    1.93                           _13484_ (net)
+                  0.38    0.00   15.45 ^ _41120_/A2 (NAND3_X1)
+                  0.40    0.04   15.49 v _41120_/ZN (NAND3_X1)
+     1    1.84                           _13485_ (net)
+                  0.40    0.00   15.49 v _41121_/A2 (NAND3_X1)
+                  0.11    0.10   15.59 ^ _41121_/ZN (NAND3_X1)
+     1    1.93                           _13486_ (net)
+                  0.11    0.00   15.59 ^ _41122_/A2 (NAND3_X1)
+                  0.11    0.03   15.62 v _41122_/ZN (NAND3_X1)
+     1    1.84                           _13487_ (net)
+                  0.11    0.00   15.62 v _41123_/A2 (NAND3_X1)
+                  0.04    0.05   15.67 ^ _41123_/ZN (NAND3_X1)
+     1    1.93                           _13488_ (net)
+                  0.04    0.00   15.67 ^ _41124_/A2 (NAND3_X1)
+                  0.03    0.03   15.70 v _41124_/ZN (NAND3_X1)
+     1    1.84                           _13489_ (net)
+                  0.03    0.00   15.70 v _41270_/A1 (NAND2_X1)
+                  0.01    0.02   15.72 ^ _41270_/ZN (NAND2_X1)
+     1    1.96                           _13635_ (net)
+                  0.01    0.00   15.72 ^ _41271_/B1 (AOI21_X1)
+                  0.03    0.02   15.74 v _41271_/ZN (AOI21_X1)
+     1    1.76                           _13636_ (net)
+                  0.03    0.00   15.74 v _41558_/B1 (AOI21_X1)
+                  0.02    0.03   15.77 ^ _41558_/ZN (AOI21_X1)
+     1    1.45                           _04889_ (net)
+                  0.02    0.00   15.77 ^ _55035_/D (DFF_X1)
+                                 15.77   data arrival time
+
+                  0.00    5.00    5.00   clock core_clock (rise edge)
+                          0.00    5.00   clock network delay (ideal)
+                          0.00    5.00   clock reconvergence pessimism
+                                  5.00 ^ _55035_/CK (DFF_X1)
+                         -0.03    4.97   library setup time
+                                  4.97   data required time
+-----------------------------------------------------------------------------
+                                  4.97   data required time
+                                -15.77   data arrival time
+-----------------------------------------------------------------------------
+                                -10.81   slack (VIOLATED)
+
+
+
+==========================================================================
+floorplan final report_checks -unconstrained
+--------------------------------------------------------------------------
+Startpoint: read_addr[0] (input port clocked by core_clock)
+Endpoint: _55035_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          1.00    1.00 v input external delay
+                  0.00    0.00    1.00 v read_addr[0] (in)
+  2433 5870.11                           read_addr[0] (net)
+                  0.00    0.00    1.00 v _39327_/A (INV_X1)
+                 13.80   14.51   15.51 ^ _39327_/ZN (INV_X1)
+  2432 6044.46                           _11694_ (net)
+                 13.80    0.00   15.51 ^ _41117_/A1 (NAND2_X1)
+                  1.98   -0.34   15.16 v _41117_/ZN (NAND2_X1)
+     1    1.87                           _13482_ (net)
+                  1.98    0.00   15.16 v _41119_/A1 (NAND3_X1)
+                  0.38    0.29   15.45 ^ _41119_/ZN (NAND3_X1)
+     1    1.93                           _13484_ (net)
+                  0.38    0.00   15.45 ^ _41120_/A2 (NAND3_X1)
+                  0.40    0.04   15.49 v _41120_/ZN (NAND3_X1)
+     1    1.84                           _13485_ (net)
+                  0.40    0.00   15.49 v _41121_/A2 (NAND3_X1)
+                  0.11    0.10   15.59 ^ _41121_/ZN (NAND3_X1)
+     1    1.93                           _13486_ (net)
+                  0.11    0.00   15.59 ^ _41122_/A2 (NAND3_X1)
+                  0.11    0.03   15.62 v _41122_/ZN (NAND3_X1)
+     1    1.84                           _13487_ (net)
+                  0.11    0.00   15.62 v _41123_/A2 (NAND3_X1)
+                  0.04    0.05   15.67 ^ _41123_/ZN (NAND3_X1)
+     1    1.93                           _13488_ (net)
+                  0.04    0.00   15.67 ^ _41124_/A2 (NAND3_X1)
+                  0.03    0.03   15.70 v _41124_/ZN (NAND3_X1)
+     1    1.84                           _13489_ (net)
+                  0.03    0.00   15.70 v _41270_/A1 (NAND2_X1)
+                  0.01    0.02   15.72 ^ _41270_/ZN (NAND2_X1)
+     1    1.96                           _13635_ (net)
+                  0.01    0.00   15.72 ^ _41271_/B1 (AOI21_X1)
+                  0.03    0.02   15.74 v _41271_/ZN (AOI21_X1)
+     1    1.76                           _13636_ (net)
+                  0.03    0.00   15.74 v _41558_/B1 (AOI21_X1)
+                  0.02    0.03   15.77 ^ _41558_/ZN (AOI21_X1)
+     1    1.45                           _04889_ (net)
+                  0.02    0.00   15.77 ^ _55035_/D (DFF_X1)
+                                 15.77   data arrival time
+
+                  0.00    5.00    5.00   clock core_clock (rise edge)
+                          0.00    5.00   clock network delay (ideal)
+                          0.00    5.00   clock reconvergence pessimism
+                                  5.00 ^ _55035_/CK (DFF_X1)
+                         -0.03    4.97   library setup time
+                                  4.97   data required time
+-----------------------------------------------------------------------------
+                                  4.97   data required time
+                                -15.77   data arrival time
+-----------------------------------------------------------------------------
+                                -10.81   slack (VIOLATED)
+
+
+
+==========================================================================
+floorplan final report_power
+--------------------------------------------------------------------------
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             4.51e-03   2.43e-04   3.87e-04   5.14e-03  38.5%
+Combinational          7.10e-03   7.25e-04   3.80e-04   8.21e-03  61.5%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.16e-02   9.68e-04   7.67e-04   1.33e-02 100.0%
+                          87.0%       7.2%       5.7%
+
+==========================================================================
+floorplan final report_design_area
+--------------------------------------------------------------------------
+Design area 40707 u^2 43% utilization.
+
+Elapsed time: 0:01.98[h:]min:sec. CPU time: user 1.91 sys 0.06 (99%). Peak memory: 184996KB.

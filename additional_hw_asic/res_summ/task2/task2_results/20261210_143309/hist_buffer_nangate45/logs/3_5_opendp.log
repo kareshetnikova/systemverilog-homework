@@ -1,0 +1,346 @@
+OpenROAD v2.0-4994-g0d653c681 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+Placement Analysis
+---------------------------------
+total displacement      26677.9 u
+average displacement        1.0 u
+max displacement           14.6 u
+original HPWL          161396.8 u
+legalized HPWL         185751.3 u
+delta HPWL                   15 %
+
+Detailed placement improvement.
+Importing netlist into detailed improver.
+[INFO DPO-0100] Creating network with 25761 cells, 61 terminals, 30036 edges and 89719 pins.
+[INFO DPO-0109] Network stats: inst 25822, edges 30036, pins 89719
+[INFO DPO-0110] Number of regions is 1
+[INFO DPO-0401] Setting random seed to 1.
+[INFO DPO-0402] Setting maximum displacement 5 1 to 14000 2800 units.
+[INFO DPO-0320] Collected 723 fixed cells (excluded terminal_NI).
+[INFO DPO-0318] Collected 25099 single height cells.
+[INFO DPO-0321] Collected 0 wide cells.
+[INFO DPO-0322] Image (2280, 2800) - (620540, 618800)
+[INFO DPO-0310] Assigned 25099 cells into segments.  Movement in X-direction is 0.000000, movement in Y-direction is 0.000000.
+[INFO DPO-0313] Found 0 cells in wrong regions.
+[INFO DPO-0315] Found 0 row alignment problems.
+[INFO DPO-0314] Found 0 site alignment problems.
+[INFO DPO-0311] Found 0 overlaps between adjacent cells.
+[INFO DPO-0312] Found 0 edge spacing violations and 0 padding violations.
+[INFO DPO-0303] Running algorithm for independent set matching.
+[INFO DPO-0300] Set matching objective is wirelength.
+[INFO DPO-0301] Pass   1 of matching; objective is 3.760212e+08.
+[INFO DPO-0302] End of matching; objective is 3.758483e+08, improvement is 0.05 percent.
+[INFO DPO-0303] Running algorithm for global swaps.
+[INFO DPO-0306] Pass   1 of global swaps; hpwl is 3.667772e+08.
+[INFO DPO-0306] Pass   2 of global swaps; hpwl is 3.646848e+08.
+[INFO DPO-0307] End of global swaps; objective is 3.646848e+08, improvement is 2.97 percent.
+[INFO DPO-0303] Running algorithm for vertical swaps.
+[INFO DPO-0308] Pass   1 of vertical swaps; hpwl is 3.637003e+08.
+[INFO DPO-0309] End of vertical swaps; objective is 3.637003e+08, improvement is 0.27 percent.
+[INFO DPO-0303] Running algorithm for reordering.
+[INFO DPO-0304] Pass   1 of reordering; objective is 3.629528e+08.
+[INFO DPO-0305] End of reordering; objective is 3.629528e+08, improvement is 0.21 percent.
+[INFO DPO-0303] Running algorithm for random improvement.
+[INFO DPO-0324] Random improver is using displacement generator.
+[INFO DPO-0325] Random improver is using hpwl objective.
+[INFO DPO-0326] Random improver cost string is (a).
+[INFO DPO-0332] End of pass, Generator displacement called 501980 times.
+[INFO DPO-0335] Generator displacement, Cumulative attempts 501980, swaps 58323, moves 166054 since last reset.
+[INFO DPO-0333] End of pass, Objective hpwl, Initial cost 3.445078e+08, Scratch cost 3.413519e+08, Incremental cost 3.413519e+08, Mismatch? N
+[INFO DPO-0338] End of pass, Total cost is 3.413519e+08.
+[INFO DPO-0327] Pass   1 of random improver; improvement in cost is 0.92 percent.
+[INFO DPO-0328] End of random improver; improvement is 0.916043 percent.
+[INFO DPO-0380] Cell flipping.
+[INFO DPO-0382] Changed 12539 cell orientations for row compatibility.
+[INFO DPO-0383] Performed 8209 cell flips.
+[INFO DPO-0384] End of flipping; objective is 3.567405e+08, improvement is 0.85 percent.
+[INFO DPO-0313] Found 0 cells in wrong regions.
+[INFO DPO-0315] Found 0 row alignment problems.
+[INFO DPO-0314] Found 0 site alignment problems.
+[INFO DPO-0311] Found 0 overlaps between adjacent cells.
+[INFO DPO-0312] Found 0 edge spacing violations and 0 padding violations.
+Detailed Improvement Results
+------------------------------------------
+Original HPWL           185751.3 u
+Final HPWL              174645.5 u
+Delta HPWL                  -6.0 %
+
+[INFO DPL-0020] Mirrored 499 instances
+[INFO DPL-0021] HPWL before          174645.5 u
+[INFO DPL-0022] HPWL after           174599.3 u
+[INFO DPL-0023] HPWL delta               -0.0 %
+[INFO FLW-0012] Placement violations .
+
+==========================================================================
+detailed place report_tns
+--------------------------------------------------------------------------
+tns 0.00
+
+==========================================================================
+detailed place report_wns
+--------------------------------------------------------------------------
+wns 0.00
+
+==========================================================================
+detailed place report_worst_slack
+--------------------------------------------------------------------------
+worst slack 5.31
+
+==========================================================================
+detailed place report_checks -path_delay min
+--------------------------------------------------------------------------
+Startpoint: _50996_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _50444_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                  0.00    0.00    0.00 ^ _50996_/CK (DFF_X2)
+                  0.01    0.07    0.07 ^ _50996_/QN (DFF_X2)
+     1    3.61                           _00007_ (net)
+                  0.01    0.00    0.07 ^ _39278_/A2 (NOR3_X2)
+                  0.01    0.02    0.09 v _39278_/ZN (NOR3_X2)
+     1    9.07                           _00298_ (net)
+                  0.01    0.00    0.09 v _50444_/D (DFF_X1)
+                                  0.09   data arrival time
+
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          0.00    0.00   clock reconvergence pessimism
+                                  0.00 ^ _50444_/CK (DFF_X1)
+                          0.00    0.00   library hold time
+                                  0.00   data required time
+-----------------------------------------------------------------------------
+                                  0.00   data required time
+                                 -0.09   data arrival time
+-----------------------------------------------------------------------------
+                                  0.09   slack (MET)
+
+
+
+==========================================================================
+detailed place report_checks -path_delay max
+--------------------------------------------------------------------------
+Startpoint: read_addr[2] (input port clocked by core_clock)
+Endpoint: _55046_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          1.60    1.60 v input external delay
+                  0.00    0.00    1.60 v read_addr[2] (in)
+     1   23.98                           read_addr[2] (net)
+                  0.00    0.00    1.60 v input23/A (BUF_X32)
+                  0.01    0.02    1.62 v input23/Z (BUF_X32)
+   609 1556.10                           net23 (net)
+                  0.73    0.60    2.23 v _47153_/A3 (NAND3_X1)
+                  0.11    0.18    2.41 ^ _47153_/ZN (NAND3_X1)
+     1    2.55                           _19507_ (net)
+                  0.11    0.00    2.41 ^ _47154_/A2 (NAND3_X1)
+                  0.07    0.03    2.44 v _47154_/ZN (NAND3_X1)
+     1    1.65                           _19508_ (net)
+                  0.07    0.00    2.44 v _47170_/A1 (NAND3_X1)
+                  0.06    0.05    2.49 ^ _47170_/ZN (NAND3_X1)
+     1    4.78                           _19524_ (net)
+                  0.06    0.00    2.49 ^ _47171_/A2 (NAND3_X2)
+                  0.03    0.04    2.53 v _47171_/ZN (NAND3_X2)
+     1    7.55                           _19525_ (net)
+                  0.03    0.00    2.53 v _47172_/A2 (NAND3_X2)
+                  0.02    0.03    2.56 ^ _47172_/ZN (NAND3_X2)
+     1    7.58                           _19526_ (net)
+                  0.02    0.00    2.56 ^ _47305_/A1 (NAND2_X1)
+                  0.01    0.02    2.58 v _47305_/ZN (NAND2_X1)
+     1    4.45                           _19659_ (net)
+                  0.01    0.00    2.58 v _47306_/B1 (AOI21_X1)
+                  0.03    0.04    2.63 ^ _47306_/ZN (AOI21_X1)
+     1    4.71                           _19660_ (net)
+                  0.03    0.00    2.63 ^ _47569_/B1 (AOI21_X1)
+                  0.01    0.02    2.64 v _47569_/ZN (AOI21_X1)
+     1    1.18                           _04900_ (net)
+                  0.01    0.00    2.64 v _55046_/D (DFF_X2)
+                                  2.64   data arrival time
+
+                  0.00    8.00    8.00   clock core_clock (rise edge)
+                          0.00    8.00   clock network delay (ideal)
+                          0.00    8.00   clock reconvergence pessimism
+                                  8.00 ^ _55046_/CK (DFF_X2)
+                         -0.04    7.96   library setup time
+                                  7.96   data required time
+-----------------------------------------------------------------------------
+                                  7.96   data required time
+                                 -2.64   data arrival time
+-----------------------------------------------------------------------------
+                                  5.31   slack (MET)
+
+
+
+==========================================================================
+detailed place report_checks -unconstrained
+--------------------------------------------------------------------------
+Startpoint: read_addr[2] (input port clocked by core_clock)
+Endpoint: _55046_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          1.60    1.60 v input external delay
+                  0.00    0.00    1.60 v read_addr[2] (in)
+     1   23.98                           read_addr[2] (net)
+                  0.00    0.00    1.60 v input23/A (BUF_X32)
+                  0.01    0.02    1.62 v input23/Z (BUF_X32)
+   609 1556.10                           net23 (net)
+                  0.73    0.60    2.23 v _47153_/A3 (NAND3_X1)
+                  0.11    0.18    2.41 ^ _47153_/ZN (NAND3_X1)
+     1    2.55                           _19507_ (net)
+                  0.11    0.00    2.41 ^ _47154_/A2 (NAND3_X1)
+                  0.07    0.03    2.44 v _47154_/ZN (NAND3_X1)
+     1    1.65                           _19508_ (net)
+                  0.07    0.00    2.44 v _47170_/A1 (NAND3_X1)
+                  0.06    0.05    2.49 ^ _47170_/ZN (NAND3_X1)
+     1    4.78                           _19524_ (net)
+                  0.06    0.00    2.49 ^ _47171_/A2 (NAND3_X2)
+                  0.03    0.04    2.53 v _47171_/ZN (NAND3_X2)
+     1    7.55                           _19525_ (net)
+                  0.03    0.00    2.53 v _47172_/A2 (NAND3_X2)
+                  0.02    0.03    2.56 ^ _47172_/ZN (NAND3_X2)
+     1    7.58                           _19526_ (net)
+                  0.02    0.00    2.56 ^ _47305_/A1 (NAND2_X1)
+                  0.01    0.02    2.58 v _47305_/ZN (NAND2_X1)
+     1    4.45                           _19659_ (net)
+                  0.01    0.00    2.58 v _47306_/B1 (AOI21_X1)
+                  0.03    0.04    2.63 ^ _47306_/ZN (AOI21_X1)
+     1    4.71                           _19660_ (net)
+                  0.03    0.00    2.63 ^ _47569_/B1 (AOI21_X1)
+                  0.01    0.02    2.64 v _47569_/ZN (AOI21_X1)
+     1    1.18                           _04900_ (net)
+                  0.01    0.00    2.64 v _55046_/D (DFF_X2)
+                                  2.64   data arrival time
+
+                  0.00    8.00    8.00   clock core_clock (rise edge)
+                          0.00    8.00   clock network delay (ideal)
+                          0.00    8.00   clock reconvergence pessimism
+                                  8.00 ^ _55046_/CK (DFF_X2)
+                         -0.04    7.96   library setup time
+                                  7.96   data required time
+-----------------------------------------------------------------------------
+                                  7.96   data required time
+                                 -2.64   data arrival time
+-----------------------------------------------------------------------------
+                                  5.31   slack (MET)
+
+
+
+==========================================================================
+detailed place report_check_types -max_slew -max_cap -max_fanout -violators
+--------------------------------------------------------------------------
+
+==========================================================================
+detailed place max_slew_check_slack
+--------------------------------------------------------------------------
+0.0846182331442833
+
+==========================================================================
+detailed place max_slew_check_limit
+--------------------------------------------------------------------------
+0.1985349953174591
+
+==========================================================================
+detailed place max_slew_check_slack_limit
+--------------------------------------------------------------------------
+0.4262
+
+==========================================================================
+detailed place max_fanout_check_slack
+--------------------------------------------------------------------------
+1.0000000150474662e+30
+
+==========================================================================
+detailed place max_fanout_check_limit
+--------------------------------------------------------------------------
+1.0000000150474662e+30
+
+==========================================================================
+detailed place max_capacitance_check_slack
+--------------------------------------------------------------------------
+7.261474609375
+
+==========================================================================
+detailed place max_capacitance_check_limit
+--------------------------------------------------------------------------
+63.32400131225586
+
+==========================================================================
+detailed place max_capacitance_check_slack_limit
+--------------------------------------------------------------------------
+0.1147
+
+==========================================================================
+detailed place max_slew_violation_count
+--------------------------------------------------------------------------
+max slew violation count 0
+
+==========================================================================
+detailed place max_fanout_violation_count
+--------------------------------------------------------------------------
+max fanout violation count 0
+
+==========================================================================
+detailed place max_cap_violation_count
+--------------------------------------------------------------------------
+max cap violation count 0
+
+==========================================================================
+detailed place setup_violation_count
+--------------------------------------------------------------------------
+setup violation count 0
+
+==========================================================================
+detailed place hold_violation_count
+--------------------------------------------------------------------------
+hold violation count 0
+
+==========================================================================
+detailed place critical path delay
+--------------------------------------------------------------------------
+2.6445
+
+==========================================================================
+detailed place critical path slack
+--------------------------------------------------------------------------
+5.3120
+
+==========================================================================
+detailed place slack div critical path delay
+--------------------------------------------------------------------------
+200.869730
+
+==========================================================================
+detailed place report_power
+--------------------------------------------------------------------------
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             2.80e-03   1.38e-04   3.88e-04   3.33e-03  64.1%
+Combinational          7.19e-04   6.17e-04   5.27e-04   1.86e-03  35.9%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  3.52e-03   7.54e-04   9.14e-04   5.19e-03 100.0%
+                          67.9%      14.5%      17.6%
+
+==========================================================================
+detailed place report_design_area
+--------------------------------------------------------------------------
+Design area 44051 u^2 46% utilization.
+
+Elapsed time: 0:07.40[h:]min:sec. CPU time: user 7.27 sys 0.12 (99%). Peak memory: 217604KB.

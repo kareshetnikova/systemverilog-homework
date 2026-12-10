@@ -1,0 +1,7 @@
+Design: alu
+Platform: asap7
+Clock period: 7000 ps
+Frequency: 142.857 MHz
+Core utilization: 35
+Place density: 0.60
+FLOW_VARIANT: task2_20261210_143309_alu_asap7

@@ -1,0 +1,6 @@
+Design: hist_buffer
+Platform: nangate45
+Clock period: 4 ns
+Clock frequency: 250.000 MHz
+FLOW_VARIANT: T4ns_20261210_142842
+РЕЗУЛЬТАТ: SUCCESS

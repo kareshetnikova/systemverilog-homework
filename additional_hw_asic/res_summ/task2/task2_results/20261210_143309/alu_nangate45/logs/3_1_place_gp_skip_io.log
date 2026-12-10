@@ -1,0 +1,76 @@
+OpenROAD v2.0-4994-g0d653c681 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO GPL-0002] DBU: 2000
+[INFO GPL-0003] SiteSize: 380 2800
+[INFO GPL-0004] CoreAreaLxLy: 2280 2800
+[INFO GPL-0005] CoreAreaUxUy: 149340 148400
+[INFO GPL-0006] NumInstances: 1317
+[INFO GPL-0007] NumPlaceInstances: 1213
+[INFO GPL-0008] NumFixedInstances: 104
+[INFO GPL-0009] NumDummyInstances: 0
+[INFO GPL-0010] NumNets: 1504
+[INFO GPL-0011] NumPins: 4340
+[INFO GPL-0012] DieAreaLxLy: 0 0
+[INFO GPL-0013] DieAreaUxUy: 151490 151490
+[INFO GPL-0014] CoreAreaLxLy: 2280 2800
+[INFO GPL-0015] CoreAreaUxUy: 149340 148400
+[INFO GPL-0016] CoreArea: 21411936000
+[INFO GPL-0017] NonPlaceInstsArea: 110656000
+[INFO GPL-0018] PlaceInstsArea: 7410760000
+[INFO GPL-0019] Util(%): 34.79
+[INFO GPL-0020] StdInstsArea: 7410760000
+[INFO GPL-0021] MacroInstsArea: 0
+[INFO GPL-0031] FillerInit: NumGCells: 2154
+[INFO GPL-0032] FillerInit: NumGNets: 1504
+[INFO GPL-0033] FillerInit: NumGPins: 4340
+[INFO GPL-0023] TargetDensity: 0.60
+[INFO GPL-0024] AveragePlaceInstArea: 6109447
+[INFO GPL-0025] IdealBinArea: 10182411
+[INFO GPL-0026] IdealBinCnt: 2102
+[INFO GPL-0027] TotalBinArea: 21411936000
+[INFO GPL-0028] BinCnt: 32 32
+[INFO GPL-0029] BinSize: 4596 4550
+[INFO GPL-0030] NumBins: 1024
+[NesterovSolve] Iter: 1 overflow: 0.992858 HPWL: 1768903
+[NesterovSolve] Iter: 10 overflow: 0.986086 HPWL: 1524983
+[NesterovSolve] Iter: 20 overflow: 0.986086 HPWL: 1520025
+[NesterovSolve] Iter: 30 overflow: 0.986086 HPWL: 1518568
+[NesterovSolve] Iter: 40 overflow: 0.986086 HPWL: 1518578
+[NesterovSolve] Iter: 50 overflow: 0.986086 HPWL: 1518690
+[NesterovSolve] Iter: 60 overflow: 0.986086 HPWL: 1518596
+[NesterovSolve] Iter: 70 overflow: 0.986086 HPWL: 1518925
+[NesterovSolve] Iter: 80 overflow: 0.986086 HPWL: 1519794
+[NesterovSolve] Iter: 90 overflow: 0.986086 HPWL: 1521452
+[NesterovSolve] Iter: 100 overflow: 0.986086 HPWL: 1526004
+[NesterovSolve] Iter: 110 overflow: 0.986086 HPWL: 1537635
+[NesterovSolve] Iter: 120 overflow: 0.986062 HPWL: 1572176
+[NesterovSolve] Iter: 130 overflow: 0.983358 HPWL: 1680601
+[NesterovSolve] Iter: 140 overflow: 0.97595 HPWL: 2015900
+[NesterovSolve] Iter: 150 overflow: 0.963341 HPWL: 2628046
+[NesterovSolve] Iter: 160 overflow: 0.950086 HPWL: 3251114
+[NesterovSolve] Iter: 170 overflow: 0.927042 HPWL: 3994811
+[NesterovSolve] Iter: 180 overflow: 0.906761 HPWL: 4912014
+[NesterovSolve] Iter: 190 overflow: 0.875428 HPWL: 5786288
+[NesterovSolve] Iter: 200 overflow: 0.85467 HPWL: 6537666
+[NesterovSolve] Iter: 210 overflow: 0.817396 HPWL: 7568626
+[NesterovSolve] Iter: 220 overflow: 0.778989 HPWL: 8456579
+[NesterovSolve] Iter: 230 overflow: 0.734724 HPWL: 9529352
+[NesterovSolve] Iter: 240 overflow: 0.694104 HPWL: 10432874
+[NesterovSolve] Iter: 250 overflow: 0.646626 HPWL: 11437986
+[NesterovSolve] Iter: 260 overflow: 0.593537 HPWL: 12343150
+[NesterovSolve] Iter: 270 overflow: 0.541406 HPWL: 13184719
+[NesterovSolve] Iter: 280 overflow: 0.486126 HPWL: 14002432
+[NesterovSolve] Iter: 290 overflow: 0.433693 HPWL: 14836131
+[NesterovSolve] Iter: 300 overflow: 0.380787 HPWL: 15526481
+[NesterovSolve] Iter: 310 overflow: 0.333047 HPWL: 16019754
+[NesterovSolve] Iter: 320 overflow: 0.297515 HPWL: 16329136
+[NesterovSolve] Iter: 330 overflow: 0.263601 HPWL: 16615676
+[NesterovSolve] Iter: 340 overflow: 0.231899 HPWL: 16883418
+[NesterovSolve] Iter: 350 overflow: 0.204647 HPWL: 17092322
+[NesterovSolve] Iter: 360 overflow: 0.176587 HPWL: 17276817
+[NesterovSolve] Iter: 370 overflow: 0.148792 HPWL: 17400074
+[NesterovSolve] Iter: 380 overflow: 0.131965 HPWL: 17530252
+[NesterovSolve] Iter: 390 overflow: 0.113694 HPWL: 17633816
+[NesterovSolve] Finished with Overflow: 0.099699
+Elapsed time: 0:00.38[h:]min:sec. CPU time: user 0.37 sys 0.01 (99%). Peak memory: 95828KB.

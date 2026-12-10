@@ -1,0 +1,17 @@
+{
+	"globalplace__timing__setup__tns": 0.0000,
+	"globalplace__timing__setup__ws": 0.4300,
+	"globalplace__power__internal__total": 0.0001,
+	"globalplace__power__switching__total": 0.0000,
+	"globalplace__power__leakage__total": 0.0000,
+	"globalplace__power__total": 0.0001,
+	"globalplace__design__io": 42,
+	"globalplace__design__instance__count": 1317,
+	"globalplace__design__instance__area": 1880.3540,
+	"globalplace__design__instance__count__stdcell": 1317,
+	"globalplace__design__instance__area__stdcell": 1880.3540,
+	"globalplace__design__instance__count__macros": 0,
+	"globalplace__design__instance__area__macros": 0.0000,
+	"globalplace__design__instance__utilization": 0.3513,
+	"globalplace__design__instance__utilization__stdcell": 0.3513
+}

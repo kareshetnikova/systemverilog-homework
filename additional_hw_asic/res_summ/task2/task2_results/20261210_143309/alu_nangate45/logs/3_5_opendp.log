@@ -1,0 +1,846 @@
+OpenROAD v2.0-4994-g0d653c681 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+Placement Analysis
+---------------------------------
+total displacement       1261.9 u
+average displacement        0.9 u
+max displacement            6.9 u
+original HPWL           11280.6 u
+legalized HPWL          12162.8 u
+delta HPWL                    8 %
+
+Detailed placement improvement.
+Importing netlist into detailed improver.
+[INFO DPO-0100] Creating network with 1377 cells, 42 terminals, 1564 edges and 4483 pins.
+[INFO DPO-0109] Network stats: inst 1419, edges 1564, pins 4483
+[INFO DPO-0110] Number of regions is 1
+[INFO DPO-0401] Setting random seed to 1.
+[INFO DPO-0402] Setting maximum displacement 5 1 to 14000 2800 units.
+[INFO DPO-0320] Collected 146 fixed cells (excluded terminal_NI).
+[INFO DPO-0318] Collected 1273 single height cells.
+[INFO DPO-0321] Collected 0 wide cells.
+[INFO DPO-0322] Image (2280, 2800) - (149340, 148400)
+[INFO DPO-0310] Assigned 1273 cells into segments.  Movement in X-direction is 0.000000, movement in Y-direction is 0.000000.
+[INFO DPO-0313] Found 0 cells in wrong regions.
+[INFO DPO-0315] Found 0 row alignment problems.
+[INFO DPO-0314] Found 0 site alignment problems.
+[INFO DPO-0311] Found 0 overlaps between adjacent cells.
+[INFO DPO-0312] Found 0 edge spacing violations and 0 padding violations.
+[INFO DPO-0303] Running algorithm for independent set matching.
+[INFO DPO-0300] Set matching objective is wirelength.
+[INFO DPO-0301] Pass   1 of matching; objective is 2.453731e+07.
+[INFO DPO-0302] End of matching; objective is 2.447262e+07, improvement is 0.26 percent.
+[INFO DPO-0303] Running algorithm for global swaps.
+[INFO DPO-0306] Pass   1 of global swaps; hpwl is 2.369452e+07.
+[INFO DPO-0306] Pass   2 of global swaps; hpwl is 2.346826e+07.
+[INFO DPO-0307] End of global swaps; objective is 2.346826e+07, improvement is 4.10 percent.
+[INFO DPO-0303] Running algorithm for vertical swaps.
+[INFO DPO-0308] Pass   1 of vertical swaps; hpwl is 2.326998e+07.
+[INFO DPO-0309] End of vertical swaps; objective is 2.326998e+07, improvement is 0.84 percent.
+[INFO DPO-0303] Running algorithm for reordering.
+[INFO DPO-0304] Pass   1 of reordering; objective is 2.305065e+07.
+[INFO DPO-0305] End of reordering; objective is 2.305065e+07, improvement is 0.94 percent.
+[INFO DPO-0303] Running algorithm for random improvement.
+[INFO DPO-0324] Random improver is using displacement generator.
+[INFO DPO-0325] Random improver is using hpwl objective.
+[INFO DPO-0326] Random improver cost string is (a).
+[INFO DPO-0332] End of pass, Generator displacement called 25460 times.
+[INFO DPO-0335] Generator displacement, Cumulative attempts 25460, swaps 3986, moves  6258 since last reset.
+[INFO DPO-0333] End of pass, Objective hpwl, Initial cost 2.305065e+07, Scratch cost 2.253342e+07, Incremental cost 2.253342e+07, Mismatch? N
+[INFO DPO-0338] End of pass, Total cost is 2.253342e+07.
+[INFO DPO-0327] Pass   1 of random improver; improvement in cost is 2.24 percent.
+[INFO DPO-0332] End of pass, Generator displacement called 25460 times.
+[INFO DPO-0335] Generator displacement, Cumulative attempts 50920, swaps 7752, moves 12635 since last reset.
+[INFO DPO-0333] End of pass, Objective hpwl, Initial cost 2.253342e+07, Scratch cost 2.232268e+07, Incremental cost 2.232268e+07, Mismatch? N
+[INFO DPO-0338] End of pass, Total cost is 2.232268e+07.
+[INFO DPO-0327] Pass   2 of random improver; improvement in cost is 0.94 percent.
+[INFO DPO-0328] End of random improver; improvement is 3.158154 percent.
+[INFO DPO-0380] Cell flipping.
+[INFO DPO-0382] Changed 641 cell orientations for row compatibility.
+[INFO DPO-0383] Performed 403 cell flips.
+[INFO DPO-0384] End of flipping; objective is 2.200326e+07, improvement is 1.43 percent.
+[INFO DPO-0313] Found 0 cells in wrong regions.
+[INFO DPO-0315] Found 0 row alignment problems.
+[INFO DPO-0314] Found 0 site alignment problems.
+[INFO DPO-0311] Found 0 overlaps between adjacent cells.
+[INFO DPO-0312] Found 0 edge spacing violations and 0 padding violations.
+Detailed Improvement Results
+------------------------------------------
+Original HPWL            12162.8 u
+Final HPWL               10876.6 u
+Delta HPWL                 -10.6 %
+
+[INFO DPL-0020] Mirrored 83 instances
+[INFO DPL-0021] HPWL before           10876.6 u
+[INFO DPL-0022] HPWL after            10864.6 u
+[INFO DPL-0023] HPWL delta               -0.1 %
+[INFO FLW-0012] Placement violations .
+
+==========================================================================
+detailed place report_tns
+--------------------------------------------------------------------------
+tns 0.00
+
+==========================================================================
+detailed place report_wns
+--------------------------------------------------------------------------
+wns 0.00
+
+==========================================================================
+detailed place report_worst_slack
+--------------------------------------------------------------------------
+worst slack 1.23
+
+==========================================================================
+detailed place report_checks -path_delay min
+--------------------------------------------------------------------------
+Startpoint: rst (input port clocked by core_clock)
+Endpoint: _2788_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          1.40    1.40 ^ input external delay
+                  0.00    0.00    1.40 ^ rst (in)
+     1    3.53                           rst (net)
+                  0.00    0.00    1.40 ^ input25/A (BUF_X4)
+                  0.02    0.03    1.43 ^ input25/Z (BUF_X4)
+    12   29.93                           net25 (net)
+                  0.02    0.00    1.43 ^ _2476_/A1 (NOR2_X1)
+                  0.01    0.01    1.44 v _2476_/ZN (NOR2_X1)
+     1    1.24                           _0010_ (net)
+                  0.01    0.00    1.44 v _2788_/D (DFF_X1)
+                                  1.44   data arrival time
+
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          0.00    0.00   clock reconvergence pessimism
+                                  0.00 ^ _2788_/CK (DFF_X1)
+                          0.00    0.00   library hold time
+                                  0.00   data required time
+-----------------------------------------------------------------------------
+                                  0.00   data required time
+                                 -1.44   data arrival time
+-----------------------------------------------------------------------------
+                                  1.44   slack (MET)
+
+
+
+==========================================================================
+detailed place report_checks -path_delay max
+--------------------------------------------------------------------------
+Startpoint: b[0] (input port clocked by core_clock)
+Endpoint: _2778_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          1.40    1.40 v input external delay
+                  0.00    0.00    1.40 v b[0] (in)
+     1    5.93                           b[0] (net)
+                  0.00    0.00    1.40 v input13/A (BUF_X8)
+                  0.01    0.03    1.43 v input13/Z (BUF_X8)
+    14   65.15                           net13 (net)
+                  0.01    0.00    1.43 v _1574_/A (INV_X8)
+                  0.02    0.03    1.46 ^ _1574_/ZN (INV_X8)
+    19   65.04                           _0991_ (net)
+                  0.02    0.00    1.47 ^ _2676_/B (HA_X1)
+                  0.03    0.06    1.53 ^ _2676_/S (HA_X1)
+     2    4.42                           _1235_ (net)
+                  0.03    0.00    1.53 ^ _1661_/A1 (NOR2_X1)
+                  0.01    0.02    1.55 v _1661_/ZN (NOR2_X1)
+     2    7.01                           _0646_ (net)
+                  0.01    0.00    1.55 v _1662_/A4 (NOR4_X4)
+                  0.07    0.12    1.67 ^ _1662_/ZN (NOR4_X4)
+     9   19.57                           _0647_ (net)
+                  0.07    0.00    1.67 ^ _1663_/A2 (NAND2_X4)
+                  0.02    0.03    1.70 v _1663_/ZN (NAND2_X4)
+     7   17.66                           _0648_ (net)
+                  0.02    0.00    1.70 v _1664_/S (MUX2_X1)
+                  0.02    0.07    1.77 ^ _1664_/Z (MUX2_X1)
+     2    6.32                           _0939_ (net)
+                  0.02    0.00    1.77 ^ _2055_/A (INV_X1)
+                  0.01    0.01    1.78 v _2055_/ZN (INV_X1)
+     1    3.47                           _1245_ (net)
+                  0.01    0.00    1.78 v _2681_/B (HA_X1)
+                  0.01    0.05    1.83 v _2681_/S (HA_X1)
+     1    0.81                           _1247_ (net)
+                  0.01    0.00    1.83 v _1666_/A1 (OR3_X1)
+                  0.02    0.07    1.90 v _1666_/ZN (OR3_X1)
+     2    3.37                           _0649_ (net)
+                  0.02    0.00    1.90 v _1668_/A2 (AND3_X2)
+                  0.01    0.05    1.95 v _1668_/ZN (AND3_X2)
+     8   20.15                           _0651_ (net)
+                  0.01    0.00    1.95 v _2061_/A2 (AND2_X1)
+                  0.01    0.04    2.00 v _2061_/ZN (AND2_X1)
+     3    8.05                           _0200_ (net)
+                  0.01    0.00    2.00 v _2062_/S (MUX2_X1)
+                  0.01    0.06    2.05 ^ _2062_/Z (MUX2_X1)
+     1    3.62                           _1258_ (net)
+                  0.01    0.00    2.05 ^ _2686_/B (HA_X1)
+                  0.06    0.09    2.14 ^ _2686_/S (HA_X1)
+     3    9.73                           _1260_ (net)
+                  0.06    0.00    2.14 ^ _1681_/A (OAI211_X2)
+                  0.03    0.04    2.18 v _1681_/ZN (OAI211_X2)
+     1    5.98                           _0661_ (net)
+                  0.03    0.00    2.18 v _1683_/B1 (AOI21_X4)
+                  0.03    0.05    2.23 ^ _1683_/ZN (AOI21_X4)
+     7   17.00                           _0663_ (net)
+                  0.03    0.00    2.23 ^ _1684_/A2 (AND2_X2)
+                  0.02    0.05    2.28 ^ _1684_/ZN (AND2_X2)
+     7   15.32                           _0664_ (net)
+                  0.02    0.00    2.28 ^ _1685_/A2 (AND2_X1)
+                  0.01    0.04    2.32 ^ _1685_/ZN (AND2_X1)
+     2    2.92                           _0665_ (net)
+                  0.01    0.00    2.32 ^ _1687_/A (AOI21_X1)
+                  0.01    0.02    2.34 v _1687_/ZN (AOI21_X1)
+     2    5.33                           _1276_ (net)
+                  0.02    0.00    2.34 v _2692_/B (HA_X1)
+                  0.01    0.06    2.40 v _2692_/S (HA_X1)
+     2    4.43                           _1278_ (net)
+                  0.01    0.00    2.40 v _1692_/A1 (OR2_X1)
+                  0.01    0.05    2.45 v _1692_/ZN (OR2_X1)
+     1    1.49                           _0668_ (net)
+                  0.01    0.00    2.45 v _1694_/B1 (AOI21_X1)
+                  0.03    0.04    2.48 ^ _1694_/ZN (AOI21_X1)
+     1    3.74                           _0949_ (net)
+                  0.03    0.00    2.48 ^ _2579_/B (FA_X1)
+                  0.01    0.10    2.58 v _2579_/S (FA_X1)
+     1    1.11                           _0952_ (net)
+                  0.01    0.00    2.58 v _1713_/A (MUX2_X1)
+                  0.01    0.07    2.65 v _1713_/Z (MUX2_X1)
+     2    6.43                           _0686_ (net)
+                  0.01    0.00    2.65 v _1714_/A2 (NOR2_X2)
+                  0.03    0.05    2.70 ^ _1714_/ZN (NOR2_X2)
+     4   11.96                           _1300_ (net)
+                  0.03    0.00    2.70 ^ _2700_/B (HA_X1)
+                  0.02    0.05    2.75 ^ _2700_/S (HA_X1)
+     1    1.06                           _1302_ (net)
+                  0.02    0.00    2.75 ^ _1733_/A1 (OR2_X1)
+                  0.01    0.03    2.78 ^ _1733_/ZN (OR2_X1)
+     1    3.24                           _0699_ (net)
+                  0.01    0.00    2.78 ^ _1734_/B1 (AOI21_X2)
+                  0.02    0.02    2.80 v _1734_/ZN (AOI21_X2)
+     2    9.88                           _0700_ (net)
+                  0.02    0.00    2.80 v _1735_/A4 (OR4_X4)
+                  0.02    0.13    2.93 v _1735_/ZN (OR4_X4)
+    14   30.71                           _0701_ (net)
+                  0.02    0.00    2.93 v _1740_/S (MUX2_X1)
+                  0.02    0.07    3.00 ^ _1740_/Z (MUX2_X1)
+     3    6.86                           _0969_ (net)
+                  0.02    0.00    3.00 ^ _2105_/A (INV_X1)
+                  0.01    0.01    3.01 v _2105_/ZN (INV_X1)
+     1    3.41                           _1330_ (net)
+                  0.01    0.00    3.01 v _2710_/B (HA_X1)
+                  0.01    0.06    3.07 v _2710_/S (HA_X1)
+     2    3.87                           _1332_ (net)
+                  0.01    0.00    3.07 v _1744_/A1 (NOR3_X2)
+                  0.04    0.05    3.12 ^ _1744_/ZN (NOR3_X2)
+     2    7.67                           _0706_ (net)
+                  0.04    0.00    3.13 ^ _1750_/C2 (OAI211_X4)
+                  0.02    0.04    3.16 v _1750_/ZN (OAI211_X4)
+     2    9.96                           _0711_ (net)
+                  0.02    0.00    3.16 v _1756_/A2 (NAND3_X4)
+                  0.02    0.03    3.20 ^ _1756_/ZN (NAND3_X4)
+    11   22.95                           _0717_ (net)
+                  0.02    0.00    3.20 ^ _2123_/A2 (NAND3_X1)
+                  0.01    0.02    3.22 v _2123_/ZN (NAND3_X1)
+     1    1.03                           _0244_ (net)
+                  0.01    0.00    3.22 v _2125_/A (MUX2_X1)
+                  0.01    0.07    3.28 v _2125_/Z (MUX2_X1)
+     3    5.61                           _0246_ (net)
+                  0.01    0.00    3.28 v _2126_/A2 (NAND2_X1)
+                  0.01    0.02    3.31 ^ _2126_/ZN (NAND2_X1)
+     2    3.93                           _0247_ (net)
+                  0.01    0.00    3.31 ^ _2127_/A (INV_X1)
+                  0.01    0.01    3.32 v _2127_/ZN (INV_X1)
+     1    3.57                           _1348_ (net)
+                  0.01    0.00    3.32 v _2716_/B (HA_X1)
+                  0.02    0.06    3.38 v _2716_/S (HA_X1)
+     3    6.42                           _1350_ (net)
+                  0.02    0.00    3.38 v _1777_/A1 (AND2_X1)
+                  0.01    0.03    3.42 v _1777_/ZN (AND2_X1)
+     1    3.13                           _0016_ (net)
+                  0.01    0.00    3.42 v _1778_/B2 (AOI221_X2)
+                  0.07    0.11    3.53 ^ _1778_/ZN (AOI221_X2)
+     3   11.63                           _0973_ (net)
+                  0.07    0.00    3.53 ^ _1788_/C2 (OAI211_X4)
+                  0.03    0.04    3.57 v _1788_/ZN (OAI211_X4)
+     2   10.11                           _0025_ (net)
+                  0.03    0.00    3.57 v _1789_/A3 (AND3_X4)
+                  0.01    0.05    3.62 v _1789_/ZN (AND3_X4)
+    19   37.53                           _0026_ (net)
+                  0.01    0.00    3.63 v _1792_/A1 (NOR2_X2)
+                  0.03    0.05    3.67 ^ _1792_/ZN (NOR2_X2)
+     4   12.02                           _0029_ (net)
+                  0.03    0.00    3.67 ^ _1793_/A (OAI21_X2)
+                  0.02    0.03    3.70 v _1793_/ZN (OAI21_X2)
+     3    7.61                           _0030_ (net)
+                  0.02    0.00    3.70 v _1801_/A (OAI21_X1)
+                  0.04    0.04    3.74 ^ _1801_/ZN (OAI21_X1)
+     2    5.76                           _0993_ (net)
+                  0.04    0.00    3.74 ^ _2145_/A (INV_X1)
+                  0.01    0.02    3.75 v _2145_/ZN (INV_X1)
+     1    3.62                           _1363_ (net)
+                  0.01    0.00    3.75 v _2721_/B (HA_X1)
+                  0.01    0.06    3.81 v _2721_/S (HA_X1)
+     3    4.19                           _1365_ (net)
+                  0.01    0.00    3.81 v _1842_/A2 (AND3_X1)
+                  0.01    0.04    3.85 v _1842_/ZN (AND3_X1)
+     2    2.76                           _0068_ (net)
+                  0.01    0.00    3.85 v _1843_/A2 (AND2_X1)
+                  0.01    0.03    3.89 v _1843_/ZN (AND2_X1)
+     1    3.20                           _0069_ (net)
+                  0.01    0.00    3.89 v _1848_/B2 (AOI221_X2)
+                  0.08    0.12    4.00 ^ _1848_/ZN (AOI221_X2)
+     4   13.82                           _0074_ (net)
+                  0.08    0.00    4.00 ^ _1849_/A2 (NOR2_X4)
+                  0.02    0.03    4.03 v _1849_/ZN (NOR2_X4)
+    12   23.17                           _0075_ (net)
+                  0.02    0.00    4.03 v _1851_/A (AOI21_X1)
+                  0.02    0.04    4.07 ^ _1851_/ZN (AOI21_X1)
+     1    1.19                           _0077_ (net)
+                  0.02    0.00    4.07 ^ _1852_/A2 (AND2_X1)
+                  0.02    0.04    4.12 ^ _1852_/ZN (AND2_X1)
+     2    5.46                           _0078_ (net)
+                  0.02    0.00    4.12 ^ _1853_/A2 (AND2_X1)
+                  0.01    0.04    4.15 ^ _1853_/ZN (AND2_X1)
+     2    2.70                           _0079_ (net)
+                  0.01    0.00    4.15 ^ _1856_/A1 (OR2_X1)
+                  0.02    0.03    4.19 ^ _1856_/ZN (OR2_X1)
+     2    5.71                           _1389_ (net)
+                  0.02    0.00    4.19 ^ _2730_/B (HA_X1)
+                  0.03    0.06    4.24 ^ _2730_/S (HA_X1)
+     2    3.58                           _1391_ (net)
+                  0.03    0.00    4.24 ^ _1884_/A2 (NAND3_X1)
+                  0.02    0.03    4.27 v _1884_/ZN (NAND3_X1)
+     1    1.91                           _0100_ (net)
+                  0.02    0.00    4.27 v _1885_/A (AOI21_X1)
+                  0.04    0.06    4.33 ^ _1885_/ZN (AOI21_X1)
+     2    4.78                           _0101_ (net)
+                  0.04    0.00    4.33 ^ _1889_/A1 (OR2_X1)
+                  0.01    0.03    4.36 ^ _1889_/ZN (OR2_X1)
+     1    1.86                           _0105_ (net)
+                  0.01    0.00    4.36 ^ _1890_/B1 (AOI21_X1)
+                  0.01    0.02    4.38 v _1890_/ZN (AOI21_X1)
+     1    2.98                           _1014_ (net)
+                  0.01    0.00    4.38 v _2595_/CI (FA_X1)
+                  0.01    0.07    4.45 v _2595_/CO (FA_X1)
+     1    2.55                           _1015_ (net)
+                  0.01    0.00    4.45 v _2196_/B (XOR2_X1)
+                  0.01    0.06    4.50 v _2196_/Z (XOR2_X1)
+     1    1.55                           _0298_ (net)
+                  0.01    0.00    4.50 v _2197_/A2 (NAND2_X1)
+                  0.02    0.02    4.53 ^ _2197_/ZN (NAND2_X1)
+     1    3.25                           _0299_ (net)
+                  0.02    0.00    4.53 ^ _2198_/A (OAI21_X2)
+                  0.02    0.02    4.55 v _2198_/ZN (OAI21_X2)
+     3    7.19                           _0300_ (net)
+                  0.02    0.00    4.55 v _2199_/A (INV_X1)
+                  0.01    0.02    4.57 ^ _2199_/ZN (INV_X1)
+     1    3.57                           _1439_ (net)
+                  0.01    0.00    4.57 ^ _2749_/B (HA_X1)
+                  0.05    0.07    4.65 ^ _2749_/S (HA_X1)
+     3    7.20                           _1441_ (net)
+                  0.05    0.00    4.65 ^ _1936_/B2 (AOI21_X1)
+                  0.01    0.03    4.67 v _1936_/ZN (AOI21_X1)
+     1    3.49                           _0142_ (net)
+                  0.01    0.00    4.67 v _1937_/A3 (NOR3_X2)
+                  0.05    0.08    4.75 ^ _1937_/ZN (NOR3_X2)
+     2    9.38                           _0143_ (net)
+                  0.05    0.00    4.75 ^ _1939_/A (AOI21_X2)
+                  0.02    0.03    4.78 v _1939_/ZN (AOI21_X2)
+     2    8.92                           _0145_ (net)
+                  0.02    0.00    4.78 v _1951_/A1 (NOR2_X4)
+                  0.03    0.05    4.82 ^ _1951_/ZN (NOR2_X4)
+    10   21.32                           _0154_ (net)
+                  0.03    0.00    4.82 ^ _1952_/S (MUX2_X1)
+                  0.02    0.07    4.90 v _1952_/Z (MUX2_X1)
+     3    7.31                           _1460_ (net)
+                  0.02    0.00    4.90 v _2756_/B (HA_X1)
+                  0.01    0.06    4.96 v _2756_/S (HA_X1)
+     2    2.61                           _1462_ (net)
+                  0.01    0.00    4.96 v _1963_/B1 (AOI21_X1)
+                  0.02    0.03    4.98 ^ _1963_/ZN (AOI21_X1)
+     1    1.82                           _0160_ (net)
+                  0.02    0.00    4.98 ^ _1965_/B1 (OAI21_X1)
+                  0.02    0.03    5.01 v _1965_/ZN (OAI21_X1)
+     2    6.09                           _0162_ (net)
+                  0.02    0.00    5.01 v _1974_/B1 (AOI221_X2)
+                  0.05    0.09    5.10 ^ _1974_/ZN (AOI221_X2)
+     3    7.01                           _1038_ (net)
+                  0.05    0.00    5.10 ^ _2226_/B2 (AOI21_X1)
+                  0.01    0.02    5.12 v _2226_/ZN (AOI21_X1)
+     1    1.25                           _0320_ (net)
+                  0.01    0.00    5.12 v _2227_/A2 (OR2_X1)
+                  0.01    0.06    5.18 v _2227_/ZN (OR2_X1)
+     1    5.89                           _0321_ (net)
+                  0.01    0.00    5.18 v _2228_/B2 (AOI21_X4)
+                  0.06    0.08    5.26 ^ _2228_/ZN (AOI21_X4)
+    17   41.80                           _0322_ (net)
+                  0.06    0.00    5.26 ^ _2256_/S (MUX2_X1)
+                  0.01    0.07    5.32 v _2256_/Z (MUX2_X1)
+     1    3.46                           _1508_ (net)
+                  0.01    0.00    5.32 v _2773_/B (HA_X1)
+                  0.01    0.06    5.38 v _2773_/S (HA_X1)
+     1    1.60                           _1510_ (net)
+                  0.01    0.00    5.38 v _2326_/A (INV_X1)
+                  0.01    0.01    5.39 ^ _2326_/ZN (INV_X1)
+     1    1.75                           _0402_ (net)
+                  0.01    0.00    5.39 ^ _2327_/A (AOI21_X1)
+                  0.02    0.01    5.41 v _2327_/ZN (AOI21_X1)
+     1    1.84                           _0403_ (net)
+                  0.02    0.00    5.41 v _2328_/B2 (OAI21_X1)
+                  0.02    0.04    5.44 ^ _2328_/ZN (OAI21_X1)
+     1    1.97                           _0404_ (net)
+                  0.02    0.00    5.44 ^ _2329_/B2 (AOI21_X1)
+                  0.01    0.02    5.46 v _2329_/ZN (AOI21_X1)
+     1    1.66                           _0405_ (net)
+                  0.01    0.00    5.46 v _2330_/B2 (OAI21_X1)
+                  0.02    0.03    5.49 ^ _2330_/ZN (OAI21_X1)
+     1    1.81                           _0406_ (net)
+                  0.02    0.00    5.49 ^ _2331_/B2 (AOI21_X1)
+                  0.01    0.02    5.51 v _2331_/ZN (AOI21_X1)
+     1    1.34                           _0407_ (net)
+                  0.01    0.00    5.51 v _2332_/A4 (OR4_X1)
+                  0.02    0.12    5.62 v _2332_/ZN (OR4_X1)
+     1    1.90                           _0408_ (net)
+                  0.02    0.00    5.62 v _2337_/B1 (AOI221_X1)
+                  0.05    0.08    5.71 ^ _2337_/ZN (AOI221_X1)
+     1    2.81                           _0413_ (net)
+                  0.05    0.00    5.71 ^ _2338_/B2 (OAI21_X1)
+                  0.02    0.02    5.73 v _2338_/ZN (OAI21_X1)
+     1    1.60                           _0000_ (net)
+                  0.02    0.00    5.73 v _2778_/D (DFF_X1)
+                                  5.73   data arrival time
+
+                  0.00    7.00    7.00   clock core_clock (rise edge)
+                          0.00    7.00   clock network delay (ideal)
+                          0.00    7.00   clock reconvergence pessimism
+                                  7.00 ^ _2778_/CK (DFF_X1)
+                         -0.04    6.96   library setup time
+                                  6.96   data required time
+-----------------------------------------------------------------------------
+                                  6.96   data required time
+                                 -5.73   data arrival time
+-----------------------------------------------------------------------------
+                                  1.23   slack (MET)
+
+
+
+==========================================================================
+detailed place report_checks -unconstrained
+--------------------------------------------------------------------------
+Startpoint: b[0] (input port clocked by core_clock)
+Endpoint: _2778_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          1.40    1.40 v input external delay
+                  0.00    0.00    1.40 v b[0] (in)
+     1    5.93                           b[0] (net)
+                  0.00    0.00    1.40 v input13/A (BUF_X8)
+                  0.01    0.03    1.43 v input13/Z (BUF_X8)
+    14   65.15                           net13 (net)
+                  0.01    0.00    1.43 v _1574_/A (INV_X8)
+                  0.02    0.03    1.46 ^ _1574_/ZN (INV_X8)
+    19   65.04                           _0991_ (net)
+                  0.02    0.00    1.47 ^ _2676_/B (HA_X1)
+                  0.03    0.06    1.53 ^ _2676_/S (HA_X1)
+     2    4.42                           _1235_ (net)
+                  0.03    0.00    1.53 ^ _1661_/A1 (NOR2_X1)
+                  0.01    0.02    1.55 v _1661_/ZN (NOR2_X1)
+     2    7.01                           _0646_ (net)
+                  0.01    0.00    1.55 v _1662_/A4 (NOR4_X4)
+                  0.07    0.12    1.67 ^ _1662_/ZN (NOR4_X4)
+     9   19.57                           _0647_ (net)
+                  0.07    0.00    1.67 ^ _1663_/A2 (NAND2_X4)
+                  0.02    0.03    1.70 v _1663_/ZN (NAND2_X4)
+     7   17.66                           _0648_ (net)
+                  0.02    0.00    1.70 v _1664_/S (MUX2_X1)
+                  0.02    0.07    1.77 ^ _1664_/Z (MUX2_X1)
+     2    6.32                           _0939_ (net)
+                  0.02    0.00    1.77 ^ _2055_/A (INV_X1)
+                  0.01    0.01    1.78 v _2055_/ZN (INV_X1)
+     1    3.47                           _1245_ (net)
+                  0.01    0.00    1.78 v _2681_/B (HA_X1)
+                  0.01    0.05    1.83 v _2681_/S (HA_X1)
+     1    0.81                           _1247_ (net)
+                  0.01    0.00    1.83 v _1666_/A1 (OR3_X1)
+                  0.02    0.07    1.90 v _1666_/ZN (OR3_X1)
+     2    3.37                           _0649_ (net)
+                  0.02    0.00    1.90 v _1668_/A2 (AND3_X2)
+                  0.01    0.05    1.95 v _1668_/ZN (AND3_X2)
+     8   20.15                           _0651_ (net)
+                  0.01    0.00    1.95 v _2061_/A2 (AND2_X1)
+                  0.01    0.04    2.00 v _2061_/ZN (AND2_X1)
+     3    8.05                           _0200_ (net)
+                  0.01    0.00    2.00 v _2062_/S (MUX2_X1)
+                  0.01    0.06    2.05 ^ _2062_/Z (MUX2_X1)
+     1    3.62                           _1258_ (net)
+                  0.01    0.00    2.05 ^ _2686_/B (HA_X1)
+                  0.06    0.09    2.14 ^ _2686_/S (HA_X1)
+     3    9.73                           _1260_ (net)
+                  0.06    0.00    2.14 ^ _1681_/A (OAI211_X2)
+                  0.03    0.04    2.18 v _1681_/ZN (OAI211_X2)
+     1    5.98                           _0661_ (net)
+                  0.03    0.00    2.18 v _1683_/B1 (AOI21_X4)
+                  0.03    0.05    2.23 ^ _1683_/ZN (AOI21_X4)
+     7   17.00                           _0663_ (net)
+                  0.03    0.00    2.23 ^ _1684_/A2 (AND2_X2)
+                  0.02    0.05    2.28 ^ _1684_/ZN (AND2_X2)
+     7   15.32                           _0664_ (net)
+                  0.02    0.00    2.28 ^ _1685_/A2 (AND2_X1)
+                  0.01    0.04    2.32 ^ _1685_/ZN (AND2_X1)
+     2    2.92                           _0665_ (net)
+                  0.01    0.00    2.32 ^ _1687_/A (AOI21_X1)
+                  0.01    0.02    2.34 v _1687_/ZN (AOI21_X1)
+     2    5.33                           _1276_ (net)
+                  0.02    0.00    2.34 v _2692_/B (HA_X1)
+                  0.01    0.06    2.40 v _2692_/S (HA_X1)
+     2    4.43                           _1278_ (net)
+                  0.01    0.00    2.40 v _1692_/A1 (OR2_X1)
+                  0.01    0.05    2.45 v _1692_/ZN (OR2_X1)
+     1    1.49                           _0668_ (net)
+                  0.01    0.00    2.45 v _1694_/B1 (AOI21_X1)
+                  0.03    0.04    2.48 ^ _1694_/ZN (AOI21_X1)
+     1    3.74                           _0949_ (net)
+                  0.03    0.00    2.48 ^ _2579_/B (FA_X1)
+                  0.01    0.10    2.58 v _2579_/S (FA_X1)
+     1    1.11                           _0952_ (net)
+                  0.01    0.00    2.58 v _1713_/A (MUX2_X1)
+                  0.01    0.07    2.65 v _1713_/Z (MUX2_X1)
+     2    6.43                           _0686_ (net)
+                  0.01    0.00    2.65 v _1714_/A2 (NOR2_X2)
+                  0.03    0.05    2.70 ^ _1714_/ZN (NOR2_X2)
+     4   11.96                           _1300_ (net)
+                  0.03    0.00    2.70 ^ _2700_/B (HA_X1)
+                  0.02    0.05    2.75 ^ _2700_/S (HA_X1)
+     1    1.06                           _1302_ (net)
+                  0.02    0.00    2.75 ^ _1733_/A1 (OR2_X1)
+                  0.01    0.03    2.78 ^ _1733_/ZN (OR2_X1)
+     1    3.24                           _0699_ (net)
+                  0.01    0.00    2.78 ^ _1734_/B1 (AOI21_X2)
+                  0.02    0.02    2.80 v _1734_/ZN (AOI21_X2)
+     2    9.88                           _0700_ (net)
+                  0.02    0.00    2.80 v _1735_/A4 (OR4_X4)
+                  0.02    0.13    2.93 v _1735_/ZN (OR4_X4)
+    14   30.71                           _0701_ (net)
+                  0.02    0.00    2.93 v _1740_/S (MUX2_X1)
+                  0.02    0.07    3.00 ^ _1740_/Z (MUX2_X1)
+     3    6.86                           _0969_ (net)
+                  0.02    0.00    3.00 ^ _2105_/A (INV_X1)
+                  0.01    0.01    3.01 v _2105_/ZN (INV_X1)
+     1    3.41                           _1330_ (net)
+                  0.01    0.00    3.01 v _2710_/B (HA_X1)
+                  0.01    0.06    3.07 v _2710_/S (HA_X1)
+     2    3.87                           _1332_ (net)
+                  0.01    0.00    3.07 v _1744_/A1 (NOR3_X2)
+                  0.04    0.05    3.12 ^ _1744_/ZN (NOR3_X2)
+     2    7.67                           _0706_ (net)
+                  0.04    0.00    3.13 ^ _1750_/C2 (OAI211_X4)
+                  0.02    0.04    3.16 v _1750_/ZN (OAI211_X4)
+     2    9.96                           _0711_ (net)
+                  0.02    0.00    3.16 v _1756_/A2 (NAND3_X4)
+                  0.02    0.03    3.20 ^ _1756_/ZN (NAND3_X4)
+    11   22.95                           _0717_ (net)
+                  0.02    0.00    3.20 ^ _2123_/A2 (NAND3_X1)
+                  0.01    0.02    3.22 v _2123_/ZN (NAND3_X1)
+     1    1.03                           _0244_ (net)
+                  0.01    0.00    3.22 v _2125_/A (MUX2_X1)
+                  0.01    0.07    3.28 v _2125_/Z (MUX2_X1)
+     3    5.61                           _0246_ (net)
+                  0.01    0.00    3.28 v _2126_/A2 (NAND2_X1)
+                  0.01    0.02    3.31 ^ _2126_/ZN (NAND2_X1)
+     2    3.93                           _0247_ (net)
+                  0.01    0.00    3.31 ^ _2127_/A (INV_X1)
+                  0.01    0.01    3.32 v _2127_/ZN (INV_X1)
+     1    3.57                           _1348_ (net)
+                  0.01    0.00    3.32 v _2716_/B (HA_X1)
+                  0.02    0.06    3.38 v _2716_/S (HA_X1)
+     3    6.42                           _1350_ (net)
+                  0.02    0.00    3.38 v _1777_/A1 (AND2_X1)
+                  0.01    0.03    3.42 v _1777_/ZN (AND2_X1)
+     1    3.13                           _0016_ (net)
+                  0.01    0.00    3.42 v _1778_/B2 (AOI221_X2)
+                  0.07    0.11    3.53 ^ _1778_/ZN (AOI221_X2)
+     3   11.63                           _0973_ (net)
+                  0.07    0.00    3.53 ^ _1788_/C2 (OAI211_X4)
+                  0.03    0.04    3.57 v _1788_/ZN (OAI211_X4)
+     2   10.11                           _0025_ (net)
+                  0.03    0.00    3.57 v _1789_/A3 (AND3_X4)
+                  0.01    0.05    3.62 v _1789_/ZN (AND3_X4)
+    19   37.53                           _0026_ (net)
+                  0.01    0.00    3.63 v _1792_/A1 (NOR2_X2)
+                  0.03    0.05    3.67 ^ _1792_/ZN (NOR2_X2)
+     4   12.02                           _0029_ (net)
+                  0.03    0.00    3.67 ^ _1793_/A (OAI21_X2)
+                  0.02    0.03    3.70 v _1793_/ZN (OAI21_X2)
+     3    7.61                           _0030_ (net)
+                  0.02    0.00    3.70 v _1801_/A (OAI21_X1)
+                  0.04    0.04    3.74 ^ _1801_/ZN (OAI21_X1)
+     2    5.76                           _0993_ (net)
+                  0.04    0.00    3.74 ^ _2145_/A (INV_X1)
+                  0.01    0.02    3.75 v _2145_/ZN (INV_X1)
+     1    3.62                           _1363_ (net)
+                  0.01    0.00    3.75 v _2721_/B (HA_X1)
+                  0.01    0.06    3.81 v _2721_/S (HA_X1)
+     3    4.19                           _1365_ (net)
+                  0.01    0.00    3.81 v _1842_/A2 (AND3_X1)
+                  0.01    0.04    3.85 v _1842_/ZN (AND3_X1)
+     2    2.76                           _0068_ (net)
+                  0.01    0.00    3.85 v _1843_/A2 (AND2_X1)
+                  0.01    0.03    3.89 v _1843_/ZN (AND2_X1)
+     1    3.20                           _0069_ (net)
+                  0.01    0.00    3.89 v _1848_/B2 (AOI221_X2)
+                  0.08    0.12    4.00 ^ _1848_/ZN (AOI221_X2)
+     4   13.82                           _0074_ (net)
+                  0.08    0.00    4.00 ^ _1849_/A2 (NOR2_X4)
+                  0.02    0.03    4.03 v _1849_/ZN (NOR2_X4)
+    12   23.17                           _0075_ (net)
+                  0.02    0.00    4.03 v _1851_/A (AOI21_X1)
+                  0.02    0.04    4.07 ^ _1851_/ZN (AOI21_X1)
+     1    1.19                           _0077_ (net)
+                  0.02    0.00    4.07 ^ _1852_/A2 (AND2_X1)
+                  0.02    0.04    4.12 ^ _1852_/ZN (AND2_X1)
+     2    5.46                           _0078_ (net)
+                  0.02    0.00    4.12 ^ _1853_/A2 (AND2_X1)
+                  0.01    0.04    4.15 ^ _1853_/ZN (AND2_X1)
+     2    2.70                           _0079_ (net)
+                  0.01    0.00    4.15 ^ _1856_/A1 (OR2_X1)
+                  0.02    0.03    4.19 ^ _1856_/ZN (OR2_X1)
+     2    5.71                           _1389_ (net)
+                  0.02    0.00    4.19 ^ _2730_/B (HA_X1)
+                  0.03    0.06    4.24 ^ _2730_/S (HA_X1)
+     2    3.58                           _1391_ (net)
+                  0.03    0.00    4.24 ^ _1884_/A2 (NAND3_X1)
+                  0.02    0.03    4.27 v _1884_/ZN (NAND3_X1)
+     1    1.91                           _0100_ (net)
+                  0.02    0.00    4.27 v _1885_/A (AOI21_X1)
+                  0.04    0.06    4.33 ^ _1885_/ZN (AOI21_X1)
+     2    4.78                           _0101_ (net)
+                  0.04    0.00    4.33 ^ _1889_/A1 (OR2_X1)
+                  0.01    0.03    4.36 ^ _1889_/ZN (OR2_X1)
+     1    1.86                           _0105_ (net)
+                  0.01    0.00    4.36 ^ _1890_/B1 (AOI21_X1)
+                  0.01    0.02    4.38 v _1890_/ZN (AOI21_X1)
+     1    2.98                           _1014_ (net)
+                  0.01    0.00    4.38 v _2595_/CI (FA_X1)
+                  0.01    0.07    4.45 v _2595_/CO (FA_X1)
+     1    2.55                           _1015_ (net)
+                  0.01    0.00    4.45 v _2196_/B (XOR2_X1)
+                  0.01    0.06    4.50 v _2196_/Z (XOR2_X1)
+     1    1.55                           _0298_ (net)
+                  0.01    0.00    4.50 v _2197_/A2 (NAND2_X1)
+                  0.02    0.02    4.53 ^ _2197_/ZN (NAND2_X1)
+     1    3.25                           _0299_ (net)
+                  0.02    0.00    4.53 ^ _2198_/A (OAI21_X2)
+                  0.02    0.02    4.55 v _2198_/ZN (OAI21_X2)
+     3    7.19                           _0300_ (net)
+                  0.02    0.00    4.55 v _2199_/A (INV_X1)
+                  0.01    0.02    4.57 ^ _2199_/ZN (INV_X1)
+     1    3.57                           _1439_ (net)
+                  0.01    0.00    4.57 ^ _2749_/B (HA_X1)
+                  0.05    0.07    4.65 ^ _2749_/S (HA_X1)
+     3    7.20                           _1441_ (net)
+                  0.05    0.00    4.65 ^ _1936_/B2 (AOI21_X1)
+                  0.01    0.03    4.67 v _1936_/ZN (AOI21_X1)
+     1    3.49                           _0142_ (net)
+                  0.01    0.00    4.67 v _1937_/A3 (NOR3_X2)
+                  0.05    0.08    4.75 ^ _1937_/ZN (NOR3_X2)
+     2    9.38                           _0143_ (net)
+                  0.05    0.00    4.75 ^ _1939_/A (AOI21_X2)
+                  0.02    0.03    4.78 v _1939_/ZN (AOI21_X2)
+     2    8.92                           _0145_ (net)
+                  0.02    0.00    4.78 v _1951_/A1 (NOR2_X4)
+                  0.03    0.05    4.82 ^ _1951_/ZN (NOR2_X4)
+    10   21.32                           _0154_ (net)
+                  0.03    0.00    4.82 ^ _1952_/S (MUX2_X1)
+                  0.02    0.07    4.90 v _1952_/Z (MUX2_X1)
+     3    7.31                           _1460_ (net)
+                  0.02    0.00    4.90 v _2756_/B (HA_X1)
+                  0.01    0.06    4.96 v _2756_/S (HA_X1)
+     2    2.61                           _1462_ (net)
+                  0.01    0.00    4.96 v _1963_/B1 (AOI21_X1)
+                  0.02    0.03    4.98 ^ _1963_/ZN (AOI21_X1)
+     1    1.82                           _0160_ (net)
+                  0.02    0.00    4.98 ^ _1965_/B1 (OAI21_X1)
+                  0.02    0.03    5.01 v _1965_/ZN (OAI21_X1)
+     2    6.09                           _0162_ (net)
+                  0.02    0.00    5.01 v _1974_/B1 (AOI221_X2)
+                  0.05    0.09    5.10 ^ _1974_/ZN (AOI221_X2)
+     3    7.01                           _1038_ (net)
+                  0.05    0.00    5.10 ^ _2226_/B2 (AOI21_X1)
+                  0.01    0.02    5.12 v _2226_/ZN (AOI21_X1)
+     1    1.25                           _0320_ (net)
+                  0.01    0.00    5.12 v _2227_/A2 (OR2_X1)
+                  0.01    0.06    5.18 v _2227_/ZN (OR2_X1)
+     1    5.89                           _0321_ (net)
+                  0.01    0.00    5.18 v _2228_/B2 (AOI21_X4)
+                  0.06    0.08    5.26 ^ _2228_/ZN (AOI21_X4)
+    17   41.80                           _0322_ (net)
+                  0.06    0.00    5.26 ^ _2256_/S (MUX2_X1)
+                  0.01    0.07    5.32 v _2256_/Z (MUX2_X1)
+     1    3.46                           _1508_ (net)
+                  0.01    0.00    5.32 v _2773_/B (HA_X1)
+                  0.01    0.06    5.38 v _2773_/S (HA_X1)
+     1    1.60                           _1510_ (net)
+                  0.01    0.00    5.38 v _2326_/A (INV_X1)
+                  0.01    0.01    5.39 ^ _2326_/ZN (INV_X1)
+     1    1.75                           _0402_ (net)
+                  0.01    0.00    5.39 ^ _2327_/A (AOI21_X1)
+                  0.02    0.01    5.41 v _2327_/ZN (AOI21_X1)
+     1    1.84                           _0403_ (net)
+                  0.02    0.00    5.41 v _2328_/B2 (OAI21_X1)
+                  0.02    0.04    5.44 ^ _2328_/ZN (OAI21_X1)
+     1    1.97                           _0404_ (net)
+                  0.02    0.00    5.44 ^ _2329_/B2 (AOI21_X1)
+                  0.01    0.02    5.46 v _2329_/ZN (AOI21_X1)
+     1    1.66                           _0405_ (net)
+                  0.01    0.00    5.46 v _2330_/B2 (OAI21_X1)
+                  0.02    0.03    5.49 ^ _2330_/ZN (OAI21_X1)
+     1    1.81                           _0406_ (net)
+                  0.02    0.00    5.49 ^ _2331_/B2 (AOI21_X1)
+                  0.01    0.02    5.51 v _2331_/ZN (AOI21_X1)
+     1    1.34                           _0407_ (net)
+                  0.01    0.00    5.51 v _2332_/A4 (OR4_X1)
+                  0.02    0.12    5.62 v _2332_/ZN (OR4_X1)
+     1    1.90                           _0408_ (net)
+                  0.02    0.00    5.62 v _2337_/B1 (AOI221_X1)
+                  0.05    0.08    5.71 ^ _2337_/ZN (AOI221_X1)
+     1    2.81                           _0413_ (net)
+                  0.05    0.00    5.71 ^ _2338_/B2 (OAI21_X1)
+                  0.02    0.02    5.73 v _2338_/ZN (OAI21_X1)
+     1    1.60                           _0000_ (net)
+                  0.02    0.00    5.73 v _2778_/D (DFF_X1)
+                                  5.73   data arrival time
+
+                  0.00    7.00    7.00   clock core_clock (rise edge)
+                          0.00    7.00   clock network delay (ideal)
+                          0.00    7.00   clock reconvergence pessimism
+                                  7.00 ^ _2778_/CK (DFF_X1)
+                         -0.04    6.96   library setup time
+                                  6.96   data required time
+-----------------------------------------------------------------------------
+                                  6.96   data required time
+                                 -5.73   data arrival time
+-----------------------------------------------------------------------------
+                                  1.23   slack (MET)
+
+
+
+==========================================================================
+detailed place report_check_types -max_slew -max_cap -max_fanout -violators
+--------------------------------------------------------------------------
+
+==========================================================================
+detailed place max_slew_check_slack
+--------------------------------------------------------------------------
+0.12096600234508514
+
+==========================================================================
+detailed place max_slew_check_limit
+--------------------------------------------------------------------------
+0.1985349953174591
+
+==========================================================================
+detailed place max_slew_check_slack_limit
+--------------------------------------------------------------------------
+0.6093
+
+==========================================================================
+detailed place max_fanout_check_slack
+--------------------------------------------------------------------------
+1.0000000150474662e+30
+
+==========================================================================
+detailed place max_fanout_check_limit
+--------------------------------------------------------------------------
+1.0000000150474662e+30
+
+==========================================================================
+detailed place max_capacitance_check_slack
+--------------------------------------------------------------------------
+6.036301136016846
+
+==========================================================================
+detailed place max_capacitance_check_limit
+--------------------------------------------------------------------------
+10.47130012512207
+
+==========================================================================
+detailed place max_capacitance_check_slack_limit
+--------------------------------------------------------------------------
+0.5765
+
+==========================================================================
+detailed place max_slew_violation_count
+--------------------------------------------------------------------------
+max slew violation count 0
+
+==========================================================================
+detailed place max_fanout_violation_count
+--------------------------------------------------------------------------
+max fanout violation count 0
+
+==========================================================================
+detailed place max_cap_violation_count
+--------------------------------------------------------------------------
+max cap violation count 0
+
+==========================================================================
+detailed place setup_violation_count
+--------------------------------------------------------------------------
+setup violation count 0
+
+==========================================================================
+detailed place hold_violation_count
+--------------------------------------------------------------------------
+hold violation count 0
+
+==========================================================================
+detailed place critical path delay
+--------------------------------------------------------------------------
+5.7302
+
+==========================================================================
+detailed place critical path slack
+--------------------------------------------------------------------------
+1.2263
+
+==========================================================================
+detailed place slack div critical path delay
+--------------------------------------------------------------------------
+21.400649
+
+==========================================================================
+detailed place report_power
+--------------------------------------------------------------------------
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             1.10e-05   2.24e-07   9.49e-07   1.22e-05   7.2%
+Combinational          5.10e-05   5.83e-05   4.87e-05   1.58e-04  92.8%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  6.20e-05   5.85e-05   4.96e-05   1.70e-04 100.0%
+                          36.4%      34.4%      29.2%
+
+==========================================================================
+detailed place report_design_area
+--------------------------------------------------------------------------
+Design area 2117 u^2 40% utilization.
+
+Elapsed time: 0:00.62[h:]min:sec. CPU time: user 0.60 sys 0.02 (99%). Peak memory: 101004KB.

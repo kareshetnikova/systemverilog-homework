@@ -1,0 +1,60 @@
+
+24. Printing statistics.
+
+=== alu ===
+
+   Number of wires:               1534
+   Number of wire bits:           1570
+   Number of public wires:           6
+   Number of public wire bits:      42
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1291
+     AND2x2_ASAP7_75t_R            122
+     AND2x4_ASAP7_75t_R              2
+     AND3x1_ASAP7_75t_R             47
+     AND4x1_ASAP7_75t_R             11
+     AND5x1_ASAP7_75t_R              2
+     AO211x2_ASAP7_75t_R             5
+     AO21x1_ASAP7_75t_R            108
+     AO221x1_ASAP7_75t_R            18
+     AO222x2_ASAP7_75t_R             1
+     AO22x1_ASAP7_75t_R              1
+     AO31x2_ASAP7_75t_R              4
+     AO32x1_ASAP7_75t_R             21
+     AO33x2_ASAP7_75t_R              1
+     AOI211x1_ASAP7_75t_R           11
+     AOI21x1_ASAP7_75t_R            10
+     AOI221x1_ASAP7_75t_R            7
+     AOI22x1_ASAP7_75t_R             3
+     BUFx2_ASAP7_75t_R              53
+     BUFx3_ASAP7_75t_R               3
+     BUFx6f_ASAP7_75t_R              2
+     DFFLQNx1_ASAP7_75t_R           12
+     FAx1_ASAP7_75t_R               78
+     HAxp5_ASAP7_75t_R             171
+     INVx1_ASAP7_75t_R             195
+     INVx3_ASAP7_75t_R               1
+     MAJx2_ASAP7_75t_R               1
+     NAND2x1_ASAP7_75t_R            54
+     NAND3x1_ASAP7_75t_R             2
+     NOR2x1_ASAP7_75t_R             41
+     NOR2x2_ASAP7_75t_R              1
+     NOR3x1_ASAP7_75t_R              7
+     OA211x2_ASAP7_75t_R            30
+     OA21x2_ASAP7_75t_R             61
+     OA222x2_ASAP7_75t_R             1
+     OA31x2_ASAP7_75t_R              4
+     OAI21x1_ASAP7_75t_R            30
+     OAI22x1_ASAP7_75t_R             6
+     OR2x2_ASAP7_75t_R              34
+     OR3x1_ASAP7_75t_R              36
+     OR4x1_ASAP7_75t_R              13
+     OR4x2_ASAP7_75t_R               1
+     TIELOx1_ASAP7_75t_R             1
+     XNOR2x2_ASAP7_75t_R            60
+     XOR2x2_ASAP7_75t_R             19
+
+   Chip area for module '\alu': 138.801600
+

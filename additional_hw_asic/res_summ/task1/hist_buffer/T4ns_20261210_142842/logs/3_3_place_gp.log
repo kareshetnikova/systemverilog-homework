@@ -1,0 +1,338 @@
+OpenROAD v2.0-4994-g0d653c681 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO GPL-0002] DBU: 2000
+[INFO GPL-0003] SiteSize: 380 2800
+[INFO GPL-0004] CoreAreaLxLy: 2280 2800
+[INFO GPL-0005] CoreAreaUxUy: 620540 618800
+[INFO GPL-0006] NumInstances: 25513
+[INFO GPL-0007] NumPlaceInstances: 24851
+[INFO GPL-0008] NumFixedInstances: 662
+[INFO GPL-0009] NumDummyInstances: 0
+[INFO GPL-0010] NumNets: 29788
+[INFO GPL-0011] NumPins: 89223
+[INFO GPL-0012] DieAreaLxLy: 0 0
+[INFO GPL-0013] DieAreaUxUy: 622820 622820
+[INFO GPL-0014] CoreAreaLxLy: 2280 2800
+[INFO GPL-0015] CoreAreaUxUy: 620540 618800
+[INFO GPL-0016] CoreArea: 380848160000
+[INFO GPL-0017] NonPlaceInstsArea: 704368000
+[INFO GPL-0018] PlaceInstsArea: 162828176000
+[INFO GPL-0019] Util(%): 42.83
+[INFO GPL-0020] StdInstsArea: 162828176000
+[INFO GPL-0021] MacroInstsArea: 0
+[InitialPlace]  Iter: 1 CG residual: 0.00034519 HPWL: 429870421
+[InitialPlace]  Iter: 2 CG residual: 0.00041574 HPWL: 234196581
+[InitialPlace]  Iter: 3 CG residual: 0.00008992 HPWL: 235300758
+[InitialPlace]  Iter: 4 CG residual: 0.00007577 HPWL: 235763643
+[InitialPlace]  Iter: 5 CG residual: 0.00002478 HPWL: 235833952
+[InitialPlace]  Iter: 6 CG residual: 0.00002227 HPWL: 235938346
+[InitialPlace]  Iter: 7 CG residual: 0.00002973 HPWL: 235885855
+[InitialPlace]  Iter: 8 CG residual: 0.00001701 HPWL: 235978642
+[InitialPlace]  Iter: 9 CG residual: 0.00002716 HPWL: 235925537
+[InitialPlace]  Iter: 10 CG residual: 0.00001941 HPWL: 236015231
+[InitialPlace]  Iter: 11 CG residual: 0.00002493 HPWL: 235940747
+[InitialPlace]  Iter: 12 CG residual: 0.00001499 HPWL: 236059769
+[InitialPlace]  Iter: 13 CG residual: 0.00002448 HPWL: 235992295
+[InitialPlace]  Iter: 14 CG residual: 0.00001483 HPWL: 236095429
+[InitialPlace]  Iter: 15 CG residual: 0.00002359 HPWL: 236020600
+[InitialPlace]  Iter: 16 CG residual: 0.00001587 HPWL: 236107629
+[InitialPlace]  Iter: 17 CG residual: 0.00002558 HPWL: 236034556
+[InitialPlace]  Iter: 18 CG residual: 0.00001477 HPWL: 236149293
+[InitialPlace]  Iter: 19 CG residual: 0.00002034 HPWL: 236059873
+[InitialPlace]  Iter: 20 CG residual: 0.00001356 HPWL: 236162369
+[INFO GPL-0031] FillerInit: NumGCells: 29318
+[INFO GPL-0032] FillerInit: NumGNets: 29788
+[INFO GPL-0033] FillerInit: NumGPins: 89223
+[INFO GPL-0023] TargetDensity: 0.50
+[INFO GPL-0024] AveragePlaceInstArea: 6552178
+[INFO GPL-0025] IdealBinArea: 13104356
+[INFO GPL-0026] IdealBinCnt: 29062
+[INFO GPL-0027] TotalBinArea: 380848160000
+[INFO GPL-0028] BinCnt: 128 128
+[INFO GPL-0029] BinSize: 4831 4813
+[INFO GPL-0030] NumBins: 16384
+[NesterovSolve] Iter: 1 overflow: 0.996877 HPWL: 52719383
+[NesterovSolve] Iter: 10 overflow: 0.990723 HPWL: 62943807
+[NesterovSolve] Iter: 20 overflow: 0.989644 HPWL: 70285725
+[NesterovSolve] Iter: 30 overflow: 0.989318 HPWL: 71094160
+[NesterovSolve] Iter: 40 overflow: 0.989232 HPWL: 72371461
+[NesterovSolve] Iter: 50 overflow: 0.989415 HPWL: 71183916
+[NesterovSolve] Iter: 60 overflow: 0.989314 HPWL: 70553392
+[NesterovSolve] Iter: 70 overflow: 0.989149 HPWL: 71025149
+[NesterovSolve] Iter: 80 overflow: 0.989151 HPWL: 71420869
+[NesterovSolve] Iter: 90 overflow: 0.989298 HPWL: 71325132
+[NesterovSolve] Iter: 100 overflow: 0.989309 HPWL: 71125771
+[NesterovSolve] Iter: 110 overflow: 0.989673 HPWL: 71178585
+[NesterovSolve] Iter: 120 overflow: 0.989433 HPWL: 71397921
+[NesterovSolve] Iter: 130 overflow: 0.989566 HPWL: 71496659
+[NesterovSolve] Iter: 140 overflow: 0.989322 HPWL: 71611203
+[NesterovSolve] Iter: 150 overflow: 0.989342 HPWL: 71784883
+[NesterovSolve] Iter: 160 overflow: 0.988742 HPWL: 72592855
+[NesterovSolve] Iter: 170 overflow: 0.988021 HPWL: 74201863
+[NesterovSolve] Iter: 180 overflow: 0.986468 HPWL: 76490471
+[NesterovSolve] Iter: 190 overflow: 0.984723 HPWL: 79479690
+[NesterovSolve] Iter: 200 overflow: 0.98191 HPWL: 83733387
+[NesterovSolve] Iter: 210 overflow: 0.978073 HPWL: 89264190
+[NesterovSolve] Iter: 220 overflow: 0.97299 HPWL: 96560762
+[NesterovSolve] Iter: 230 overflow: 0.966767 HPWL: 105965611
+[NesterovSolve] Iter: 240 overflow: 0.956756 HPWL: 118126377
+[NesterovSolve] Iter: 250 overflow: 0.943813 HPWL: 133411405
+[NesterovSolve] Iter: 260 overflow: 0.924514 HPWL: 151880910
+[NesterovSolve] Iter: 270 overflow: 0.902673 HPWL: 172346410
+[NesterovSolve] Iter: 280 overflow: 0.879066 HPWL: 192987363
+[NesterovSolve] Iter: 290 overflow: 0.850496 HPWL: 213823436
+[NesterovSolve] Iter: 300 overflow: 0.815938 HPWL: 233893042
+[INFO GPL-0100] worst slack -1.73e-10
+[INFO GPL-0103] Weighted 2978 nets.
+[NesterovSolve] Iter: 310 overflow: 0.777647 HPWL: 245679613
+[NesterovSolve] Iter: 320 overflow: 0.740482 HPWL: 258838819
+[NesterovSolve] Iter: 330 overflow: 0.697191 HPWL: 264056788
+[NesterovSolve] Iter: 340 overflow: 0.644601 HPWL: 266255476
+[INFO GPL-0100] worst slack 3.57e-10
+[INFO GPL-0103] Weighted 2978 nets.
+[NesterovSolve] Snapshot saved at iter = 348
+[NesterovSolve] Iter: 350 overflow: 0.595002 HPWL: 265875464
+[NesterovSolve] Iter: 360 overflow: 0.546873 HPWL: 271229236
+[NesterovSolve] Iter: 370 overflow: 0.50371 HPWL: 272133547
+[INFO GPL-0100] worst slack 5.21e-10
+[INFO GPL-0103] Weighted 2979 nets.
+[NesterovSolve] Iter: 380 overflow: 0.451572 HPWL: 271163395
+[NesterovSolve] Iter: 390 overflow: 0.41391 HPWL: 264864602
+[NesterovSolve] Iter: 400 overflow: 0.38074 HPWL: 263352998
+[NesterovSolve] Iter: 410 overflow: 0.337551 HPWL: 261171961
+[NesterovSolve] Iter: 420 overflow: 0.305165 HPWL: 258609882
+[NesterovSolve] Iter: 430 overflow: 0.281403 HPWL: 255993080
+[INFO GPL-0100] worst slack 7.18e-10
+[INFO GPL-0103] Weighted 2978 nets.
+[NesterovSolve] Iter: 440 overflow: 0.244256 HPWL: 253885339
+[NesterovSolve] Iter: 450 overflow: 0.222795 HPWL: 251892170
+[INFO GPL-0100] worst slack 7.45e-10
+[INFO GPL-0103] Weighted 2976 nets.
+[INFO GPL-0075] Routability numCall: 1 inflationIterCnt: 1 bloatIterCnt: 0
+[INFO GPL-0036] TileLxLy: 0 0
+[INFO GPL-0037] TileSize: 4200 4200
+[INFO GPL-0038] TileCnt: 148 148
+[INFO GPL-0039] numRoutingLayers: 10
+[INFO GPL-0040] NumTiles: 21904
+[INFO GPL-0063] TotalRouteOverflowH2: 0.14285719394683838
+[INFO GPL-0064] TotalRouteOverflowV2: 0
+[INFO GPL-0065] OverflowTileCnt2: 1
+[INFO GPL-0066] 0.5%RC: 1.00045207972768
+[INFO GPL-0067] 1.0%RC: 1.0002263980886639
+[INFO GPL-0068] 2.0%RC: 1.000113199044332
+[INFO GPL-0069] 5.0%RC: 1.0000453083393426
+[INFO GPL-0070] 0.5rcK: 1
+[INFO GPL-0071] 1.0rcK: 1
+[INFO GPL-0072] 2.0rcK: 0
+[INFO GPL-0073] 5.0rcK: 0
+[INFO GPL-0074] FinalRC: 1.0003393
+[NesterovSolve] Iter: 460 overflow: 0.193352 HPWL: 250213863
+[NesterovSolve] Iter: 470 overflow: 0.169622 HPWL: 250364397
+[NesterovSolve] Iter: 480 overflow: 0.147267 HPWL: 249837074
+[INFO GPL-0100] worst slack 7.25e-10
+[INFO GPL-0103] Weighted 2979 nets.
+[NesterovSolve] Iter: 490 overflow: 0.127642 HPWL: 249661573
+[NesterovSolve] Iter: 500 overflow: 0.110946 HPWL: 249493877
+[NesterovSolve] Finished with Overflow: 0.098850
+
+==========================================================================
+global place report_tns
+--------------------------------------------------------------------------
+tns -543.26
+
+==========================================================================
+global place report_wns
+--------------------------------------------------------------------------
+wns -28.61
+
+==========================================================================
+global place report_worst_slack
+--------------------------------------------------------------------------
+worst slack -28.61
+
+==========================================================================
+global place report_checks -path_delay min
+--------------------------------------------------------------------------
+Startpoint: _50996_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _50444_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                  0.00    0.00    0.00 ^ _50996_/CK (DFF_X1)
+                  0.01    0.06    0.06 ^ _50996_/QN (DFF_X1)
+     1    1.73                           _00007_ (net)
+                  0.01    0.00    0.06 ^ _39278_/A2 (NOR3_X1)
+                  0.01    0.02    0.08 v _39278_/ZN (NOR3_X1)
+     1    9.33                           _00298_ (net)
+                  0.01    0.00    0.08 v _50444_/D (DFF_X1)
+                                  0.08   data arrival time
+
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          0.00    0.00   clock reconvergence pessimism
+                                  0.00 ^ _50444_/CK (DFF_X1)
+                          0.00    0.00   library hold time
+                                  0.00   data required time
+-----------------------------------------------------------------------------
+                                  0.00   data required time
+                                 -0.08   data arrival time
+-----------------------------------------------------------------------------
+                                  0.08   slack (MET)
+
+
+
+==========================================================================
+global place report_checks -path_delay max
+--------------------------------------------------------------------------
+Startpoint: read_addr[0] (input port clocked by core_clock)
+Endpoint: _55039_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          0.80    0.80 v input external delay
+                  0.00    0.00    0.80 v read_addr[0] (in)
+  2433 5025.99                           read_addr[0] (net)
+                  0.94    0.77    1.57 v _39327_/A (INV_X1)
+                  0.00   29.22   30.78 ^ _39327_/ZN (INV_X1)
+  2432 5248.59                           _11694_ (net)
+                  0.00    1.38   32.16 ^ _43616_/A1 (NAND2_X1)
+                  0.01    0.01   32.17 v _43616_/ZN (NAND2_X1)
+     1    1.69                           _15977_ (net)
+                  0.01    0.00   32.17 v _43618_/A1 (NAND3_X1)
+                  1.37    0.01   32.19 ^ _43618_/ZN (NAND3_X1)
+     1    1.71                           _15979_ (net)
+                  1.37    0.00   32.19 ^ _43619_/A2 (NAND3_X1)
+                  0.18    0.07   32.26 v _43619_/ZN (NAND3_X1)
+     1    1.98                           _15980_ (net)
+                  0.18    0.00   32.26 v _43620_/A2 (NAND3_X1)
+                  0.19    0.07   32.33 ^ _43620_/ZN (NAND3_X1)
+     1    4.26                           _15981_ (net)
+                  0.19    0.00   32.33 ^ _43621_/A2 (NAND3_X1)
+                  0.12    0.07   32.40 v _43621_/ZN (NAND3_X1)
+     1    6.53                           _15982_ (net)
+                  0.12    0.00   32.40 v _43655_/A1 (NAND3_X1)
+                  0.06    0.08   32.48 ^ _43655_/ZN (NAND3_X1)
+     1   10.01                           _16016_ (net)
+                  0.06    0.00   32.48 ^ _43656_/A2 (NAND3_X1)
+                  0.03    0.03   32.51 v _43656_/ZN (NAND3_X1)
+     1    1.59                           _16017_ (net)
+                  0.03    0.00   32.51 v _43793_/A1 (NAND2_X1)
+                  0.01    0.02   32.54 ^ _43793_/ZN (NAND2_X1)
+     1    1.71                           _16154_ (net)
+                  0.01    0.00   32.54 ^ _43794_/A1 (NAND2_X1)
+                  0.01    0.01   32.55 v _43794_/ZN (NAND2_X1)
+     1    1.69                           _16155_ (net)
+                  0.01    0.00   32.55 v _43795_/B2 (AOI21_X1)
+                  0.02    0.03   32.58 ^ _43795_/ZN (AOI21_X1)
+     1    1.21                           _04893_ (net)
+                  0.02    0.00   32.58 ^ _55039_/D (DFF_X1)
+                                 32.58   data arrival time
+
+                  0.00    4.00    4.00   clock core_clock (rise edge)
+                          0.00    4.00   clock network delay (ideal)
+                          0.00    4.00   clock reconvergence pessimism
+                                  4.00 ^ _55039_/CK (DFF_X1)
+                         -0.03    3.97   library setup time
+                                  3.97   data required time
+-----------------------------------------------------------------------------
+                                  3.97   data required time
+                                -32.58   data arrival time
+-----------------------------------------------------------------------------
+                                -28.61   slack (VIOLATED)
+
+
+
+==========================================================================
+global place report_checks -unconstrained
+--------------------------------------------------------------------------
+Startpoint: read_addr[0] (input port clocked by core_clock)
+Endpoint: _55039_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          0.80    0.80 v input external delay
+                  0.00    0.00    0.80 v read_addr[0] (in)
+  2433 5025.99                           read_addr[0] (net)
+                  0.94    0.77    1.57 v _39327_/A (INV_X1)
+                  0.00   29.22   30.78 ^ _39327_/ZN (INV_X1)
+  2432 5248.59                           _11694_ (net)
+                  0.00    1.38   32.16 ^ _43616_/A1 (NAND2_X1)
+                  0.01    0.01   32.17 v _43616_/ZN (NAND2_X1)
+     1    1.69                           _15977_ (net)
+                  0.01    0.00   32.17 v _43618_/A1 (NAND3_X1)
+                  1.37    0.01   32.19 ^ _43618_/ZN (NAND3_X1)
+     1    1.71                           _15979_ (net)
+                  1.37    0.00   32.19 ^ _43619_/A2 (NAND3_X1)
+                  0.18    0.07   32.26 v _43619_/ZN (NAND3_X1)
+     1    1.98                           _15980_ (net)
+                  0.18    0.00   32.26 v _43620_/A2 (NAND3_X1)
+                  0.19    0.07   32.33 ^ _43620_/ZN (NAND3_X1)
+     1    4.26                           _15981_ (net)
+                  0.19    0.00   32.33 ^ _43621_/A2 (NAND3_X1)
+                  0.12    0.07   32.40 v _43621_/ZN (NAND3_X1)
+     1    6.53                           _15982_ (net)
+                  0.12    0.00   32.40 v _43655_/A1 (NAND3_X1)
+                  0.06    0.08   32.48 ^ _43655_/ZN (NAND3_X1)
+     1   10.01                           _16016_ (net)
+                  0.06    0.00   32.48 ^ _43656_/A2 (NAND3_X1)
+                  0.03    0.03   32.51 v _43656_/ZN (NAND3_X1)
+     1    1.59                           _16017_ (net)
+                  0.03    0.00   32.51 v _43793_/A1 (NAND2_X1)
+                  0.01    0.02   32.54 ^ _43793_/ZN (NAND2_X1)
+     1    1.71                           _16154_ (net)
+                  0.01    0.00   32.54 ^ _43794_/A1 (NAND2_X1)
+                  0.01    0.01   32.55 v _43794_/ZN (NAND2_X1)
+     1    1.69                           _16155_ (net)
+                  0.01    0.00   32.55 v _43795_/B2 (AOI21_X1)
+                  0.02    0.03   32.58 ^ _43795_/ZN (AOI21_X1)
+     1    1.21                           _04893_ (net)
+                  0.02    0.00   32.58 ^ _55039_/D (DFF_X1)
+                                 32.58   data arrival time
+
+                  0.00    4.00    4.00   clock core_clock (rise edge)
+                          0.00    4.00   clock network delay (ideal)
+                          0.00    4.00   clock reconvergence pessimism
+                                  4.00 ^ _55039_/CK (DFF_X1)
+                         -0.03    3.97   library setup time
+                                  3.97   data required time
+-----------------------------------------------------------------------------
+                                  3.97   data required time
+                                -32.58   data arrival time
+-----------------------------------------------------------------------------
+                                -28.61   slack (VIOLATED)
+
+
+
+==========================================================================
+global place report_power
+--------------------------------------------------------------------------
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             5.63e-03   2.72e-04   3.87e-04   6.29e-03  34.4%
+Combinational          1.07e-02   9.17e-04   3.80e-04   1.20e-02  65.6%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.63e-02   1.19e-03   7.67e-04   1.83e-02 100.0%
+                          89.3%       6.5%       4.2%
+
+==========================================================================
+global place report_design_area
+--------------------------------------------------------------------------
+Design area 40883 u^2 43% utilization.
+
+Elapsed time: 0:41.20[h:]min:sec. CPU time: user 40.77 sys 0.39 (99%). Peak memory: 403176KB.

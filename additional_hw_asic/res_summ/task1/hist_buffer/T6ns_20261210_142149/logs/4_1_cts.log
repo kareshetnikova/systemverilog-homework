@@ -1,0 +1,1197 @@
+OpenROAD v2.0-4994-g0d653c681 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO CTS-0049] Characterization buffer is: BUF_X4.
+[INFO CTS-0039] Number of created patterns = 11880.
+[INFO CTS-0084] Compiling LUT.
+Min. len    Max. len    Min. cap    Max. cap    Min. slew   Max. slew
+2           8           1           34          1           14          
+[WARNING CTS-0043] 1584 wires are pure wire and no slew degradation.
+TritonCTS forced slew degradation on these wires.
+[INFO CTS-0046]     Number of wire segments: 11880.
+[INFO CTS-0047]     Number of keys in characterization LUT: 1600.
+[INFO CTS-0048]     Actual min input cap: 1.
+[INFO CTS-0007] Net "clk" found for clock "core_clock".
+[INFO CTS-0010]  Clock net "clk" has 4893 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 1 buffer(s) types.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 4893.
+[INFO CTS-0029]  Sinks will be clustered in groups of up to 30 and with maximum cluster diameter of 100.0 um.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0019]  Total number of sinks after clustering: 164.
+[INFO CTS-0024]  Normalized sink region: [(1.5571, 1.86667), (42.3736, 42.88)].
+[INFO CTS-0025]     Width:  40.8165.
+[INFO CTS-0026]     Height: 41.0133.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 82
+    Sub-region size: 40.8165 X 20.5067
+[INFO CTS-0034]     Segment length (rounded): 10.
+    Key: 299 inSlew: 1 inCap: 2 outSlew: 2 load: 1 length: 8 delay: 1
+    Key: 0 inSlew: 1 inCap: 1 outSlew: 2 load: 1 length: 2 delay: 1
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 41
+    Sub-region size: 20.4083 X 20.5067
+[INFO CTS-0034]     Segment length (rounded): 10.
+    Key: 345 inSlew: 2 inCap: 2 outSlew: 3 load: 1 length: 8 delay: 1
+    Key: 3 inSlew: 3 inCap: 1 outSlew: 1 load: 1 length: 2 delay: 28
+      location: 1 buffer: BUF_X4
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 21
+    Sub-region size: 20.4083 X 10.2533
+[INFO CTS-0034]     Segment length (rounded): 6.
+    Key: 136 inSlew: 1 inCap: 2 outSlew: 2 load: 1 length: 6 delay: 1
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 11
+    Sub-region size: 10.2041 X 10.2533
+[INFO CTS-0034]     Segment length (rounded): 6.
+    Key: 136 inSlew: 1 inCap: 2 outSlew: 2 load: 1 length: 6 delay: 1
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 164.
+[INFO CTS-0036]  Average source sink dist: 26485.26 dbu.
+[INFO CTS-0037]  Number of outlier sinks: 5.
+[INFO CTS-0018]     Created 190 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 5.
+[INFO CTS-0015]     Created 190 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 3:1, 8:1, 9:5, 10:3, 11:3, 12:4, 30:163..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 4893
+[INFO CTS-0100]  Leaf buffers 164
+[INFO CTS-0101]  Average sink wire length 521.81 um
+[INFO CTS-0102]  Path depth 4 - 5
+
+==========================================================================
+cts pre-repair report_tns
+--------------------------------------------------------------------------
+tns 0.00
+
+==========================================================================
+cts pre-repair report_wns
+--------------------------------------------------------------------------
+wns 0.00
+
+==========================================================================
+cts pre-repair report_worst_slack
+--------------------------------------------------------------------------
+worst slack 3.92
+
+==========================================================================
+cts pre-repair report_clock_skew
+--------------------------------------------------------------------------
+Clock core_clock
+Latency      CRPR       Skew
+_50996_/CK ^
+   0.21
+_54126_/CK ^
+   0.18      0.00       0.03
+
+
+==========================================================================
+cts pre-repair report_checks -path_delay min
+--------------------------------------------------------------------------
+Startpoint: _50996_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _50444_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock source latency
+                  0.00    0.00    0.00 ^ clk (in)
+     1   36.59                           clk (net)
+                  0.01    0.01    0.01 ^ clkbuf_0_clk/A (BUF_X4)
+                  0.02    0.04    0.04 ^ clkbuf_0_clk/Z (BUF_X4)
+     4   36.09                           clknet_0_clk (net)
+                  0.02    0.00    0.05 ^ clkbuf_2_2_0_clk/A (BUF_X4)
+                  0.03    0.05    0.09 ^ clkbuf_2_2_0_clk/Z (BUF_X4)
+     4   44.32                           clknet_2_2_0_clk (net)
+                  0.03    0.00    0.09 ^ clkbuf_4_11__f_clk/A (BUF_X4)
+                  0.04    0.06    0.16 ^ clkbuf_4_11__f_clk/Z (BUF_X4)
+    12   69.43                           clknet_4_11__leaf_clk (net)
+                  0.04    0.00    0.16 ^ clkbuf_leaf_55_clk/A (BUF_X4)
+                  0.03    0.05    0.21 ^ clkbuf_leaf_55_clk/Z (BUF_X4)
+    30   42.73                           clknet_leaf_55_clk (net)
+                  0.03    0.00    0.21 ^ _50996_/CK (DFF_X2)
+                  0.01    0.08    0.29 ^ _50996_/QN (DFF_X2)
+     1    3.71                           _00007_ (net)
+                  0.01    0.00    0.29 ^ _39278_/A2 (NOR3_X2)
+                  0.01    0.01    0.31 v _39278_/ZN (NOR3_X2)
+     1    7.88                           _00298_ (net)
+                  0.01    0.00    0.31 v _50444_/D (DFF_X1)
+                                  0.31   data arrival time
+
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock source latency
+                  0.00    0.00    0.00 ^ clk (in)
+     1   36.59                           clk (net)
+                  0.01    0.01    0.01 ^ clkbuf_0_clk/A (BUF_X4)
+                  0.02    0.04    0.04 ^ clkbuf_0_clk/Z (BUF_X4)
+     4   36.09                           clknet_0_clk (net)
+                  0.02    0.00    0.05 ^ clkbuf_2_2_0_clk/A (BUF_X4)
+                  0.03    0.05    0.09 ^ clkbuf_2_2_0_clk/Z (BUF_X4)
+     4   44.32                           clknet_2_2_0_clk (net)
+                  0.03    0.00    0.09 ^ clkbuf_4_11__f_clk/A (BUF_X4)
+                  0.04    0.06    0.16 ^ clkbuf_4_11__f_clk/Z (BUF_X4)
+    12   69.43                           clknet_4_11__leaf_clk (net)
+                  0.04    0.00    0.16 ^ clkbuf_leaf_52_clk/A (BUF_X4)
+                  0.03    0.05    0.21 ^ clkbuf_leaf_52_clk/Z (BUF_X4)
+    30   42.26                           clknet_leaf_52_clk (net)
+                  0.03    0.00    0.21 ^ _50444_/CK (DFF_X1)
+                          0.00    0.21   clock reconvergence pessimism
+                          0.01    0.22   library hold time
+                                  0.22   data required time
+-----------------------------------------------------------------------------
+                                  0.22   data required time
+                                 -0.31   data arrival time
+-----------------------------------------------------------------------------
+                                  0.09   slack (MET)
+
+
+
+==========================================================================
+cts pre-repair report_checks -path_delay max
+--------------------------------------------------------------------------
+Startpoint: read_addr[2] (input port clocked by core_clock)
+Endpoint: _55047_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (propagated)
+                          1.20    1.20 v input external delay
+                  0.00    0.00    1.20 v read_addr[2] (in)
+     1   23.98                           read_addr[2] (net)
+                  0.00    0.00    1.20 v input23/A (BUF_X32)
+                  0.01    0.02    1.22 v input23/Z (BUF_X32)
+   609 1554.27                           net23 (net)
+                  0.53    0.43    1.66 v _39379_/A (INV_X32)
+                  0.09    0.13    1.78 ^ _39379_/ZN (INV_X32)
+    35  124.73                           _11746_ (net)
+                  0.09    0.00    1.79 ^ max_length158/A (BUF_X32)
+                  0.01    0.04    1.82 ^ max_length158/Z (BUF_X32)
+    63  203.36                           net158 (net)
+                  0.02    0.01    1.84 ^ max_length155/A (BUF_X32)
+                  0.01    0.02    1.86 ^ max_length155/Z (BUF_X32)
+    37  159.31                           net155 (net)
+                  0.03    0.03    1.89 ^ max_length151/A (BUF_X32)
+                  0.01    0.03    1.92 ^ max_length151/Z (BUF_X32)
+    63  170.29                           net151 (net)
+                  0.02    0.02    1.93 ^ max_length150/A (BUF_X16)
+                  0.01    0.03    1.96 ^ max_length150/Z (BUF_X16)
+    55  142.35                           net150 (net)
+                  0.04    0.03    1.99 ^ _48081_/A3 (NAND3_X1)
+                  0.02    0.03    2.02 v _48081_/ZN (NAND3_X1)
+     1    3.43                           _20434_ (net)
+                  0.02    0.00    2.02 v _48089_/A1 (NAND3_X1)
+                  0.08    0.02    2.05 ^ _48089_/ZN (NAND3_X1)
+     1    3.30                           _20442_ (net)
+                  0.08    0.00    2.05 ^ _48090_/A2 (NAND3_X1)
+                  0.06    0.04    2.09 v _48090_/ZN (NAND3_X1)
+     1    3.33                           _20443_ (net)
+                  0.06    0.00    2.09 v _48091_/A2 (NAND3_X2)
+                  0.05    0.05    2.13 ^ _48091_/ZN (NAND3_X2)
+     1    8.08                           _20444_ (net)
+                  0.05    0.00    2.14 ^ _48092_/A2 (NAND3_X1)
+                  0.02    0.04    2.18 v _48092_/ZN (NAND3_X1)
+     1    5.97                           _20445_ (net)
+                  0.02    0.00    2.18 v _48093_/A2 (NAND2_X1)
+                  0.01    0.02    2.20 ^ _48093_/ZN (NAND2_X1)
+     1    1.69                           _20446_ (net)
+                  0.01    0.00    2.20 ^ _48094_/A1 (NAND2_X1)
+                  0.01    0.01    2.22 v _48094_/ZN (NAND2_X1)
+     1    1.70                           _20447_ (net)
+                  0.01    0.00    2.22 v _48095_/B2 (AOI21_X1)
+                  0.02    0.03    2.25 ^ _48095_/ZN (AOI21_X1)
+     1    1.26                           _04901_ (net)
+                  0.02    0.00    2.25 ^ _55047_/D (DFF_X2)
+                                  2.25   data arrival time
+
+                          6.00    6.00   clock core_clock (rise edge)
+                          0.00    6.00   clock source latency
+                  0.00    0.00    6.00 ^ clk (in)
+     1   36.59                           clk (net)
+                  0.01    0.01    6.01 ^ clkbuf_0_clk/A (BUF_X4)
+                  0.02    0.04    6.04 ^ clkbuf_0_clk/Z (BUF_X4)
+     4   36.09                           clknet_0_clk (net)
+                  0.02    0.00    6.05 ^ clkbuf_2_2_0_clk/A (BUF_X4)
+                  0.03    0.05    6.09 ^ clkbuf_2_2_0_clk/Z (BUF_X4)
+     4   44.32                           clknet_2_2_0_clk (net)
+                  0.03    0.00    6.09 ^ clkbuf_4_9__f_clk/A (BUF_X4)
+                  0.03    0.06    6.15 ^ clkbuf_4_9__f_clk/Z (BUF_X4)
+     9   55.64                           clknet_4_9__leaf_clk (net)
+                  0.03    0.00    6.15 ^ clkbuf_leaf_24_clk/A (BUF_X4)
+                  0.03    0.05    6.20 ^ clkbuf_leaf_24_clk/Z (BUF_X4)
+    30   44.03                           clknet_leaf_24_clk (net)
+                  0.03    0.00    6.20 ^ _55047_/CK (DFF_X2)
+                          0.00    6.20   clock reconvergence pessimism
+                         -0.03    6.17   library setup time
+                                  6.17   data required time
+-----------------------------------------------------------------------------
+                                  6.17   data required time
+                                 -2.25   data arrival time
+-----------------------------------------------------------------------------
+                                  3.92   slack (MET)
+
+
+
+==========================================================================
+cts pre-repair report_checks -unconstrained
+--------------------------------------------------------------------------
+Startpoint: read_addr[2] (input port clocked by core_clock)
+Endpoint: _55047_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (propagated)
+                          1.20    1.20 v input external delay
+                  0.00    0.00    1.20 v read_addr[2] (in)
+     1   23.98                           read_addr[2] (net)
+                  0.00    0.00    1.20 v input23/A (BUF_X32)
+                  0.01    0.02    1.22 v input23/Z (BUF_X32)
+   609 1554.27                           net23 (net)
+                  0.53    0.43    1.66 v _39379_/A (INV_X32)
+                  0.09    0.13    1.78 ^ _39379_/ZN (INV_X32)
+    35  124.73                           _11746_ (net)
+                  0.09    0.00    1.79 ^ max_length158/A (BUF_X32)
+                  0.01    0.04    1.82 ^ max_length158/Z (BUF_X32)
+    63  203.36                           net158 (net)
+                  0.02    0.01    1.84 ^ max_length155/A (BUF_X32)
+                  0.01    0.02    1.86 ^ max_length155/Z (BUF_X32)
+    37  159.31                           net155 (net)
+                  0.03    0.03    1.89 ^ max_length151/A (BUF_X32)
+                  0.01    0.03    1.92 ^ max_length151/Z (BUF_X32)
+    63  170.29                           net151 (net)
+                  0.02    0.02    1.93 ^ max_length150/A (BUF_X16)
+                  0.01    0.03    1.96 ^ max_length150/Z (BUF_X16)
+    55  142.35                           net150 (net)
+                  0.04    0.03    1.99 ^ _48081_/A3 (NAND3_X1)
+                  0.02    0.03    2.02 v _48081_/ZN (NAND3_X1)
+     1    3.43                           _20434_ (net)
+                  0.02    0.00    2.02 v _48089_/A1 (NAND3_X1)
+                  0.08    0.02    2.05 ^ _48089_/ZN (NAND3_X1)
+     1    3.30                           _20442_ (net)
+                  0.08    0.00    2.05 ^ _48090_/A2 (NAND3_X1)
+                  0.06    0.04    2.09 v _48090_/ZN (NAND3_X1)
+     1    3.33                           _20443_ (net)
+                  0.06    0.00    2.09 v _48091_/A2 (NAND3_X2)
+                  0.05    0.05    2.13 ^ _48091_/ZN (NAND3_X2)
+     1    8.08                           _20444_ (net)
+                  0.05    0.00    2.14 ^ _48092_/A2 (NAND3_X1)
+                  0.02    0.04    2.18 v _48092_/ZN (NAND3_X1)
+     1    5.97                           _20445_ (net)
+                  0.02    0.00    2.18 v _48093_/A2 (NAND2_X1)
+                  0.01    0.02    2.20 ^ _48093_/ZN (NAND2_X1)
+     1    1.69                           _20446_ (net)
+                  0.01    0.00    2.20 ^ _48094_/A1 (NAND2_X1)
+                  0.01    0.01    2.22 v _48094_/ZN (NAND2_X1)
+     1    1.70                           _20447_ (net)
+                  0.01    0.00    2.22 v _48095_/B2 (AOI21_X1)
+                  0.02    0.03    2.25 ^ _48095_/ZN (AOI21_X1)
+     1    1.26                           _04901_ (net)
+                  0.02    0.00    2.25 ^ _55047_/D (DFF_X2)
+                                  2.25   data arrival time
+
+                          6.00    6.00   clock core_clock (rise edge)
+                          0.00    6.00   clock source latency
+                  0.00    0.00    6.00 ^ clk (in)
+     1   36.59                           clk (net)
+                  0.01    0.01    6.01 ^ clkbuf_0_clk/A (BUF_X4)
+                  0.02    0.04    6.04 ^ clkbuf_0_clk/Z (BUF_X4)
+     4   36.09                           clknet_0_clk (net)
+                  0.02    0.00    6.05 ^ clkbuf_2_2_0_clk/A (BUF_X4)
+                  0.03    0.05    6.09 ^ clkbuf_2_2_0_clk/Z (BUF_X4)
+     4   44.32                           clknet_2_2_0_clk (net)
+                  0.03    0.00    6.09 ^ clkbuf_4_9__f_clk/A (BUF_X4)
+                  0.03    0.06    6.15 ^ clkbuf_4_9__f_clk/Z (BUF_X4)
+     9   55.64                           clknet_4_9__leaf_clk (net)
+                  0.03    0.00    6.15 ^ clkbuf_leaf_24_clk/A (BUF_X4)
+                  0.03    0.05    6.20 ^ clkbuf_leaf_24_clk/Z (BUF_X4)
+    30   44.03                           clknet_leaf_24_clk (net)
+                  0.03    0.00    6.20 ^ _55047_/CK (DFF_X2)
+                          0.00    6.20   clock reconvergence pessimism
+                         -0.03    6.17   library setup time
+                                  6.17   data required time
+-----------------------------------------------------------------------------
+                                  6.17   data required time
+                                 -2.25   data arrival time
+-----------------------------------------------------------------------------
+                                  3.92   slack (MET)
+
+
+
+==========================================================================
+cts pre-repair report_check_types -max_slew -max_cap -max_fanout -violators
+--------------------------------------------------------------------------
+
+==========================================================================
+cts pre-repair max_slew_check_slack
+--------------------------------------------------------------------------
+0.08247711509466171
+
+==========================================================================
+cts pre-repair max_slew_check_limit
+--------------------------------------------------------------------------
+0.1985349953174591
+
+==========================================================================
+cts pre-repair max_slew_check_slack_limit
+--------------------------------------------------------------------------
+0.4154
+
+==========================================================================
+cts pre-repair max_fanout_check_slack
+--------------------------------------------------------------------------
+1.0000000150474662e+30
+
+==========================================================================
+cts pre-repair max_fanout_check_limit
+--------------------------------------------------------------------------
+1.0000000150474662e+30
+
+==========================================================================
+cts pre-repair max_capacitance_check_slack
+--------------------------------------------------------------------------
+6.804710388183594
+
+==========================================================================
+cts pre-repair max_capacitance_check_limit
+--------------------------------------------------------------------------
+106.81099700927734
+
+==========================================================================
+cts pre-repair max_capacitance_check_slack_limit
+--------------------------------------------------------------------------
+0.0637
+
+==========================================================================
+cts pre-repair max_slew_violation_count
+--------------------------------------------------------------------------
+max slew violation count 0
+
+==========================================================================
+cts pre-repair max_fanout_violation_count
+--------------------------------------------------------------------------
+max fanout violation count 0
+
+==========================================================================
+cts pre-repair max_cap_violation_count
+--------------------------------------------------------------------------
+max cap violation count 0
+
+==========================================================================
+cts pre-repair setup_violation_count
+--------------------------------------------------------------------------
+setup violation count 0
+
+==========================================================================
+cts pre-repair hold_violation_count
+--------------------------------------------------------------------------
+hold violation count 0
+
+==========================================================================
+cts pre-repair critical path delay
+--------------------------------------------------------------------------
+2.2456
+
+==========================================================================
+cts pre-repair critical path slack
+--------------------------------------------------------------------------
+3.9234
+
+==========================================================================
+cts pre-repair slack div critical path delay
+--------------------------------------------------------------------------
+174.714998
+
+==========================================================================
+cts pre-repair report_power
+--------------------------------------------------------------------------
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             3.72e-03   1.83e-04   3.88e-04   4.29e-03  48.5%
+Combinational          1.54e-03   2.48e-03   5.38e-04   4.56e-03  51.5%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  5.27e-03   2.67e-03   9.25e-04   8.86e-03 100.0%
+                          59.4%      30.1%      10.4%
+
+==========================================================================
+cts pre-repair report_design_area
+--------------------------------------------------------------------------
+Design area 44286 u^2 47% utilization.
+
+[INFO RSZ-0058] Using max wire length 661um.
+
+==========================================================================
+cts post-repair report_tns
+--------------------------------------------------------------------------
+tns 0.00
+
+==========================================================================
+cts post-repair report_wns
+--------------------------------------------------------------------------
+wns 0.00
+
+==========================================================================
+cts post-repair report_worst_slack
+--------------------------------------------------------------------------
+worst slack 3.92
+
+==========================================================================
+cts post-repair report_clock_skew
+--------------------------------------------------------------------------
+Clock core_clock
+Latency      CRPR       Skew
+_50996_/CK ^
+   0.21
+_54126_/CK ^
+   0.18      0.00       0.03
+
+
+==========================================================================
+cts post-repair report_checks -path_delay min
+--------------------------------------------------------------------------
+Startpoint: _50996_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _50444_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock source latency
+                  0.00    0.00    0.00 ^ clk (in)
+     1   36.59                           clk (net)
+                  0.01    0.01    0.01 ^ clkbuf_0_clk/A (BUF_X4)
+                  0.02    0.04    0.04 ^ clkbuf_0_clk/Z (BUF_X4)
+     4   36.09                           clknet_0_clk (net)
+                  0.02    0.00    0.05 ^ clkbuf_2_2_0_clk/A (BUF_X4)
+                  0.03    0.05    0.09 ^ clkbuf_2_2_0_clk/Z (BUF_X4)
+     4   44.32                           clknet_2_2_0_clk (net)
+                  0.03    0.00    0.09 ^ clkbuf_4_11__f_clk/A (BUF_X4)
+                  0.04    0.06    0.16 ^ clkbuf_4_11__f_clk/Z (BUF_X4)
+    12   69.43                           clknet_4_11__leaf_clk (net)
+                  0.04    0.00    0.16 ^ clkbuf_leaf_55_clk/A (BUF_X4)
+                  0.03    0.05    0.21 ^ clkbuf_leaf_55_clk/Z (BUF_X4)
+    30   42.73                           clknet_leaf_55_clk (net)
+                  0.03    0.00    0.21 ^ _50996_/CK (DFF_X2)
+                  0.01    0.08    0.29 ^ _50996_/QN (DFF_X2)
+     1    3.71                           _00007_ (net)
+                  0.01    0.00    0.29 ^ _39278_/A2 (NOR3_X2)
+                  0.01    0.01    0.31 v _39278_/ZN (NOR3_X2)
+     1    7.88                           _00298_ (net)
+                  0.01    0.00    0.31 v _50444_/D (DFF_X1)
+                                  0.31   data arrival time
+
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock source latency
+                  0.00    0.00    0.00 ^ clk (in)
+     1   36.59                           clk (net)
+                  0.01    0.01    0.01 ^ clkbuf_0_clk/A (BUF_X4)
+                  0.02    0.04    0.04 ^ clkbuf_0_clk/Z (BUF_X4)
+     4   36.09                           clknet_0_clk (net)
+                  0.02    0.00    0.05 ^ clkbuf_2_2_0_clk/A (BUF_X4)
+                  0.03    0.05    0.09 ^ clkbuf_2_2_0_clk/Z (BUF_X4)
+     4   44.32                           clknet_2_2_0_clk (net)
+                  0.03    0.00    0.09 ^ clkbuf_4_11__f_clk/A (BUF_X4)
+                  0.04    0.06    0.16 ^ clkbuf_4_11__f_clk/Z (BUF_X4)
+    12   69.43                           clknet_4_11__leaf_clk (net)
+                  0.04    0.00    0.16 ^ clkbuf_leaf_52_clk/A (BUF_X4)
+                  0.03    0.05    0.21 ^ clkbuf_leaf_52_clk/Z (BUF_X4)
+    30   42.26                           clknet_leaf_52_clk (net)
+                  0.03    0.00    0.21 ^ _50444_/CK (DFF_X1)
+                          0.00    0.21   clock reconvergence pessimism
+                          0.01    0.22   library hold time
+                                  0.22   data required time
+-----------------------------------------------------------------------------
+                                  0.22   data required time
+                                 -0.31   data arrival time
+-----------------------------------------------------------------------------
+                                  0.09   slack (MET)
+
+
+
+==========================================================================
+cts post-repair report_checks -path_delay max
+--------------------------------------------------------------------------
+Startpoint: read_addr[2] (input port clocked by core_clock)
+Endpoint: _55047_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (propagated)
+                          1.20    1.20 v input external delay
+                  0.00    0.00    1.20 v read_addr[2] (in)
+     1   23.98                           read_addr[2] (net)
+                  0.00    0.00    1.20 v input23/A (BUF_X32)
+                  0.01    0.02    1.22 v input23/Z (BUF_X32)
+   609 1554.27                           net23 (net)
+                  0.53    0.43    1.66 v _39379_/A (INV_X32)
+                  0.09    0.13    1.78 ^ _39379_/ZN (INV_X32)
+    35  124.73                           _11746_ (net)
+                  0.09    0.00    1.79 ^ max_length158/A (BUF_X32)
+                  0.01    0.04    1.82 ^ max_length158/Z (BUF_X32)
+    63  203.36                           net158 (net)
+                  0.02    0.01    1.84 ^ max_length155/A (BUF_X32)
+                  0.01    0.02    1.86 ^ max_length155/Z (BUF_X32)
+    37  159.31                           net155 (net)
+                  0.03    0.03    1.89 ^ max_length151/A (BUF_X32)
+                  0.01    0.03    1.92 ^ max_length151/Z (BUF_X32)
+    63  170.29                           net151 (net)
+                  0.02    0.02    1.93 ^ max_length150/A (BUF_X16)
+                  0.01    0.03    1.96 ^ max_length150/Z (BUF_X16)
+    55  142.35                           net150 (net)
+                  0.04    0.03    1.99 ^ _48081_/A3 (NAND3_X1)
+                  0.02    0.03    2.02 v _48081_/ZN (NAND3_X1)
+     1    3.43                           _20434_ (net)
+                  0.02    0.00    2.02 v _48089_/A1 (NAND3_X1)
+                  0.08    0.02    2.05 ^ _48089_/ZN (NAND3_X1)
+     1    3.30                           _20442_ (net)
+                  0.08    0.00    2.05 ^ _48090_/A2 (NAND3_X1)
+                  0.06    0.04    2.09 v _48090_/ZN (NAND3_X1)
+     1    3.33                           _20443_ (net)
+                  0.06    0.00    2.09 v _48091_/A2 (NAND3_X2)
+                  0.05    0.05    2.13 ^ _48091_/ZN (NAND3_X2)
+     1    8.08                           _20444_ (net)
+                  0.05    0.00    2.14 ^ _48092_/A2 (NAND3_X1)
+                  0.02    0.04    2.18 v _48092_/ZN (NAND3_X1)
+     1    5.97                           _20445_ (net)
+                  0.02    0.00    2.18 v _48093_/A2 (NAND2_X1)
+                  0.01    0.02    2.20 ^ _48093_/ZN (NAND2_X1)
+     1    1.69                           _20446_ (net)
+                  0.01    0.00    2.20 ^ _48094_/A1 (NAND2_X1)
+                  0.01    0.01    2.22 v _48094_/ZN (NAND2_X1)
+     1    1.70                           _20447_ (net)
+                  0.01    0.00    2.22 v _48095_/B2 (AOI21_X1)
+                  0.02    0.03    2.25 ^ _48095_/ZN (AOI21_X1)
+     1    1.26                           _04901_ (net)
+                  0.02    0.00    2.25 ^ _55047_/D (DFF_X2)
+                                  2.25   data arrival time
+
+                          6.00    6.00   clock core_clock (rise edge)
+                          0.00    6.00   clock source latency
+                  0.00    0.00    6.00 ^ clk (in)
+     1   36.59                           clk (net)
+                  0.01    0.01    6.01 ^ clkbuf_0_clk/A (BUF_X4)
+                  0.02    0.04    6.04 ^ clkbuf_0_clk/Z (BUF_X4)
+     4   36.09                           clknet_0_clk (net)
+                  0.02    0.00    6.05 ^ clkbuf_2_2_0_clk/A (BUF_X4)
+                  0.03    0.05    6.09 ^ clkbuf_2_2_0_clk/Z (BUF_X4)
+     4   44.32                           clknet_2_2_0_clk (net)
+                  0.03    0.00    6.09 ^ clkbuf_4_9__f_clk/A (BUF_X4)
+                  0.03    0.06    6.15 ^ clkbuf_4_9__f_clk/Z (BUF_X4)
+     9   55.64                           clknet_4_9__leaf_clk (net)
+                  0.03    0.00    6.15 ^ clkbuf_leaf_24_clk/A (BUF_X4)
+                  0.03    0.05    6.20 ^ clkbuf_leaf_24_clk/Z (BUF_X4)
+    30   44.03                           clknet_leaf_24_clk (net)
+                  0.03    0.00    6.20 ^ _55047_/CK (DFF_X2)
+                          0.00    6.20   clock reconvergence pessimism
+                         -0.03    6.17   library setup time
+                                  6.17   data required time
+-----------------------------------------------------------------------------
+                                  6.17   data required time
+                                 -2.25   data arrival time
+-----------------------------------------------------------------------------
+                                  3.92   slack (MET)
+
+
+
+==========================================================================
+cts post-repair report_checks -unconstrained
+--------------------------------------------------------------------------
+Startpoint: read_addr[2] (input port clocked by core_clock)
+Endpoint: _55047_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (propagated)
+                          1.20    1.20 v input external delay
+                  0.00    0.00    1.20 v read_addr[2] (in)
+     1   23.98                           read_addr[2] (net)
+                  0.00    0.00    1.20 v input23/A (BUF_X32)
+                  0.01    0.02    1.22 v input23/Z (BUF_X32)
+   609 1554.27                           net23 (net)
+                  0.53    0.43    1.66 v _39379_/A (INV_X32)
+                  0.09    0.13    1.78 ^ _39379_/ZN (INV_X32)
+    35  124.73                           _11746_ (net)
+                  0.09    0.00    1.79 ^ max_length158/A (BUF_X32)
+                  0.01    0.04    1.82 ^ max_length158/Z (BUF_X32)
+    63  203.36                           net158 (net)
+                  0.02    0.01    1.84 ^ max_length155/A (BUF_X32)
+                  0.01    0.02    1.86 ^ max_length155/Z (BUF_X32)
+    37  159.31                           net155 (net)
+                  0.03    0.03    1.89 ^ max_length151/A (BUF_X32)
+                  0.01    0.03    1.92 ^ max_length151/Z (BUF_X32)
+    63  170.29                           net151 (net)
+                  0.02    0.02    1.93 ^ max_length150/A (BUF_X16)
+                  0.01    0.03    1.96 ^ max_length150/Z (BUF_X16)
+    55  142.35                           net150 (net)
+                  0.04    0.03    1.99 ^ _48081_/A3 (NAND3_X1)
+                  0.02    0.03    2.02 v _48081_/ZN (NAND3_X1)
+     1    3.43                           _20434_ (net)
+                  0.02    0.00    2.02 v _48089_/A1 (NAND3_X1)
+                  0.08    0.02    2.05 ^ _48089_/ZN (NAND3_X1)
+     1    3.30                           _20442_ (net)
+                  0.08    0.00    2.05 ^ _48090_/A2 (NAND3_X1)
+                  0.06    0.04    2.09 v _48090_/ZN (NAND3_X1)
+     1    3.33                           _20443_ (net)
+                  0.06    0.00    2.09 v _48091_/A2 (NAND3_X2)
+                  0.05    0.05    2.13 ^ _48091_/ZN (NAND3_X2)
+     1    8.08                           _20444_ (net)
+                  0.05    0.00    2.14 ^ _48092_/A2 (NAND3_X1)
+                  0.02    0.04    2.18 v _48092_/ZN (NAND3_X1)
+     1    5.97                           _20445_ (net)
+                  0.02    0.00    2.18 v _48093_/A2 (NAND2_X1)
+                  0.01    0.02    2.20 ^ _48093_/ZN (NAND2_X1)
+     1    1.69                           _20446_ (net)
+                  0.01    0.00    2.20 ^ _48094_/A1 (NAND2_X1)
+                  0.01    0.01    2.22 v _48094_/ZN (NAND2_X1)
+     1    1.70                           _20447_ (net)
+                  0.01    0.00    2.22 v _48095_/B2 (AOI21_X1)
+                  0.02    0.03    2.25 ^ _48095_/ZN (AOI21_X1)
+     1    1.26                           _04901_ (net)
+                  0.02    0.00    2.25 ^ _55047_/D (DFF_X2)
+                                  2.25   data arrival time
+
+                          6.00    6.00   clock core_clock (rise edge)
+                          0.00    6.00   clock source latency
+                  0.00    0.00    6.00 ^ clk (in)
+     1   36.59                           clk (net)
+                  0.01    0.01    6.01 ^ clkbuf_0_clk/A (BUF_X4)
+                  0.02    0.04    6.04 ^ clkbuf_0_clk/Z (BUF_X4)
+     4   36.09                           clknet_0_clk (net)
+                  0.02    0.00    6.05 ^ clkbuf_2_2_0_clk/A (BUF_X4)
+                  0.03    0.05    6.09 ^ clkbuf_2_2_0_clk/Z (BUF_X4)
+     4   44.32                           clknet_2_2_0_clk (net)
+                  0.03    0.00    6.09 ^ clkbuf_4_9__f_clk/A (BUF_X4)
+                  0.03    0.06    6.15 ^ clkbuf_4_9__f_clk/Z (BUF_X4)
+     9   55.64                           clknet_4_9__leaf_clk (net)
+                  0.03    0.00    6.15 ^ clkbuf_leaf_24_clk/A (BUF_X4)
+                  0.03    0.05    6.20 ^ clkbuf_leaf_24_clk/Z (BUF_X4)
+    30   44.03                           clknet_leaf_24_clk (net)
+                  0.03    0.00    6.20 ^ _55047_/CK (DFF_X2)
+                          0.00    6.20   clock reconvergence pessimism
+                         -0.03    6.17   library setup time
+                                  6.17   data required time
+-----------------------------------------------------------------------------
+                                  6.17   data required time
+                                 -2.25   data arrival time
+-----------------------------------------------------------------------------
+                                  3.92   slack (MET)
+
+
+
+==========================================================================
+cts post-repair report_check_types -max_slew -max_cap -max_fanout -violators
+--------------------------------------------------------------------------
+
+==========================================================================
+cts post-repair max_slew_check_slack
+--------------------------------------------------------------------------
+0.08247711509466171
+
+==========================================================================
+cts post-repair max_slew_check_limit
+--------------------------------------------------------------------------
+0.1985349953174591
+
+==========================================================================
+cts post-repair max_slew_check_slack_limit
+--------------------------------------------------------------------------
+0.4154
+
+==========================================================================
+cts post-repair max_fanout_check_slack
+--------------------------------------------------------------------------
+1.0000000150474662e+30
+
+==========================================================================
+cts post-repair max_fanout_check_limit
+--------------------------------------------------------------------------
+1.0000000150474662e+30
+
+==========================================================================
+cts post-repair max_capacitance_check_slack
+--------------------------------------------------------------------------
+6.804710388183594
+
+==========================================================================
+cts post-repair max_capacitance_check_limit
+--------------------------------------------------------------------------
+106.81099700927734
+
+==========================================================================
+cts post-repair max_capacitance_check_slack_limit
+--------------------------------------------------------------------------
+0.0637
+
+==========================================================================
+cts post-repair max_slew_violation_count
+--------------------------------------------------------------------------
+max slew violation count 0
+
+==========================================================================
+cts post-repair max_fanout_violation_count
+--------------------------------------------------------------------------
+max fanout violation count 0
+
+==========================================================================
+cts post-repair max_cap_violation_count
+--------------------------------------------------------------------------
+max cap violation count 0
+
+==========================================================================
+cts post-repair setup_violation_count
+--------------------------------------------------------------------------
+setup violation count 0
+
+==========================================================================
+cts post-repair hold_violation_count
+--------------------------------------------------------------------------
+hold violation count 0
+
+==========================================================================
+cts post-repair critical path delay
+--------------------------------------------------------------------------
+2.2456
+
+==========================================================================
+cts post-repair critical path slack
+--------------------------------------------------------------------------
+3.9234
+
+==========================================================================
+cts post-repair slack div critical path delay
+--------------------------------------------------------------------------
+174.714998
+
+==========================================================================
+cts post-repair report_power
+--------------------------------------------------------------------------
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             3.72e-03   1.83e-04   3.88e-04   4.29e-03  48.5%
+Combinational          1.54e-03   2.48e-03   5.38e-04   4.56e-03  51.5%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  5.27e-03   2.67e-03   9.25e-04   8.86e-03 100.0%
+                          59.4%      30.1%      10.4%
+
+==========================================================================
+cts post-repair report_design_area
+--------------------------------------------------------------------------
+Design area 44286 u^2 47% utilization.
+
+Placement Analysis
+---------------------------------
+total displacement        372.5 u
+average displacement        0.0 u
+max displacement            2.9 u
+original HPWL          186193.9 u
+legalized HPWL         189786.2 u
+delta HPWL                    2 %
+
+Repair setup and hold violations...
+[INFO RSZ-0033] No hold violations found.
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL          189786.2 u
+legalized HPWL         189786.2 u
+delta HPWL                    0 %
+
+
+==========================================================================
+cts final report_tns
+--------------------------------------------------------------------------
+tns 0.00
+
+==========================================================================
+cts final report_wns
+--------------------------------------------------------------------------
+wns 0.00
+
+==========================================================================
+cts final report_worst_slack
+--------------------------------------------------------------------------
+worst slack 3.92
+
+==========================================================================
+cts final report_clock_skew
+--------------------------------------------------------------------------
+Clock core_clock
+Latency      CRPR       Skew
+_50996_/CK ^
+   0.21
+_54126_/CK ^
+   0.17      0.00       0.03
+
+
+==========================================================================
+cts final report_checks -path_delay min
+--------------------------------------------------------------------------
+Startpoint: _50996_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _50444_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock source latency
+                  0.00    0.00    0.00 ^ clk (in)
+     1   36.70                           clk (net)
+                  0.01    0.01    0.01 ^ clkbuf_0_clk/A (BUF_X4)
+                  0.02    0.04    0.04 ^ clkbuf_0_clk/Z (BUF_X4)
+     4   36.44                           clknet_0_clk (net)
+                  0.02    0.00    0.05 ^ clkbuf_2_2_0_clk/A (BUF_X4)
+                  0.03    0.05    0.09 ^ clkbuf_2_2_0_clk/Z (BUF_X4)
+     4   44.22                           clknet_2_2_0_clk (net)
+                  0.03    0.00    0.09 ^ clkbuf_4_11__f_clk/A (BUF_X4)
+                  0.04    0.06    0.16 ^ clkbuf_4_11__f_clk/Z (BUF_X4)
+    12   69.46                           clknet_4_11__leaf_clk (net)
+                  0.04    0.00    0.16 ^ clkbuf_leaf_55_clk/A (BUF_X4)
+                  0.03    0.05    0.21 ^ clkbuf_leaf_55_clk/Z (BUF_X4)
+    30   42.71                           clknet_leaf_55_clk (net)
+                  0.03    0.00    0.21 ^ _50996_/CK (DFF_X2)
+                  0.01    0.08    0.29 ^ _50996_/QN (DFF_X2)
+     1    3.71                           _00007_ (net)
+                  0.01    0.00    0.29 ^ _39278_/A2 (NOR3_X2)
+                  0.01    0.01    0.31 v _39278_/ZN (NOR3_X2)
+     1    7.88                           _00298_ (net)
+                  0.01    0.00    0.31 v _50444_/D (DFF_X1)
+                                  0.31   data arrival time
+
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock source latency
+                  0.00    0.00    0.00 ^ clk (in)
+     1   36.70                           clk (net)
+                  0.01    0.01    0.01 ^ clkbuf_0_clk/A (BUF_X4)
+                  0.02    0.04    0.04 ^ clkbuf_0_clk/Z (BUF_X4)
+     4   36.44                           clknet_0_clk (net)
+                  0.02    0.00    0.05 ^ clkbuf_2_2_0_clk/A (BUF_X4)
+                  0.03    0.05    0.09 ^ clkbuf_2_2_0_clk/Z (BUF_X4)
+     4   44.22                           clknet_2_2_0_clk (net)
+                  0.03    0.00    0.09 ^ clkbuf_4_11__f_clk/A (BUF_X4)
+                  0.04    0.06    0.16 ^ clkbuf_4_11__f_clk/Z (BUF_X4)
+    12   69.46                           clknet_4_11__leaf_clk (net)
+                  0.04    0.00    0.16 ^ clkbuf_leaf_52_clk/A (BUF_X4)
+                  0.03    0.05    0.21 ^ clkbuf_leaf_52_clk/Z (BUF_X4)
+    30   42.14                           clknet_leaf_52_clk (net)
+                  0.03    0.00    0.21 ^ _50444_/CK (DFF_X1)
+                          0.00    0.21   clock reconvergence pessimism
+                          0.01    0.22   library hold time
+                                  0.22   data required time
+-----------------------------------------------------------------------------
+                                  0.22   data required time
+                                 -0.31   data arrival time
+-----------------------------------------------------------------------------
+                                  0.09   slack (MET)
+
+
+
+==========================================================================
+cts final report_checks -path_delay max
+--------------------------------------------------------------------------
+Startpoint: read_addr[2] (input port clocked by core_clock)
+Endpoint: _55047_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (propagated)
+                          1.20    1.20 v input external delay
+                  0.00    0.00    1.20 v read_addr[2] (in)
+     1   24.54                           read_addr[2] (net)
+                  0.00    0.00    1.20 v input23/A (BUF_X32)
+                  0.01    0.02    1.22 v input23/Z (BUF_X32)
+   609 1551.96                           net23 (net)
+                  0.52    0.43    1.65 v _39379_/A (INV_X32)
+                  0.09    0.13    1.78 ^ _39379_/ZN (INV_X32)
+    35  125.14                           _11746_ (net)
+                  0.09    0.00    1.78 ^ max_length158/A (BUF_X32)
+                  0.01    0.04    1.81 ^ max_length158/Z (BUF_X32)
+    63  204.43                           net158 (net)
+                  0.02    0.02    1.83 ^ max_length155/A (BUF_X32)
+                  0.01    0.02    1.85 ^ max_length155/Z (BUF_X32)
+    37  159.47                           net155 (net)
+                  0.04    0.03    1.88 ^ max_length151/A (BUF_X32)
+                  0.01    0.03    1.91 ^ max_length151/Z (BUF_X32)
+    63  170.12                           net151 (net)
+                  0.03    0.02    1.93 ^ max_length150/A (BUF_X16)
+                  0.01    0.03    1.96 ^ max_length150/Z (BUF_X16)
+    55  142.94                           net150 (net)
+                  0.04    0.03    1.99 ^ _48081_/A3 (NAND3_X1)
+                  0.02    0.03    2.03 v _48081_/ZN (NAND3_X1)
+     1    3.43                           _20434_ (net)
+                  0.02    0.00    2.03 v _48089_/A1 (NAND3_X1)
+                  0.08    0.02    2.05 ^ _48089_/ZN (NAND3_X1)
+     1    3.30                           _20442_ (net)
+                  0.08    0.00    2.05 ^ _48090_/A2 (NAND3_X1)
+                  0.06    0.04    2.09 v _48090_/ZN (NAND3_X1)
+     1    3.33                           _20443_ (net)
+                  0.06    0.00    2.09 v _48091_/A2 (NAND3_X2)
+                  0.05    0.05    2.14 ^ _48091_/ZN (NAND3_X2)
+     1    8.09                           _20444_ (net)
+                  0.05    0.00    2.14 ^ _48092_/A2 (NAND3_X1)
+                  0.02    0.04    2.18 v _48092_/ZN (NAND3_X1)
+     1    5.99                           _20445_ (net)
+                  0.02    0.00    2.18 v _48093_/A2 (NAND2_X1)
+                  0.01    0.02    2.21 ^ _48093_/ZN (NAND2_X1)
+     1    1.70                           _20446_ (net)
+                  0.01    0.00    2.21 ^ _48094_/A1 (NAND2_X1)
+                  0.01    0.01    2.22 v _48094_/ZN (NAND2_X1)
+     1    1.69                           _20447_ (net)
+                  0.01    0.00    2.22 v _48095_/B2 (AOI21_X1)
+                  0.02    0.03    2.25 ^ _48095_/ZN (AOI21_X1)
+     1    1.26                           _04901_ (net)
+                  0.02    0.00    2.25 ^ _55047_/D (DFF_X2)
+                                  2.25   data arrival time
+
+                          6.00    6.00   clock core_clock (rise edge)
+                          0.00    6.00   clock source latency
+                  0.00    0.00    6.00 ^ clk (in)
+     1   36.70                           clk (net)
+                  0.01    0.01    6.01 ^ clkbuf_0_clk/A (BUF_X4)
+                  0.02    0.04    6.04 ^ clkbuf_0_clk/Z (BUF_X4)
+     4   36.44                           clknet_0_clk (net)
+                  0.02    0.00    6.05 ^ clkbuf_2_2_0_clk/A (BUF_X4)
+                  0.03    0.05    6.09 ^ clkbuf_2_2_0_clk/Z (BUF_X4)
+     4   44.22                           clknet_2_2_0_clk (net)
+                  0.03    0.00    6.09 ^ clkbuf_4_9__f_clk/A (BUF_X4)
+                  0.03    0.06    6.15 ^ clkbuf_4_9__f_clk/Z (BUF_X4)
+     9   56.13                           clknet_4_9__leaf_clk (net)
+                  0.03    0.00    6.15 ^ clkbuf_leaf_24_clk/A (BUF_X4)
+                  0.03    0.05    6.20 ^ clkbuf_leaf_24_clk/Z (BUF_X4)
+    30   43.94                           clknet_leaf_24_clk (net)
+                  0.03    0.00    6.20 ^ _55047_/CK (DFF_X2)
+                          0.00    6.20   clock reconvergence pessimism
+                         -0.03    6.17   library setup time
+                                  6.17   data required time
+-----------------------------------------------------------------------------
+                                  6.17   data required time
+                                 -2.25   data arrival time
+-----------------------------------------------------------------------------
+                                  3.92   slack (MET)
+
+
+
+==========================================================================
+cts final report_checks -unconstrained
+--------------------------------------------------------------------------
+Startpoint: read_addr[2] (input port clocked by core_clock)
+Endpoint: _55047_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (propagated)
+                          1.20    1.20 v input external delay
+                  0.00    0.00    1.20 v read_addr[2] (in)
+     1   24.54                           read_addr[2] (net)
+                  0.00    0.00    1.20 v input23/A (BUF_X32)
+                  0.01    0.02    1.22 v input23/Z (BUF_X32)
+   609 1551.96                           net23 (net)
+                  0.52    0.43    1.65 v _39379_/A (INV_X32)
+                  0.09    0.13    1.78 ^ _39379_/ZN (INV_X32)
+    35  125.14                           _11746_ (net)
+                  0.09    0.00    1.78 ^ max_length158/A (BUF_X32)
+                  0.01    0.04    1.81 ^ max_length158/Z (BUF_X32)
+    63  204.43                           net158 (net)
+                  0.02    0.02    1.83 ^ max_length155/A (BUF_X32)
+                  0.01    0.02    1.85 ^ max_length155/Z (BUF_X32)
+    37  159.47                           net155 (net)
+                  0.04    0.03    1.88 ^ max_length151/A (BUF_X32)
+                  0.01    0.03    1.91 ^ max_length151/Z (BUF_X32)
+    63  170.12                           net151 (net)
+                  0.03    0.02    1.93 ^ max_length150/A (BUF_X16)
+                  0.01    0.03    1.96 ^ max_length150/Z (BUF_X16)
+    55  142.94                           net150 (net)
+                  0.04    0.03    1.99 ^ _48081_/A3 (NAND3_X1)
+                  0.02    0.03    2.03 v _48081_/ZN (NAND3_X1)
+     1    3.43                           _20434_ (net)
+                  0.02    0.00    2.03 v _48089_/A1 (NAND3_X1)
+                  0.08    0.02    2.05 ^ _48089_/ZN (NAND3_X1)
+     1    3.30                           _20442_ (net)
+                  0.08    0.00    2.05 ^ _48090_/A2 (NAND3_X1)
+                  0.06    0.04    2.09 v _48090_/ZN (NAND3_X1)
+     1    3.33                           _20443_ (net)
+                  0.06    0.00    2.09 v _48091_/A2 (NAND3_X2)
+                  0.05    0.05    2.14 ^ _48091_/ZN (NAND3_X2)
+     1    8.09                           _20444_ (net)
+                  0.05    0.00    2.14 ^ _48092_/A2 (NAND3_X1)
+                  0.02    0.04    2.18 v _48092_/ZN (NAND3_X1)
+     1    5.99                           _20445_ (net)
+                  0.02    0.00    2.18 v _48093_/A2 (NAND2_X1)
+                  0.01    0.02    2.21 ^ _48093_/ZN (NAND2_X1)
+     1    1.70                           _20446_ (net)
+                  0.01    0.00    2.21 ^ _48094_/A1 (NAND2_X1)
+                  0.01    0.01    2.22 v _48094_/ZN (NAND2_X1)
+     1    1.69                           _20447_ (net)
+                  0.01    0.00    2.22 v _48095_/B2 (AOI21_X1)
+                  0.02    0.03    2.25 ^ _48095_/ZN (AOI21_X1)
+     1    1.26                           _04901_ (net)
+                  0.02    0.00    2.25 ^ _55047_/D (DFF_X2)
+                                  2.25   data arrival time
+
+                          6.00    6.00   clock core_clock (rise edge)
+                          0.00    6.00   clock source latency
+                  0.00    0.00    6.00 ^ clk (in)
+     1   36.70                           clk (net)
+                  0.01    0.01    6.01 ^ clkbuf_0_clk/A (BUF_X4)
+                  0.02    0.04    6.04 ^ clkbuf_0_clk/Z (BUF_X4)
+     4   36.44                           clknet_0_clk (net)
+                  0.02    0.00    6.05 ^ clkbuf_2_2_0_clk/A (BUF_X4)
+                  0.03    0.05    6.09 ^ clkbuf_2_2_0_clk/Z (BUF_X4)
+     4   44.22                           clknet_2_2_0_clk (net)
+                  0.03    0.00    6.09 ^ clkbuf_4_9__f_clk/A (BUF_X4)
+                  0.03    0.06    6.15 ^ clkbuf_4_9__f_clk/Z (BUF_X4)
+     9   56.13                           clknet_4_9__leaf_clk (net)
+                  0.03    0.00    6.15 ^ clkbuf_leaf_24_clk/A (BUF_X4)
+                  0.03    0.05    6.20 ^ clkbuf_leaf_24_clk/Z (BUF_X4)
+    30   43.94                           clknet_leaf_24_clk (net)
+                  0.03    0.00    6.20 ^ _55047_/CK (DFF_X2)
+                          0.00    6.20   clock reconvergence pessimism
+                         -0.03    6.17   library setup time
+                                  6.17   data required time
+-----------------------------------------------------------------------------
+                                  6.17   data required time
+                                 -2.25   data arrival time
+-----------------------------------------------------------------------------
+                                  3.92   slack (MET)
+
+
+
+==========================================================================
+cts final report_check_types -max_slew -max_cap -max_fanout -violators
+--------------------------------------------------------------------------
+
+==========================================================================
+cts final max_slew_check_slack
+--------------------------------------------------------------------------
+0.08239962160587311
+
+==========================================================================
+cts final max_slew_check_limit
+--------------------------------------------------------------------------
+0.1985349953174591
+
+==========================================================================
+cts final max_slew_check_slack_limit
+--------------------------------------------------------------------------
+0.4150
+
+==========================================================================
+cts final max_fanout_check_slack
+--------------------------------------------------------------------------
+1.0000000150474662e+30
+
+==========================================================================
+cts final max_fanout_check_limit
+--------------------------------------------------------------------------
+1.0000000150474662e+30
+
+==========================================================================
+cts final max_capacitance_check_slack
+--------------------------------------------------------------------------
+6.91980504989624
+
+==========================================================================
+cts final max_capacitance_check_limit
+--------------------------------------------------------------------------
+106.81099700927734
+
+==========================================================================
+cts final max_capacitance_check_slack_limit
+--------------------------------------------------------------------------
+0.0648
+
+==========================================================================
+cts final max_slew_violation_count
+--------------------------------------------------------------------------
+max slew violation count 0
+
+==========================================================================
+cts final max_fanout_violation_count
+--------------------------------------------------------------------------
+max fanout violation count 0
+
+==========================================================================
+cts final max_cap_violation_count
+--------------------------------------------------------------------------
+max cap violation count 0
+
+==========================================================================
+cts final setup_violation_count
+--------------------------------------------------------------------------
+setup violation count 0
+
+==========================================================================
+cts final hold_violation_count
+--------------------------------------------------------------------------
+hold violation count 0
+
+==========================================================================
+cts final critical path delay
+--------------------------------------------------------------------------
+2.2471
+
+==========================================================================
+cts final critical path slack
+--------------------------------------------------------------------------
+3.9224
+
+==========================================================================
+cts final slack div critical path delay
+--------------------------------------------------------------------------
+174.553869
+
+==========================================================================
+cts final report_power
+--------------------------------------------------------------------------
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             3.72e-03   1.85e-04   3.88e-04   4.30e-03  48.5%
+Combinational          1.54e-03   2.49e-03   5.38e-04   4.57e-03  51.5%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  5.27e-03   2.67e-03   9.25e-04   8.86e-03 100.0%
+                          59.4%      30.1%      10.4%
+
+==========================================================================
+cts final report_design_area
+--------------------------------------------------------------------------
+Design area 44286 u^2 47% utilization.
+
+Elapsed time: 0:12.38[h:]min:sec. CPU time: user 12.20 sys 0.16 (99%). Peak memory: 239228KB.

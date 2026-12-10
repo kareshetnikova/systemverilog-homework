@@ -1,0 +1,659 @@
+OpenROAD v2.0-4994-g0d653c681 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO] Deleted 0 routing obstructions
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0008] extracting parasitics of hist_buffer ...
+[INFO RCX-0435] Reading extraction model file ./platforms/nangate45/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation hist_buffer (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 98357 rc segments
+[INFO RCX-0439] Coupling Cap extraction hist_buffer ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0043] 164748 wires to be extracted
+[INFO RCX-0442] 21% completion -- 34971 wires have been extracted
+[INFO RCX-0442] 48% completion -- 80425 wires have been extracted
+[INFO RCX-0442] 72% completion -- 119267 wires have been extracted
+[INFO RCX-0442] 100% completion -- 164748 wires have been extracted
+[INFO RCX-0045] Extract 30224 nets, 123697 rsegs, 123697 caps, 225509 ccs
+[INFO RCX-0015] Finished extracting hist_buffer.
+[INFO RCX-0016] Writing SPEF ...
+[INFO RCX-0443] 30224 nets finished
+[INFO RCX-0017] Finished writing SPEF ...
+[WARNING PSM-0016] Voltage pad location (VSRC) file not specified, defaulting pad location to checkerboard pattern on core area.
+[WARNING PSM-0017] X direction bump pitch is not specified, defaulting to 140um.
+[WARNING PSM-0018] Y direction bump pitch is not specified, defaulting to 140um.
+[WARNING PSM-0065] VSRC location not specified, using default checkerboard pattern with one VDD every size bumps in x-direction and one in two bumps in the y-direction
+[INFO PSM-0076] Setting metal node density to be standard cell height times 5.
+[WARNING PSM-0030] VSRC location at (85.705um, 85.400um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (87.140um, 103.400um).
+[INFO PSM-0031] Number of PDN nodes on net VDD = 6896.
+[INFO PSM-0064] Number of voltage sources = 1.
+[INFO PSM-0040] All PDN stripes on net VDD are connected.
+########## IR report #################
+Worstcase voltage: 1.04e+00 V
+Average IR drop  : 3.44e-02 V
+Worstcase IR drop: 5.70e-02 V
+######################################
+[WARNING PSM-0016] Voltage pad location (VSRC) file not specified, defaulting pad location to checkerboard pattern on core area.
+[WARNING PSM-0017] X direction bump pitch is not specified, defaulting to 140um.
+[WARNING PSM-0018] Y direction bump pitch is not specified, defaulting to 140um.
+[WARNING PSM-0065] VSRC location not specified, using default checkerboard pattern with one VDD every size bumps in x-direction and one in two bumps in the y-direction
+[INFO PSM-0076] Setting metal node density to be standard cell height times 5.
+[WARNING PSM-0030] VSRC location at (85.705um, 85.400um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (59.140um, 83.400um).
+[INFO PSM-0031] Number of PDN nodes on net VSS = 7318.
+[INFO PSM-0064] Number of voltage sources = 1.
+[INFO PSM-0040] All PDN stripes on net VSS are connected.
+########## IR report #################
+Worstcase voltage: 5.96e-02 V
+Average IR drop  : 3.76e-02 V
+Worstcase IR drop: 5.96e-02 V
+######################################
+
+==========================================================================
+finish report_tns
+--------------------------------------------------------------------------
+tns 0.00
+
+==========================================================================
+finish report_wns
+--------------------------------------------------------------------------
+wns 0.00
+
+==========================================================================
+finish report_worst_slack
+--------------------------------------------------------------------------
+worst slack 3.48
+
+==========================================================================
+finish report_clock_skew
+--------------------------------------------------------------------------
+Clock core_clock
+Latency      CRPR       Skew
+_50931_/CK ^
+   0.22
+_55044_/CK ^
+   0.19      0.00       0.03
+
+
+==========================================================================
+finish report_checks -path_delay min
+--------------------------------------------------------------------------
+Startpoint: _50996_ (rising edge-triggered flip-flop clocked by core_clock)
+Endpoint: _50444_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: min
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock source latency
+                  0.00    0.00    0.00 ^ clk (in)
+     1   26.69                           clk (net)
+                  0.01    0.01    0.01 ^ clkbuf_0_clk/A (BUF_X4)
+                  0.02    0.04    0.04 ^ clkbuf_0_clk/Z (BUF_X4)
+     4   34.71                           clknet_0_clk (net)
+                  0.02    0.00    0.04 ^ clkbuf_2_1_0_clk/A (BUF_X4)
+                  0.02    0.04    0.08 ^ clkbuf_2_1_0_clk/Z (BUF_X4)
+     4   36.47                           clknet_2_1_0_clk (net)
+                  0.02    0.00    0.09 ^ clkbuf_4_6__f_clk/A (BUF_X4)
+                  0.04    0.06    0.14 ^ clkbuf_4_6__f_clk/Z (BUF_X4)
+    10   60.93                           clknet_4_6__leaf_clk (net)
+                  0.04    0.00    0.14 ^ clkbuf_leaf_61_clk/A (BUF_X4)
+                  0.03    0.05    0.19 ^ clkbuf_leaf_61_clk/Z (BUF_X4)
+    30   41.27                           clknet_leaf_61_clk (net)
+                  0.03    0.00    0.19 ^ _50996_/CK (DFF_X2)
+                  0.01    0.08    0.28 ^ _50996_/QN (DFF_X2)
+     1    3.55                           _00007_ (net)
+                  0.01    0.00    0.28 ^ _39278_/A2 (NOR3_X2)
+                  0.01    0.01    0.29 v _39278_/ZN (NOR3_X2)
+     1    7.73                           _00298_ (net)
+                  0.01    0.00    0.29 v _50444_/D (DFF_X1)
+                                  0.29   data arrival time
+
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock source latency
+                  0.00    0.00    0.00 ^ clk (in)
+     1   26.69                           clk (net)
+                  0.01    0.01    0.01 ^ clkbuf_0_clk/A (BUF_X4)
+                  0.02    0.04    0.04 ^ clkbuf_0_clk/Z (BUF_X4)
+     4   34.71                           clknet_0_clk (net)
+                  0.02    0.00    0.04 ^ clkbuf_2_1_0_clk/A (BUF_X4)
+                  0.02    0.04    0.08 ^ clkbuf_2_1_0_clk/Z (BUF_X4)
+     4   36.47                           clknet_2_1_0_clk (net)
+                  0.02    0.00    0.09 ^ clkbuf_4_7__f_clk/A (BUF_X4)
+                  0.04    0.06    0.15 ^ clkbuf_4_7__f_clk/Z (BUF_X4)
+    12   67.19                           clknet_4_7__leaf_clk (net)
+                  0.04    0.00    0.15 ^ clkbuf_leaf_52_clk/A (BUF_X4)
+                  0.02    0.05    0.20 ^ clkbuf_leaf_52_clk/Z (BUF_X4)
+    30   39.35                           clknet_leaf_52_clk (net)
+                  0.02    0.00    0.20 ^ _50444_/CK (DFF_X1)
+                          0.00    0.20   clock reconvergence pessimism
+                          0.01    0.20   library hold time
+                                  0.20   data required time
+-----------------------------------------------------------------------------
+                                  0.20   data required time
+                                 -0.29   data arrival time
+-----------------------------------------------------------------------------
+                                  0.09   slack (MET)
+
+
+
+==========================================================================
+finish report_checks -path_delay max
+--------------------------------------------------------------------------
+Startpoint: read_addr[2] (input port clocked by core_clock)
+Endpoint: _55045_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (propagated)
+                          1.40    1.40 v input external delay
+                  0.00    0.00    1.40 v read_addr[2] (in)
+     1   24.63                           read_addr[2] (net)
+                  0.00    0.00    1.40 v input23/A (BUF_X32)
+                  0.01    0.03    1.43 v input23/Z (BUF_X32)
+   609 1621.49                           net23 (net)
+                  1.73    1.42    2.85 v _39379_/A (INV_X32)
+                  0.26    0.39    3.24 ^ _39379_/ZN (INV_X32)
+    36  171.68                           _11746_ (net)
+                  0.26    0.01    3.25 ^ max_length156/A (BUF_X32)
+                  0.02    0.03    3.28 ^ max_length156/Z (BUF_X32)
+    57  223.05                           net156 (net)
+                  0.03    0.03    3.30 ^ wire155/A (BUF_X16)
+                  0.01    0.03    3.33 ^ wire155/Z (BUF_X16)
+    54  165.40                           net155 (net)
+                  0.03    0.02    3.36 ^ max_length154/A (BUF_X16)
+                  0.01    0.03    3.39 ^ max_length154/Z (BUF_X16)
+    39  120.55                           net154 (net)
+                  0.02    0.01    3.40 ^ max_length153/A (BUF_X16)
+                  0.01    0.03    3.43 ^ max_length153/Z (BUF_X16)
+    35  101.34                           net153 (net)
+                  0.03    0.02    3.44 ^ _46626_/A3 (NAND3_X1)
+                  0.01    0.02    3.47 v _46626_/ZN (NAND3_X1)
+     1    2.22                           _18981_ (net)
+                  0.01    0.00    3.47 v _46634_/A1 (NAND3_X1)
+                  0.05    0.03    3.49 ^ _46634_/ZN (NAND3_X1)
+     1    4.76                           _18989_ (net)
+                  0.05    0.00    3.49 ^ _46635_/A2 (NAND3_X1)
+                  0.02    0.03    3.53 v _46635_/ZN (NAND3_X1)
+     1    2.70                           _18990_ (net)
+                  0.02    0.00    3.53 v _46636_/A2 (NAND3_X1)
+                  0.02    0.04    3.57 ^ _46636_/ZN (NAND3_X1)
+     1    6.72                           _18991_ (net)
+                  0.02    0.00    3.57 ^ _46637_/A2 (NAND3_X1)
+                  0.02    0.04    3.60 v _46637_/ZN (NAND3_X1)
+     1    5.56                           _18992_ (net)
+                  0.02    0.00    3.60 v _46771_/A1 (NAND2_X1)
+                  0.03    0.04    3.64 ^ _46771_/ZN (NAND2_X1)
+     1    9.81                           _19126_ (net)
+                  0.03    0.00    3.64 ^ _46772_/B1 (AOI21_X1)
+                  0.01    0.02    3.66 v _46772_/ZN (AOI21_X1)
+     1    1.78                           _19127_ (net)
+                  0.01    0.00    3.66 v _47041_/B1 (AOI21_X1)
+                  0.02    0.02    3.69 ^ _47041_/ZN (AOI21_X1)
+     1    1.23                           _04899_ (net)
+                  0.02    0.00    3.69 ^ _55045_/D (DFF_X2)
+                                  3.69   data arrival time
+
+                          7.00    7.00   clock core_clock (rise edge)
+                          0.00    7.00   clock source latency
+                  0.00    0.00    7.00 ^ clk (in)
+     1   26.69                           clk (net)
+                  0.01    0.01    7.01 ^ clkbuf_0_clk/A (BUF_X4)
+                  0.02    0.04    7.04 ^ clkbuf_0_clk/Z (BUF_X4)
+     4   34.71                           clknet_0_clk (net)
+                  0.02    0.00    7.04 ^ clkbuf_2_1_0_clk/A (BUF_X4)
+                  0.02    0.04    7.08 ^ clkbuf_2_1_0_clk/Z (BUF_X4)
+     4   36.47                           clknet_2_1_0_clk (net)
+                  0.02    0.00    7.09 ^ clkbuf_4_6__f_clk/A (BUF_X4)
+                  0.04    0.06    7.14 ^ clkbuf_4_6__f_clk/Z (BUF_X4)
+    10   60.93                           clknet_4_6__leaf_clk (net)
+                  0.04    0.00    7.15 ^ clkbuf_leaf_24_clk/A (BUF_X4)
+                  0.03    0.05    7.19 ^ clkbuf_leaf_24_clk/Z (BUF_X4)
+    30   41.12                           clknet_leaf_24_clk (net)
+                  0.03    0.00    7.20 ^ _55045_/CK (DFF_X2)
+                          0.00    7.20   clock reconvergence pessimism
+                         -0.03    7.16   library setup time
+                                  7.16   data required time
+-----------------------------------------------------------------------------
+                                  7.16   data required time
+                                 -3.69   data arrival time
+-----------------------------------------------------------------------------
+                                  3.48   slack (MET)
+
+
+
+==========================================================================
+finish report_checks -unconstrained
+--------------------------------------------------------------------------
+Startpoint: read_addr[2] (input port clocked by core_clock)
+Endpoint: _55045_ (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (propagated)
+                          1.40    1.40 v input external delay
+                  0.00    0.00    1.40 v read_addr[2] (in)
+     1   24.63                           read_addr[2] (net)
+                  0.00    0.00    1.40 v input23/A (BUF_X32)
+                  0.01    0.03    1.43 v input23/Z (BUF_X32)
+   609 1621.49                           net23 (net)
+                  1.73    1.42    2.85 v _39379_/A (INV_X32)
+                  0.26    0.39    3.24 ^ _39379_/ZN (INV_X32)
+    36  171.68                           _11746_ (net)
+                  0.26    0.01    3.25 ^ max_length156/A (BUF_X32)
+                  0.02    0.03    3.28 ^ max_length156/Z (BUF_X32)
+    57  223.05                           net156 (net)
+                  0.03    0.03    3.30 ^ wire155/A (BUF_X16)
+                  0.01    0.03    3.33 ^ wire155/Z (BUF_X16)
+    54  165.40                           net155 (net)
+                  0.03    0.02    3.36 ^ max_length154/A (BUF_X16)
+                  0.01    0.03    3.39 ^ max_length154/Z (BUF_X16)
+    39  120.55                           net154 (net)
+                  0.02    0.01    3.40 ^ max_length153/A (BUF_X16)
+                  0.01    0.03    3.43 ^ max_length153/Z (BUF_X16)
+    35  101.34                           net153 (net)
+                  0.03    0.02    3.44 ^ _46626_/A3 (NAND3_X1)
+                  0.01    0.02    3.47 v _46626_/ZN (NAND3_X1)
+     1    2.22                           _18981_ (net)
+                  0.01    0.00    3.47 v _46634_/A1 (NAND3_X1)
+                  0.05    0.03    3.49 ^ _46634_/ZN (NAND3_X1)
+     1    4.76                           _18989_ (net)
+                  0.05    0.00    3.49 ^ _46635_/A2 (NAND3_X1)
+                  0.02    0.03    3.53 v _46635_/ZN (NAND3_X1)
+     1    2.70                           _18990_ (net)
+                  0.02    0.00    3.53 v _46636_/A2 (NAND3_X1)
+                  0.02    0.04    3.57 ^ _46636_/ZN (NAND3_X1)
+     1    6.72                           _18991_ (net)
+                  0.02    0.00    3.57 ^ _46637_/A2 (NAND3_X1)
+                  0.02    0.04    3.60 v _46637_/ZN (NAND3_X1)
+     1    5.56                           _18992_ (net)
+                  0.02    0.00    3.60 v _46771_/A1 (NAND2_X1)
+                  0.03    0.04    3.64 ^ _46771_/ZN (NAND2_X1)
+     1    9.81                           _19126_ (net)
+                  0.03    0.00    3.64 ^ _46772_/B1 (AOI21_X1)
+                  0.01    0.02    3.66 v _46772_/ZN (AOI21_X1)
+     1    1.78                           _19127_ (net)
+                  0.01    0.00    3.66 v _47041_/B1 (AOI21_X1)
+                  0.02    0.02    3.69 ^ _47041_/ZN (AOI21_X1)
+     1    1.23                           _04899_ (net)
+                  0.02    0.00    3.69 ^ _55045_/D (DFF_X2)
+                                  3.69   data arrival time
+
+                          7.00    7.00   clock core_clock (rise edge)
+                          0.00    7.00   clock source latency
+                  0.00    0.00    7.00 ^ clk (in)
+     1   26.69                           clk (net)
+                  0.01    0.01    7.01 ^ clkbuf_0_clk/A (BUF_X4)
+                  0.02    0.04    7.04 ^ clkbuf_0_clk/Z (BUF_X4)
+     4   34.71                           clknet_0_clk (net)
+                  0.02    0.00    7.04 ^ clkbuf_2_1_0_clk/A (BUF_X4)
+                  0.02    0.04    7.08 ^ clkbuf_2_1_0_clk/Z (BUF_X4)
+     4   36.47                           clknet_2_1_0_clk (net)
+                  0.02    0.00    7.09 ^ clkbuf_4_6__f_clk/A (BUF_X4)
+                  0.04    0.06    7.14 ^ clkbuf_4_6__f_clk/Z (BUF_X4)
+    10   60.93                           clknet_4_6__leaf_clk (net)
+                  0.04    0.00    7.15 ^ clkbuf_leaf_24_clk/A (BUF_X4)
+                  0.03    0.05    7.19 ^ clkbuf_leaf_24_clk/Z (BUF_X4)
+    30   41.12                           clknet_leaf_24_clk (net)
+                  0.03    0.00    7.20 ^ _55045_/CK (DFF_X2)
+                          0.00    7.20   clock reconvergence pessimism
+                         -0.03    7.16   library setup time
+                                  7.16   data required time
+-----------------------------------------------------------------------------
+                                  7.16   data required time
+                                 -3.69   data arrival time
+-----------------------------------------------------------------------------
+                                  3.48   slack (MET)
+
+
+
+==========================================================================
+finish report_check_types -max_slew -max_cap -max_fanout -violators
+--------------------------------------------------------------------------
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+_39379_/ZN                              0.20    0.29   -0.09 (VIOLATED)
+_44505_/ZN                              0.20    0.28   -0.08 (VIOLATED)
+_47179_/ZN                              0.20    0.27   -0.07 (VIOLATED)
+_41581_/ZN                              0.20    0.27   -0.07 (VIOLATED)
+_46644_/ZN                              0.20    0.26   -0.06 (VIOLATED)
+_48686_/ZN                              0.20    0.26   -0.06 (VIOLATED)
+_39401_/ZN                              0.20    0.26   -0.06 (VIOLATED)
+_42735_/ZN                              0.20    0.26   -0.06 (VIOLATED)
+_39503_/ZN                              0.20    0.26   -0.06 (VIOLATED)
+_48750_/ZN                              0.20    0.26   -0.06 (VIOLATED)
+_44225_/ZN                              0.20    0.26   -0.06 (VIOLATED)
+_40526_/ZN                              0.20    0.26   -0.06 (VIOLATED)
+_50031_/ZN                              0.20    0.26   -0.06 (VIOLATED)
+_49199_/ZN                              0.20    0.26   -0.06 (VIOLATED)
+_42275_/ZN                              0.20    0.25   -0.05 (VIOLATED)
+_49270_/ZN                              0.20    0.25   -0.05 (VIOLATED)
+_44431_/ZN                              0.20    0.25   -0.05 (VIOLATED)
+_49919_/ZN                              0.20    0.25   -0.05 (VIOLATED)
+_40445_/ZN                              0.20    0.25   -0.05 (VIOLATED)
+_41573_/ZN                              0.20    0.25   -0.05 (VIOLATED)
+_44104_/ZN                              0.20    0.25   -0.05 (VIOLATED)
+_44094_/ZN                              0.20    0.25   -0.05 (VIOLATED)
+_49904_/ZN                              0.20    0.25   -0.05 (VIOLATED)
+_45277_/ZN                              0.20    0.25   -0.05 (VIOLATED)
+_43317_/ZN                              0.20    0.25   -0.05 (VIOLATED)
+_50013_/ZN                              0.20    0.25   -0.05 (VIOLATED)
+_47072_/ZN                              0.20    0.25   -0.05 (VIOLATED)
+_46358_/ZN                              0.20    0.25   -0.05 (VIOLATED)
+_42300_/ZN                              0.20    0.25   -0.05 (VIOLATED)
+_42779_/ZN                              0.20    0.25   -0.05 (VIOLATED)
+_40388_/ZN                              0.20    0.25   -0.05 (VIOLATED)
+_45520_/ZN                              0.20    0.25   -0.05 (VIOLATED)
+_44179_/ZN                              0.20    0.24   -0.05 (VIOLATED)
+_47643_/ZN                              0.20    0.24   -0.05 (VIOLATED)
+_39355_/ZN                              0.20    0.24   -0.05 (VIOLATED)
+_46326_/ZN                              0.20    0.24   -0.05 (VIOLATED)
+_45463_/ZN                              0.20    0.24   -0.05 (VIOLATED)
+_45312_/ZN                              0.20    0.24   -0.05 (VIOLATED)
+_40554_/ZN                              0.20    0.24   -0.05 (VIOLATED)
+_47666_/ZN                              0.20    0.24   -0.05 (VIOLATED)
+_42814_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_40380_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_46317_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_49982_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_41679_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_44197_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_41694_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_47113_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_46617_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_46257_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_44470_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_47153_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_41758_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_49974_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_45192_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_47136_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_42710_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_50005_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_47056_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_46342_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_46248_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_42153_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_41661_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_48669_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_39580_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_41623_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_46576_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_47201_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_40434_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_41638_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_46376_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_50077_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_48157_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_48118_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_41599_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_46600_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_42719_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_47633_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_46670_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_45567_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_45510_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_45559_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_44371_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_48701_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_44164_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_49167_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_49221_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_47611_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_44206_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_42205_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_49151_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_43266_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_41103_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_48110_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_43258_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_47300_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_42796_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_42143_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_39549_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_47103_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_40990_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_40464_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_47584_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_39477_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_44413_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_44446_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_49182_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_45253_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_44120_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_47682_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_45184_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_46291_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_44379_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_44397_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_41006_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_48638_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_45293_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_48630_/ZN                              0.20    0.24   -0.04 (VIOLATED)
+_49143_/ZN                              0.20    0.23   -0.04 (VIOLATED)
+_45488_/ZN                              0.20    0.23   -0.04 (VIOLATED)
+_46526_/ZN                              0.20    0.23   -0.04 (VIOLATED)
+_45472_/ZN                              0.20    0.23   -0.04 (VIOLATED)
+_47594_/ZN                              0.20    0.23   -0.04 (VIOLATED)
+_47081_/ZN                              0.20    0.23   -0.04 (VIOLATED)
+_46517_/ZN                              0.20    0.23   -0.04 (VIOLATED)
+_40512_/ZN                              0.20    0.23   -0.04 (VIOLATED)
+_49942_/ZN                              0.20    0.23   -0.04 (VIOLATED)
+_49469_/ZN                              0.20    0.23   -0.04 (VIOLATED)
+_43299_/ZN                              0.20    0.23   -0.04 (VIOLATED)
+_44138_/ZN                              0.20    0.23   -0.04 (VIOLATED)
+_48134_/ZN                              0.20    0.23   -0.04 (VIOLATED)
+_41059_/ZN                              0.20    0.23   -0.04 (VIOLATED)
+_48654_/ZN                              0.20    0.23   -0.04 (VIOLATED)
+_43283_/ZN                              0.20    0.23   -0.04 (VIOLATED)
+_46566_/ZN                              0.20    0.23   -0.04 (VIOLATED)
+_39436_/ZN                              0.20    0.23   -0.04 (VIOLATED)
+_43334_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_40408_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_47234_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_49230_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_46543_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_39592_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_40485_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_41048_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_42822_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_42193_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_48717_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_41024_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_46274_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_47690_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_42248_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_49950_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_46633_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_47919_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_42892_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_48213_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_45585_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_42171_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_45227_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_45219_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_42753_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_43357_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_48205_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_47161_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_41085_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_43366_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_41113_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_48732_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_44478_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_44282_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_45261_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_42256_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_49245_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_45543_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_42222_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_41132_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_44258_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_48182_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_48167_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_48232_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_48765_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_47715_/ZN                              0.20    0.23   -0.03 (VIOLATED)
+_44249_/ZN                              0.20    0.22   -0.03 (VIOLATED)
+_39672_/ZN                              0.20    0.22   -0.03 (VIOLATED)
+_41706_/ZN                              0.20    0.22   -0.02 (VIOLATED)
+_39638_/ZN                              0.20    0.22   -0.02 (VIOLATED)
+_42843_/ZN                              0.20    0.22   -0.02 (VIOLATED)
+_50147_/ZN                              0.20    0.22   -0.02 (VIOLATED)
+_49301_/ZN                              0.20    0.22   -0.02 (VIOLATED)
+_45338_/ZN                              0.20    0.22   -0.02 (VIOLATED)
+_39860_/ZN                              0.20    0.22   -0.02 (VIOLATED)
+_46400_/ZN                              0.20    0.22   -0.02 (VIOLATED)
+_41747_/ZN                              0.20    0.22   -0.02 (VIOLATED)
+_42884_/ZN                              0.20    0.22   -0.02 (VIOLATED)
+_47746_/ZN                              0.20    0.22   -0.02 (VIOLATED)
+_48254_/ZN                              0.20    0.22   -0.02 (VIOLATED)
+_43386_/ZN                              0.20    0.21   -0.02 (VIOLATED)
+_49285_/ZN                              0.20    0.21   -0.02 (VIOLATED)
+_41148_/ZN                              0.20    0.21   -0.02 (VIOLATED)
+_46488_/ZN                              0.20    0.21   -0.01 (VIOLATED)
+_42865_/ZN                              0.20    0.21   -0.01 (VIOLATED)
+_47755_/ZN                              0.20    0.21   -0.01 (VIOLATED)
+_45607_/ZN                              0.20    0.21   -0.01 (VIOLATED)
+_44520_/ZN                              0.20    0.21   -0.01 (VIOLATED)
+_46425_/ZN                              0.20    0.21   -0.01 (VIOLATED)
+_39730_/ZN                              0.20    0.21   -0.01 (VIOLATED)
+_43410_/ZN                              0.20    0.21   -0.01 (VIOLATED)
+_39702_/ZN                              0.20    0.21   -0.01 (VIOLATED)
+_49500_/ZN                              0.20    0.21   -0.01 (VIOLATED)
+_41368_/ZN                              0.20    0.21   -0.01 (VIOLATED)
+_46416_/ZN                              0.20    0.21   -0.01 (VIOLATED)
+_50062_/ZN                              0.20    0.21   -0.01 (VIOLATED)
+_41167_/ZN                              0.20    0.21   -0.01 (VIOLATED)
+_41728_/ZN                              0.20    0.21   -0.01 (VIOLATED)
+_50053_/ZN                              0.20    0.20   -0.01 (VIOLATED)
+_47730_/ZN                              0.20    0.20   -0.01 (VIOLATED)
+_49309_/ZN                              0.20    0.20   -0.01 (VIOLATED)
+_41358_/ZN                              0.20    0.20   -0.01 (VIOLATED)
+_47210_/ZN                              0.20    0.20   -0.00 (VIOLATED)
+_41182_/ZN                              0.20    0.20   -0.00 (VIOLATED)
+_42319_/ZN                              0.20    0.20   -0.00 (VIOLATED)
+_43434_/ZN                              0.20    0.20   -0.00 (VIOLATED)
+_48280_/ZN                              0.20    0.20   -0.00 (VIOLATED)
+_46694_/ZN                              0.20    0.20   -0.00 (VIOLATED)
+_48788_/ZN                              0.20    0.20   -0.00 (VIOLATED)
+_47935_/ZN                              0.20    0.20   -0.00 (VIOLATED)
+
+max capacitance
+
+Pin                                    Limit     Cap   Slack
+------------------------------------------------------------
+_27558_/ZN                             63.32   71.51   -8.19 (VIOLATED)
+_27603_/ZN                            237.43  237.72   -0.29 (VIOLATED)
+
+
+==========================================================================
+finish max_slew_check_slack
+--------------------------------------------------------------------------
+-0.0891001746058464
+
+==========================================================================
+finish max_slew_check_limit
+--------------------------------------------------------------------------
+0.1985349953174591
+
+==========================================================================
+finish max_slew_check_slack_limit
+--------------------------------------------------------------------------
+-0.4488
+
+==========================================================================
+finish max_fanout_check_slack
+--------------------------------------------------------------------------
+1.0000000150474662e+30
+
+==========================================================================
+finish max_fanout_check_limit
+--------------------------------------------------------------------------
+1.0000000150474662e+30
+
+==========================================================================
+finish max_capacitance_check_slack
+--------------------------------------------------------------------------
+-8.190964698791504
+
+==========================================================================
+finish max_capacitance_check_limit
+--------------------------------------------------------------------------
+63.32400131225586
+
+==========================================================================
+finish max_capacitance_check_slack_limit
+--------------------------------------------------------------------------
+-0.1294
+
+==========================================================================
+finish max_slew_violation_count
+--------------------------------------------------------------------------
+max slew violation count 226
+
+==========================================================================
+finish max_fanout_violation_count
+--------------------------------------------------------------------------
+max fanout violation count 0
+
+==========================================================================
+finish max_cap_violation_count
+--------------------------------------------------------------------------
+max cap violation count 2
+
+==========================================================================
+finish setup_violation_count
+--------------------------------------------------------------------------
+setup violation count 0
+
+==========================================================================
+finish hold_violation_count
+--------------------------------------------------------------------------
+hold violation count 0
+
+==========================================================================
+finish critical path delay
+--------------------------------------------------------------------------
+3.6868
+
+==========================================================================
+finish critical path slack
+--------------------------------------------------------------------------
+3.4782
+
+==========================================================================
+finish slack div critical path delay
+--------------------------------------------------------------------------
+94.341977
+
+==========================================================================
+finish report_power
+--------------------------------------------------------------------------
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             3.19e-03   1.59e-04   3.88e-04   3.74e-03  48.3%
+Combinational          1.41e-03   2.05e-03   5.40e-04   3.99e-03  51.7%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  4.60e-03   2.21e-03   9.28e-04   7.73e-03 100.0%
+                          59.4%      28.6%      12.0%
+
+==========================================================================
+finish report_design_area
+--------------------------------------------------------------------------
+Design area 44329 u^2 47% utilization.
+
+Icon theme "elementary" not found.
+Elapsed time: 0:15.64[h:]min:sec. CPU time: user 15.25 sys 0.35 (99%). Peak memory: 596636KB.

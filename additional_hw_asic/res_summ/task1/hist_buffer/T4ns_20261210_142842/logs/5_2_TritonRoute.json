@@ -1,0 +1,17 @@
+{
+	"detailedroute__route__net": 30215,
+	"detailedroute__route__net__special": 2,
+	"detailedroute__route__drc_errors__iter:1": 15591,
+	"detailedroute__route__wirelength__iter:1": 309441,
+	"detailedroute__route__drc_errors__iter:2": 171,
+	"detailedroute__route__wirelength__iter:2": 305960,
+	"detailedroute__route__drc_errors__iter:3": 51,
+	"detailedroute__route__wirelength__iter:3": 305712,
+	"detailedroute__route__drc_errors__iter:4": 0,
+	"detailedroute__route__wirelength__iter:4": 305717,
+	"detailedroute__route__drc_errors": 0,
+	"detailedroute__route__wirelength": 305717,
+	"detailedroute__route__vias": 177762,
+	"detailedroute__route__vias__singlecut": 177762,
+	"detailedroute__route__vias__multicut": 0
+}

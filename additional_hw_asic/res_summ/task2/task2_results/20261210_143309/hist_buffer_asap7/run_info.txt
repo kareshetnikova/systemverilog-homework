@@ -1,0 +1,7 @@
+Design: hist_buffer
+Platform: asap7
+Clock period: 8000 ps
+Frequency: 125.000 MHz
+Core utilization: 45
+Place density: 0.50
+FLOW_VARIANT: task2_20261210_143309_hist_buffer_asap7

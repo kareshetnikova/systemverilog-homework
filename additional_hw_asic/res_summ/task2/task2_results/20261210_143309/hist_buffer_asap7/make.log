@@ -1,0 +1,552 @@
+[INFO][FLOW] Using platform directory ./platforms/asap7
+[INFO-FLOW] ASU ASAP7 - version 2
+Default PVT selection: BC
+./util/markDontUse.py -p "*x1p*_ASAP7* *xp*_ASAP7* SDF* ICG* DFFH*" -i platforms/asap7/lib/asap7sc7p5t_AO_RVT_FF_nldm_201020.lib -o objects/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/lib/asap7sc7p5t_AO_RVT_FF_nldm_201020.lib
+Opening file for replace: platforms/asap7/lib/asap7sc7p5t_AO_RVT_FF_nldm_201020.lib
+Marked 19 cells as dont_use
+Commented 0 lines containing "original_pin"
+Replaced malformed functions 0
+Writing replaced file: objects/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/lib/asap7sc7p5t_AO_RVT_FF_nldm_201020.lib
+./util/markDontUse.py -p "*x1p*_ASAP7* *xp*_ASAP7* SDF* ICG* DFFH*" -i platforms/asap7/lib/asap7sc7p5t_INVBUF_RVT_FF_nldm_201020.lib -o objects/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/lib/asap7sc7p5t_INVBUF_RVT_FF_nldm_201020.lib
+Opening file for replace: platforms/asap7/lib/asap7sc7p5t_INVBUF_RVT_FF_nldm_201020.lib
+Marked 6 cells as dont_use
+Commented 0 lines containing "original_pin"
+Replaced malformed functions 0
+Writing replaced file: objects/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/lib/asap7sc7p5t_INVBUF_RVT_FF_nldm_201020.lib
+./util/markDontUse.py -p "*x1p*_ASAP7* *xp*_ASAP7* SDF* ICG* DFFH*" -i platforms/asap7/lib/asap7sc7p5t_OA_RVT_FF_nldm_201020.lib -o objects/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/lib/asap7sc7p5t_OA_RVT_FF_nldm_201020.lib
+Opening file for replace: platforms/asap7/lib/asap7sc7p5t_OA_RVT_FF_nldm_201020.lib
+Marked 19 cells as dont_use
+Commented 0 lines containing "original_pin"
+Replaced malformed functions 0
+Writing replaced file: objects/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/lib/asap7sc7p5t_OA_RVT_FF_nldm_201020.lib
+./util/markDontUse.py -p "*x1p*_ASAP7* *xp*_ASAP7* SDF* ICG* DFFH*" -i platforms/asap7/lib/asap7sc7p5t_SIMPLE_RVT_FF_nldm_201020.lib -o objects/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/lib/asap7sc7p5t_SIMPLE_RVT_FF_nldm_201020.lib
+Opening file for replace: platforms/asap7/lib/asap7sc7p5t_SIMPLE_RVT_FF_nldm_201020.lib
+Marked 19 cells as dont_use
+Commented 0 lines containing "original_pin"
+Replaced malformed functions 0
+Writing replaced file: objects/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/lib/asap7sc7p5t_SIMPLE_RVT_FF_nldm_201020.lib
+./util/markDontUse.py -p "*x1p*_ASAP7* *xp*_ASAP7* SDF* ICG* DFFH*" -i platforms/asap7/lib/asap7sc7p5t_SEQ_RVT_FF_nldm_201020.lib -o objects/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/lib/asap7sc7p5t_SEQ_RVT_FF_nldm_201020.lib
+Opening file for replace: platforms/asap7/lib/asap7sc7p5t_SEQ_RVT_FF_nldm_201020.lib
+Marked 22 cells as dont_use
+Commented 0 lines containing "original_pin"
+Replaced malformed functions 0
+Writing replaced file: objects/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/lib/asap7sc7p5t_SEQ_RVT_FF_nldm_201020.lib
+./util/mergeLib.pl asap7_merged ./objects/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/lib/asap7sc7p5t_AO_RVT_FF_nldm_201020.lib ./objects/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/lib/asap7sc7p5t_INVBUF_RVT_FF_nldm_201020.lib ./objects/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/lib/asap7sc7p5t_OA_RVT_FF_nldm_201020.lib ./objects/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/lib/asap7sc7p5t_SIMPLE_RVT_FF_nldm_201020.lib ./objects/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/lib/asap7sc7p5t_SEQ_RVT_FF_nldm_201020.lib > objects/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/lib/merged.lib
+mkdir -p ./results/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7 ./logs/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7 ./reports/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7
+(/usr/bin/time -f 'Elapsed time: %E[h:]min:sec. CPU time: user %U sys %S (%P). Peak memory: %MKB.' /home/user/micro2022tutorial/OpenROAD-flow-scripts/tools/install/yosys/bin/yosys -v 3 -c ./scripts/synth.tcl) 2>&1 | tee ./logs/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/1_1_yosys.log
+1. Executing Verilog-2005 frontend: /home/user/micro2022tutorial/exercise5/hist_buffer.sv
+2. Executing Liberty frontend.
+3. Executing Liberty frontend.
+4. Executing Liberty frontend.
+5. Executing Liberty frontend.
+6. Executing Liberty frontend.
+7. Executing Verilog-2005 frontend: ./platforms/asap7/yoSys/cells_clkgate.v
+8. Executing SYNTH pass.
+8.1. Executing HIERARCHY pass (managing design hierarchy).
+8.2. Executing AST frontend in derive mode using pre-parsed AST for module `\hist_buffer'.
+8.2.1. Analyzing design hierarchy..
+8.2.2. Analyzing design hierarchy..
+8.3. Executing PROC pass (convert processes to netlists).
+8.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+8.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+8.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+8.3.4. Executing PROC_INIT pass (extract init attributes).
+8.3.5. Executing PROC_ARST pass (detect async resets in processes).
+8.3.6. Executing PROC_MUX pass (convert decision trees to multiplexers).
+8.3.7. Executing PROC_DLATCH pass (convert process syncs to latches).
+8.3.8. Executing PROC_DFF pass (convert process syncs to FFs).
+8.3.9. Executing PROC_MEMWR pass (convert process memory writes to cells).
+8.3.10. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+8.3.11. Executing OPT_EXPR pass (perform const folding).
+8.4. Executing FLATTEN pass (flatten design).
+8.5. Executing OPT_EXPR pass (perform const folding).
+8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+8.7. Executing CHECK pass (checking for obvious problems).
+8.8. Executing OPT pass (performing simple optimizations).
+8.8.1. Executing OPT_EXPR pass (perform const folding).
+8.8.2. Executing OPT_MERGE pass (detect identical cells).
+8.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+8.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+8.8.5. Executing OPT_MERGE pass (detect identical cells).
+8.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+8.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+8.8.8. Executing OPT_EXPR pass (perform const folding).
+8.8.9. Rerunning OPT passes. (Maybe there is more to do..)
+8.8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+8.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+8.8.12. Executing OPT_MERGE pass (detect identical cells).
+8.8.13. Executing OPT_DFF pass (perform DFF optimizations).
+8.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+8.8.15. Executing OPT_EXPR pass (perform const folding).
+8.8.16. Finished OPT passes. (There is nothing left to do.)
+8.9. Executing FSM pass (extract and optimize FSM).
+8.9.1. Executing FSM_DETECT pass (finding FSMs in design).
+8.9.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+8.9.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+8.9.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+8.9.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+8.9.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+8.9.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+8.9.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+8.10. Executing OPT pass (performing simple optimizations).
+8.10.1. Executing OPT_EXPR pass (perform const folding).
+8.10.2. Executing OPT_MERGE pass (detect identical cells).
+8.10.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+8.10.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+8.10.5. Executing OPT_MERGE pass (detect identical cells).
+8.10.6. Executing OPT_DFF pass (perform DFF optimizations).
+8.10.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+8.10.8. Executing OPT_EXPR pass (perform const folding).
+8.10.9. Rerunning OPT passes. (Maybe there is more to do..)
+8.10.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+8.10.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+8.10.12. Executing OPT_MERGE pass (detect identical cells).
+8.10.13. Executing OPT_DFF pass (perform DFF optimizations).
+8.10.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+8.10.15. Executing OPT_EXPR pass (perform const folding).
+8.10.16. Rerunning OPT passes. (Maybe there is more to do..)
+8.10.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+8.10.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+8.10.19. Executing OPT_MERGE pass (detect identical cells).
+8.10.20. Executing OPT_DFF pass (perform DFF optimizations).
+8.10.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+8.10.22. Executing OPT_EXPR pass (perform const folding).
+8.10.23. Finished OPT passes. (There is nothing left to do.)
+8.11. Executing WREDUCE pass (reducing word size of cells).
+8.12. Executing PEEPOPT pass (run peephole optimizers).
+8.13. Executing OPT_CLEAN pass (remove unused cells and wires).
+8.14. Executing ALUMACC pass (create $alu and $macc cells).
+8.15. Executing SHARE pass (SAT-based resource sharing).
+8.16. Executing OPT pass (performing simple optimizations).
+8.16.1. Executing OPT_EXPR pass (perform const folding).
+8.16.2. Executing OPT_MERGE pass (detect identical cells).
+8.16.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+8.16.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+8.16.5. Executing OPT_MERGE pass (detect identical cells).
+8.16.6. Executing OPT_DFF pass (perform DFF optimizations).
+8.16.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+8.16.8. Executing OPT_EXPR pass (perform const folding).
+8.16.9. Finished OPT passes. (There is nothing left to do.)
+8.17. Executing MEMORY pass.
+8.17.1. Executing OPT_MEM pass (optimize memories).
+8.17.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+8.17.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+8.17.4. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+8.17.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+8.17.6. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+8.17.7. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+8.17.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+8.17.9. Executing MEMORY_COLLECT pass (generating $mem cells).
+8.18. Executing OPT_CLEAN pass (remove unused cells and wires).
+8.19. Executing OPT pass (performing simple optimizations).
+8.19.1. Executing OPT_EXPR pass (perform const folding).
+8.19.2. Executing OPT_MERGE pass (detect identical cells).
+8.19.3. Executing OPT_DFF pass (perform DFF optimizations).
+8.19.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+8.19.5. Finished fast OPT passes.
+8.20. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+8.21. Executing OPT pass (performing simple optimizations).
+8.21.1. Executing OPT_EXPR pass (perform const folding).
+8.21.2. Executing OPT_MERGE pass (detect identical cells).
+8.21.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+8.21.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+8.21.5. Executing OPT_MERGE pass (detect identical cells).
+8.21.6. Executing OPT_SHARE pass.
+8.21.7. Executing OPT_DFF pass (perform DFF optimizations).
+8.21.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+8.21.9. Executing OPT_EXPR pass (perform const folding).
+8.21.10. Rerunning OPT passes. (Maybe there is more to do..)
+8.21.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+8.21.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+8.21.13. Executing OPT_MERGE pass (detect identical cells).
+8.21.14. Executing OPT_SHARE pass.
+8.21.15. Executing OPT_DFF pass (perform DFF optimizations).
+8.21.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+8.21.17. Executing OPT_EXPR pass (perform const folding).
+8.21.18. Rerunning OPT passes. (Maybe there is more to do..)
+8.21.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+8.21.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+8.21.21. Executing OPT_MERGE pass (detect identical cells).
+8.21.22. Executing OPT_SHARE pass.
+8.21.23. Executing OPT_DFF pass (perform DFF optimizations).
+8.21.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+8.21.25. Executing OPT_EXPR pass (perform const folding).
+8.21.26. Finished OPT passes. (There is nothing left to do.)
+8.22. Executing TECHMAP pass (map to technology primitives).
+8.22.1. Executing Verilog-2005 frontend: /home/user/micro2022tutorial/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+8.22.2. Continuing TECHMAP pass.
+8.23. Executing OPT pass (performing simple optimizations).
+8.23.1. Executing OPT_EXPR pass (perform const folding).
+8.23.2. Executing OPT_MERGE pass (detect identical cells).
+8.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+8.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+8.23.5. Finished fast OPT passes.
+8.24. Executing ABC pass (technology mapping using ABC).
+8.24.1. Extracting gate netlist of module `\hist_buffer' to `<abc-temp-dir>/input.blif'..
+8.25. Executing OPT pass (performing simple optimizations).
+8.25.1. Executing OPT_EXPR pass (perform const folding).
+8.25.2. Executing OPT_MERGE pass (detect identical cells).
+8.25.3. Executing OPT_DFF pass (perform DFF optimizations).
+8.25.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+8.25.5. Finished fast OPT passes.
+8.26. Executing HIERARCHY pass (managing design hierarchy).
+8.26.1. Analyzing design hierarchy..
+8.26.2. Analyzing design hierarchy..
+8.27. Printing statistics.
+8.28. Executing CHECK pass (checking for obvious problems).
+9. Executing OPT pass (performing simple optimizations).
+9.1. Executing OPT_EXPR pass (perform const folding).
+9.2. Executing OPT_MERGE pass (detect identical cells).
+9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+9.5. Executing OPT_MERGE pass (detect identical cells).
+9.6. Executing OPT_DFF pass (perform DFF optimizations).
+9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+9.8. Executing OPT_EXPR pass (perform const folding).
+9.9. Finished OPT passes. (There is nothing left to do.)
+10. Executing EXTRACT_FA pass (find and extract full/half adders).
+11. Executing TECHMAP pass (map to technology primitives).
+11.1. Executing Verilog-2005 frontend: ./platforms/asap7/yoSys/cells_adders.v
+11.2. Continuing TECHMAP pass.
+12. Executing TECHMAP pass (map to technology primitives).
+12.1. Executing Verilog-2005 frontend: /home/user/micro2022tutorial/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+12.2. Continuing TECHMAP pass.
+13. Executing OPT pass (performing simple optimizations).
+13.1. Executing OPT_EXPR pass (perform const folding).
+13.2. Executing OPT_MERGE pass (detect identical cells).
+13.3. Executing OPT_DFF pass (perform DFF optimizations).
+13.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+13.5. Finished fast OPT passes.
+14. Executing TECHMAP pass (map to technology primitives).
+14.1. Executing Verilog-2005 frontend: ./platforms/asap7/yoSys/cells_latch.v
+14.2. Continuing TECHMAP pass.
+15. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+15.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+16. Executing OPT pass (performing simple optimizations).
+16.1. Executing OPT_EXPR pass (perform const folding).
+16.2. Executing OPT_MERGE pass (detect identical cells).
+16.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+16.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+16.5. Executing OPT_MERGE pass (detect identical cells).
+16.6. Executing OPT_DFF pass (perform DFF optimizations).
+16.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+16.8. Executing OPT_EXPR pass (perform const folding).
+16.9. Rerunning OPT passes. (Maybe there is more to do..)
+16.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+16.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+16.12. Executing OPT_MERGE pass (detect identical cells).
+16.13. Executing OPT_DFF pass (perform DFF optimizations).
+16.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+16.15. Executing OPT_EXPR pass (perform const folding).
+16.16. Finished OPT passes. (There is nothing left to do.)
+Using ABC area script.
+[FLOW] Set ABC_CLOCK_PERIOD_IN_PS to: 8000
+17. Executing ABC pass (technology mapping using ABC).
+17.1. Extracting gate netlist of module `\hist_buffer' to `<abc-temp-dir>/input.blif'..
+17.1.1. Executing ABC.
+17.1.2. Re-integrating ABC results.
+18. Executing SETUNDEF pass (replace undef values with defined constants).
+19. Executing SPLITNETS pass (splitting up multi-bit signals).
+20. Executing OPT_CLEAN pass (remove unused cells and wires).
+21. Executing HILOMAP pass (mapping to constant drivers).
+22. Executing INSBUF pass (insert buffer cells for connected wires).
+23. Executing CHECK pass (checking for obvious problems).
+24. Printing statistics.
+25. Executing Verilog backend.
+End of script. Logfile hash: 271b81701f, CPU: user 6.80s system 0.05s, MEM: 162.72 MB peak
+Yosys 0.13+15 (git sha1 bc027b2ca, gcc  -fPIC -Os)
+Time spent: 54% 2x abc (7 sec), 9% 2x write_verilog (1 sec), ...
+Elapsed time: 0:14.35[h:]min:sec. CPU time: user 13.66 sys 0.63 (99%). Peak memory: 263500KB.
+mkdir -p ./results/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7 ./logs/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7 ./reports/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7
+cp results/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/1_1_yosys.v results/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/1_synth.v
+mkdir -p ./results/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7 ./logs/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7 ./reports/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7
+cp /home/user/micro2022tutorial/exercise5/task2_results/20261210_143309/hist_buffer_asap7/constraint.sdc results/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/1_synth.sdc
+(/usr/bin/time -f 'Elapsed time: %E[h:]min:sec. CPU time: user %U sys %S (%P). Peak memory: %MKB.' /home/user/micro2022tutorial/OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad -exit -no_init  ./scripts/floorplan.tcl -metrics ./logs/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/2_1_floorplan.json) 2>&1 | tee ./logs/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/2_1_floorplan.log
+OpenROAD v2.0-4994-g0d653c681 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0222] Reading LEF file: ./platforms/asap7/lef/asap7_tech_1x_201209.lef
+[INFO ODB-0223]     Created 24 technology layers
+[INFO ODB-0224]     Created 9 technology vias
+[INFO ODB-0226] Finished LEF file:  ./platforms/asap7/lef/asap7_tech_1x_201209.lef
+[INFO ODB-0222] Reading LEF file: ./platforms/asap7/lef/asap7sc7p5t_27_R_1x_201211.lef
+[INFO ODB-0225]     Created 212 library cells
+[INFO ODB-0226] Finished LEF file:  ./platforms/asap7/lef/asap7sc7p5t_27_R_1x_201211.lef
+number instances in verilog is 26964
+[WARNING IFP-0028] Core area lower left (1.000, 1.000) snapped to (1.026, 1.080).
+[INFO IFP-0001] Added 325 rows of 1627 sites.
+[INFO RSZ-0026] Removed 2679 buffers.
+Default units for flow
+ time 1ps
+ capacitance 1fF
+ resistance 1kohm
+ voltage 1v
+ current 1mA
+ power 1pW
+ distance 1um
+
+==========================================================================
+floorplan final report_tns
+--------------------------------------------------------------------------
+tns 0.00
+
+==========================================================================
+floorplan final report_wns
+--------------------------------------------------------------------------
+wns 0.00
+
+==========================================================================
+floorplan final report_worst_slack
+--------------------------------------------------------------------------
+worst slack 910.95
+
+==========================================================================
+floorplan final report_checks -path_delay min
+--------------------------------------------------------------------------
+Startpoint: _51647_ (falling edge-triggered flip-flop clocked by core_clock')
+Endpoint: _51647_ (falling edge-triggered flip-flop clocked by core_clock')
+Path Group: core_clock
+Path Type: min
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock' (fall edge)
+                          0.00    0.00   clock network delay (ideal)
+                  0.00    0.00    0.00 v _51647_/CLK (DFFLQNx1_ASAP7_75t_R)
+                 16.81   37.16   37.16 v _51647_/QN (DFFLQNx1_ASAP7_75t_R)
+     2    1.37                           _02267_ (net)
+                 16.81    0.00   37.16 v _33728_/A1 (AOI21x1_ASAP7_75t_R)
+                  9.65    8.49   45.65 ^ _33728_/Y (AOI21x1_ASAP7_75t_R)
+     1    0.56                           _07536_ (net)
+                  9.65    0.00   45.65 ^ _51647_/D (DFFLQNx1_ASAP7_75t_R)
+                                 45.65   data arrival time
+
+                  0.00    0.00    0.00   clock core_clock' (fall edge)
+                          0.00    0.00   clock network delay (ideal)
+                          0.00    0.00   clock reconvergence pessimism
+                                  0.00 v _51647_/CLK (DFFLQNx1_ASAP7_75t_R)
+                          5.38    5.38   library hold time
+                                  5.38   data required time
+-----------------------------------------------------------------------------
+                                  5.38   data required time
+                                -45.65   data arrival time
+-----------------------------------------------------------------------------
+                                 40.27   slack (MET)
+
+
+
+==========================================================================
+floorplan final report_checks -path_delay max
+--------------------------------------------------------------------------
+Startpoint: read_addr[0] (input port clocked by core_clock)
+Endpoint: _53891_ (falling edge-triggered flip-flop clocked by core_clock')
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                       1600.00 1600.00 v input external delay
+                  0.00    0.00 1600.00 v read_addr[0] (in)
+  2732 2352.75                           read_addr[0] (net)
+                  0.00    0.00 1600.00 v _39199_/A (INVx1_ASAP7_75t_R)
+               10691.79 4729.66 6329.66 ^ _39199_/Y (INVx1_ASAP7_75t_R)
+  2133 1810.60                           _17055_ (net)
+               10691.79    0.00 6329.66 ^ _41954_/A1 (OA21x2_ASAP7_75t_R)
+                195.08  604.46 6934.12 ^ _41954_/Y (OA21x2_ASAP7_75t_R)
+     1    0.64                           _19806_ (net)
+                195.08    0.00 6934.12 ^ _41955_/B (OA21x2_ASAP7_75t_R)
+                 11.21   31.74 6965.86 ^ _41955_/Y (OA21x2_ASAP7_75t_R)
+     1    1.08                           _19807_ (net)
+                 11.21    0.00 6965.86 ^ _41956_/A2 (OAI21x1_ASAP7_75t_R)
+                235.20    8.00 6973.86 v _41956_/Y (OAI21x1_ASAP7_75t_R)
+     1    1.08                           _19808_ (net)
+                235.20    0.00 6973.86 v _41958_/A2 (OAI21x1_ASAP7_75t_R)
+                111.87   29.90 7003.76 ^ _41958_/Y (OAI21x1_ASAP7_75t_R)
+     1    1.04                           _19810_ (net)
+                111.87    0.00 7003.76 ^ _41978_/A (NOR2x1_ASAP7_75t_R)
+                 29.01   26.84 7030.60 v _41978_/Y (NOR2x1_ASAP7_75t_R)
+     1    1.09                           _19830_ (net)
+                 29.01    0.00 7030.60 v _41979_/B (NOR2x1_ASAP7_75t_R)
+                 16.54   13.41 7044.01 ^ _41979_/Y (NOR2x1_ASAP7_75t_R)
+     1    1.04                           _19831_ (net)
+                 16.54    0.00 7044.01 ^ _42044_/A (NOR2x1_ASAP7_75t_R)
+                 16.55   12.66 7056.67 v _42044_/Y (NOR2x1_ASAP7_75t_R)
+     1    1.22                           _19896_ (net)
+                 16.55    0.00 7056.67 v _42182_/A1 (OAI21x1_ASAP7_75t_R)
+                 26.52   12.30 7068.97 ^ _42182_/Y (OAI21x1_ASAP7_75t_R)
+     1    1.22                           _20034_ (net)
+                 26.52    0.00 7068.97 ^ _42466_/A1 (AOI21x1_ASAP7_75t_R)
+                 11.89   10.02 7078.99 v _42466_/Y (AOI21x1_ASAP7_75t_R)
+     1    0.62                           _09780_ (net)
+                 11.89    0.00 7078.99 v _53891_/D (DFFLQNx1_ASAP7_75t_R)
+                               7078.99   data arrival time
+
+                  0.00 8000.00 8000.00   clock core_clock' (fall edge)
+                          0.00 8000.00   clock network delay (ideal)
+                          0.00 8000.00   clock reconvergence pessimism
+                               8000.00 v _53891_/CLK (DFFLQNx1_ASAP7_75t_R)
+                        -10.07 7989.93   library setup time
+                               7989.93   data required time
+-----------------------------------------------------------------------------
+                               7989.93   data required time
+                               -7078.99   data arrival time
+-----------------------------------------------------------------------------
+                                910.95   slack (MET)
+
+
+
+==========================================================================
+floorplan final report_checks -unconstrained
+--------------------------------------------------------------------------
+Startpoint: read_addr[0] (input port clocked by core_clock)
+Endpoint: _53891_ (falling edge-triggered flip-flop clocked by core_clock')
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                       1600.00 1600.00 v input external delay
+                  0.00    0.00 1600.00 v read_addr[0] (in)
+  2732 2352.75                           read_addr[0] (net)
+                  0.00    0.00 1600.00 v _39199_/A (INVx1_ASAP7_75t_R)
+               10691.79 4729.66 6329.66 ^ _39199_/Y (INVx1_ASAP7_75t_R)
+  2133 1810.60                           _17055_ (net)
+               10691.79    0.00 6329.66 ^ _41954_/A1 (OA21x2_ASAP7_75t_R)
+                195.08  604.46 6934.12 ^ _41954_/Y (OA21x2_ASAP7_75t_R)
+     1    0.64                           _19806_ (net)
+                195.08    0.00 6934.12 ^ _41955_/B (OA21x2_ASAP7_75t_R)
+                 11.21   31.74 6965.86 ^ _41955_/Y (OA21x2_ASAP7_75t_R)
+     1    1.08                           _19807_ (net)
+                 11.21    0.00 6965.86 ^ _41956_/A2 (OAI21x1_ASAP7_75t_R)
+                235.20    8.00 6973.86 v _41956_/Y (OAI21x1_ASAP7_75t_R)
+     1    1.08                           _19808_ (net)
+                235.20    0.00 6973.86 v _41958_/A2 (OAI21x1_ASAP7_75t_R)
+                111.87   29.90 7003.76 ^ _41958_/Y (OAI21x1_ASAP7_75t_R)
+     1    1.04                           _19810_ (net)
+                111.87    0.00 7003.76 ^ _41978_/A (NOR2x1_ASAP7_75t_R)
+                 29.01   26.84 7030.60 v _41978_/Y (NOR2x1_ASAP7_75t_R)
+     1    1.09                           _19830_ (net)
+                 29.01    0.00 7030.60 v _41979_/B (NOR2x1_ASAP7_75t_R)
+                 16.54   13.41 7044.01 ^ _41979_/Y (NOR2x1_ASAP7_75t_R)
+     1    1.04                           _19831_ (net)
+                 16.54    0.00 7044.01 ^ _42044_/A (NOR2x1_ASAP7_75t_R)
+                 16.55   12.66 7056.67 v _42044_/Y (NOR2x1_ASAP7_75t_R)
+     1    1.22                           _19896_ (net)
+                 16.55    0.00 7056.67 v _42182_/A1 (OAI21x1_ASAP7_75t_R)
+                 26.52   12.30 7068.97 ^ _42182_/Y (OAI21x1_ASAP7_75t_R)
+     1    1.22                           _20034_ (net)
+                 26.52    0.00 7068.97 ^ _42466_/A1 (AOI21x1_ASAP7_75t_R)
+                 11.89   10.02 7078.99 v _42466_/Y (AOI21x1_ASAP7_75t_R)
+     1    0.62                           _09780_ (net)
+                 11.89    0.00 7078.99 v _53891_/D (DFFLQNx1_ASAP7_75t_R)
+                               7078.99   data arrival time
+
+                  0.00 8000.00 8000.00   clock core_clock' (fall edge)
+                          0.00 8000.00   clock network delay (ideal)
+                          0.00 8000.00   clock reconvergence pessimism
+                               8000.00 v _53891_/CLK (DFFLQNx1_ASAP7_75t_R)
+                        -10.07 7989.93   library setup time
+                               7989.93   data required time
+-----------------------------------------------------------------------------
+                               7989.93   data required time
+                               -7078.99   data arrival time
+-----------------------------------------------------------------------------
+                                910.95   slack (MET)
+
+
+
+==========================================================================
+floorplan final report_power
+--------------------------------------------------------------------------
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             9.44e-04   3.45e-05   7.37e-07   9.80e-04  54.2%
+Combinational          5.44e-04   2.84e-04   2.00e-06   8.29e-04  45.9%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.49e-03   3.18e-04   2.74e-06   1.81e-03 100.0%
+                          82.2%      17.6%       0.2%
+
+==========================================================================
+floorplan final report_design_area
+--------------------------------------------------------------------------
+Design area 3254 u^2 42% utilization.
+
+Elapsed time: 0:02.54[h:]min:sec. CPU time: user 2.40 sys 0.10 (98%). Peak memory: 270336KB.
+(/usr/bin/time -f 'Elapsed time: %E[h:]min:sec. CPU time: user %U sys %S (%P). Peak memory: %MKB.' /home/user/micro2022tutorial/OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad -exit -no_init  ./scripts/io_placement_random.tcl -metrics ./logs/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/2_2_floorplan_io.json) 2>&1 | tee ./logs/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/2_2_floorplan_io.log
+OpenROAD v2.0-4994-g0d653c681 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+Found 0 macro blocks.
+Using 1u default distance from corners.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0007] Random pin placement.
+Elapsed time: 0:00.98[h:]min:sec. CPU time: user 0.91 sys 0.06 (99%). Peak memory: 215924KB.
+(/usr/bin/time -f 'Elapsed time: %E[h:]min:sec. CPU time: user %U sys %S (%P). Peak memory: %MKB.' /home/user/micro2022tutorial/OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad -exit -no_init  ./scripts/tdms_place.tcl -metrics ./logs/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/2_3_tdms.json) 2>&1 | tee ./logs/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/2_3_tdms_place.log
+OpenROAD v2.0-4994-g0d653c681 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+No macros found: Skipping global_placement
+Elapsed time: 0:00.98[h:]min:sec. CPU time: user 0.89 sys 0.08 (99%). Peak memory: 215672KB.
+(/usr/bin/time -f 'Elapsed time: %E[h:]min:sec. CPU time: user %U sys %S (%P). Peak memory: %MKB.' /home/user/micro2022tutorial/OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad -exit -no_init  ./scripts/macro_place.tcl -metrics ./logs/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/2_4_mplace.json) 2>&1 | tee ./logs/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/2_4_mplace.log
+OpenROAD v2.0-4994-g0d653c681 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+No macros found: Skipping macro_placement
+Elapsed time: 0:01.02[h:]min:sec. CPU time: user 0.90 sys 0.11 (99%). Peak memory: 214848KB.
+(/usr/bin/time -f 'Elapsed time: %E[h:]min:sec. CPU time: user %U sys %S (%P). Peak memory: %MKB.' /home/user/micro2022tutorial/OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad -exit -no_init  ./scripts/tapcell.tcl -metrics ./logs/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/2_5_tapcell.json) 2>&1 | tee ./logs/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/2_5_tapcell.log
+OpenROAD v2.0-4994-g0d653c681 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO-FLOW] Tap and End Cap cell insertion
+[INFO-FLOW]   TAP Cell          : TAPCELL_ASAP7_75t_R
+[INFO-FLOW]   ENDCAP Cell       : TAPCELL_ASAP7_75t_R
+[INFO-FLOW]   TAP Cell Distance : 25
+[INFO TAP-0004] Inserted 650 endcaps.
+[INFO TAP-0005] Inserted 490 tapcells.
+Elapsed time: 0:00.99[h:]min:sec. CPU time: user 0.92 sys 0.04 (97%). Peak memory: 201172KB.
+(/usr/bin/time -f 'Elapsed time: %E[h:]min:sec. CPU time: user %U sys %S (%P). Peak memory: %MKB.' /home/user/micro2022tutorial/OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad -exit -no_init  ./scripts/pdn.tcl -metrics ./logs/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/2_6_pdn.json) 2>&1 | tee ./logs/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/2_6_pdn.log
+OpenROAD v2.0-4994-g0d653c681 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING PDN-1024] -verbose has been deprecated.
+[INFO PDN-0001] Inserting grid: top
+Elapsed time: 0:01.14[h:]min:sec. CPU time: user 1.07 sys 0.06 (99%). Peak memory: 219120KB.
+cp results/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/2_6_floorplan_pdn.odb results/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/2_floorplan.odb
+(/usr/bin/time -f 'Elapsed time: %E[h:]min:sec. CPU time: user %U sys %S (%P). Peak memory: %MKB.' /home/user/micro2022tutorial/OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad -exit -no_init  ./scripts/global_place_skip_io.tcl -metrics ./logs/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/3_1_place_gp_skip_io.json) 2>&1 | tee ./logs/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/3_1_place_gp_skip_io.log
+OpenROAD v2.0-4994-g0d653c681 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: 54 270
+[INFO GPL-0004] CoreAreaLxLy: 1026 1080
+[INFO GPL-0005] CoreAreaUxUy: 88884 88830
+[INFO GPL-0006] NumInstances: 25425
+[INFO GPL-0007] NumPlaceInstances: 24285
+[INFO GPL-0008] NumFixedInstances: 1140
+[INFO GPL-0009] NumDummyInstances: 0
+[INFO GPL-0010] NumNets: 24329
+[INFO GPL-0011] NumPins: 83220
+[INFO GPL-0012] DieAreaLxLy: 0 0
+[INFO GPL-0013] DieAreaUxUy: 89919 89919
+[INFO GPL-0014] CoreAreaLxLy: 1026 1080
+[INFO GPL-0015] CoreAreaUxUy: 88884 88830
+[INFO GPL-0016] CoreArea: 7709539500
+[INFO GPL-0017] NonPlaceInstsArea: 33242400
+[INFO GPL-0018] PlaceInstsArea: 4669988580
+[INFO GPL-0019] Util(%): 60.84
+[INFO GPL-0020] StdInstsArea: 4669988580
+[INFO GPL-0021] MacroInstsArea: 0
+[ERROR GPL-0302] Use a higher -density or re-floorplan with a larger core area.
+Given target density: 0.50
+Suggested target density: 0.61
+Error: global_place_skip_io.tcl, 30 GPL-0302
+Command exited with non-zero status 1
+Elapsed time: 0:00.99[h:]min:sec. CPU time: user 0.87 sys 0.11 (99%). Peak memory: 233420KB.
+make: *** [Makefile:476: results/asap7/hist_buffer/task2_20261210_143309_hist_buffer_asap7/3_1_place_gp_skip_io.odb] Error 1

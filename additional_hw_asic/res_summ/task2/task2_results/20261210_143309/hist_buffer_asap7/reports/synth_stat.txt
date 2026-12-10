@@ -1,0 +1,48 @@
+
+24. Printing statistics.
+
+=== hist_buffer ===
+
+   Number of wires:              26958
+   Number of wire bits:          27008
+   Number of public wires:          16
+   Number of public wire bits:      66
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              26964
+     AND2x2_ASAP7_75t_R             50
+     AND2x4_ASAP7_75t_R              3
+     AND3x1_ASAP7_75t_R             54
+     AO21x1_ASAP7_75t_R           4567
+     AO22x1_ASAP7_75t_R              1
+     AOI211x1_ASAP7_75t_R          272
+     AOI21x1_ASAP7_75t_R           474
+     AOI221x1_ASAP7_75t_R           13
+     BUFx12f_ASAP7_75t_R            31
+     BUFx2_ASAP7_75t_R            1949
+     BUFx3_ASAP7_75t_R             366
+     BUFx4_ASAP7_75t_R              70
+     BUFx4f_ASAP7_75t_R             62
+     BUFx5_ASAP7_75t_R              41
+     BUFx6f_ASAP7_75t_R            160
+     DFFLQNx1_ASAP7_75t_R         4893
+     HAxp5_ASAP7_75t_R               4
+     INVx1_ASAP7_75t_R             810
+     INVx2_ASAP7_75t_R              12
+     INVx3_ASAP7_75t_R               2
+     NAND2x1_ASAP7_75t_R           949
+     NAND2x2_ASAP7_75t_R             9
+     NAND3x1_ASAP7_75t_R             2
+     NOR2x1_ASAP7_75t_R           6169
+     NOR2x2_ASAP7_75t_R             50
+     OA21x2_ASAP7_75t_R           2381
+     OAI21x1_ASAP7_75t_R          2988
+     OAI22x1_ASAP7_75t_R            21
+     OR2x2_ASAP7_75t_R             468
+     OR3x1_ASAP7_75t_R              90
+     OR3x2_ASAP7_75t_R               2
+     XOR2x2_ASAP7_75t_R              1
+
+   Chip area for module '\hist_buffer': 3478.408920
+

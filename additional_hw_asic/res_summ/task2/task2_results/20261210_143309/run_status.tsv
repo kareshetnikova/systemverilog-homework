@@ -1,0 +1,7 @@
+Design	Platform	Period	Units	Frequency_MHz	Status
+alu	sky130hd	7	ns	142.857	SUCCESS
+alu	nangate45	7	ns	142.857	SUCCESS
+alu	asap7	7000	ps	142.857	SUCCESS
+hist_buffer	sky130hd	8	ns	125.000	FAILED
+hist_buffer	nangate45	8	ns	125.000	SUCCESS
+hist_buffer	asap7	8000	ps	125.000	FAILED

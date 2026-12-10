@@ -1,0 +1,217 @@
+OpenROAD v2.0-4994-g0d653c681 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0222] Reading LEF file: ./platforms/asap7/lef/asap7_tech_1x_201209.lef
+[INFO ODB-0223]     Created 24 technology layers
+[INFO ODB-0224]     Created 9 technology vias
+[INFO ODB-0226] Finished LEF file:  ./platforms/asap7/lef/asap7_tech_1x_201209.lef
+[INFO ODB-0222] Reading LEF file: ./platforms/asap7/lef/asap7sc7p5t_27_R_1x_201211.lef
+[INFO ODB-0225]     Created 212 library cells
+[INFO ODB-0226] Finished LEF file:  ./platforms/asap7/lef/asap7sc7p5t_27_R_1x_201211.lef
+number instances in verilog is 26964
+[WARNING IFP-0028] Core area lower left (1.000, 1.000) snapped to (1.026, 1.080).
+[INFO IFP-0001] Added 325 rows of 1627 sites.
+[INFO RSZ-0026] Removed 2679 buffers.
+Default units for flow
+ time 1ps
+ capacitance 1fF
+ resistance 1kohm
+ voltage 1v
+ current 1mA
+ power 1pW
+ distance 1um
+
+==========================================================================
+floorplan final report_tns
+--------------------------------------------------------------------------
+tns 0.00
+
+==========================================================================
+floorplan final report_wns
+--------------------------------------------------------------------------
+wns 0.00
+
+==========================================================================
+floorplan final report_worst_slack
+--------------------------------------------------------------------------
+worst slack 910.95
+
+==========================================================================
+floorplan final report_checks -path_delay min
+--------------------------------------------------------------------------
+Startpoint: _51647_ (falling edge-triggered flip-flop clocked by core_clock')
+Endpoint: _51647_ (falling edge-triggered flip-flop clocked by core_clock')
+Path Group: core_clock
+Path Type: min
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock' (fall edge)
+                          0.00    0.00   clock network delay (ideal)
+                  0.00    0.00    0.00 v _51647_/CLK (DFFLQNx1_ASAP7_75t_R)
+                 16.81   37.16   37.16 v _51647_/QN (DFFLQNx1_ASAP7_75t_R)
+     2    1.37                           _02267_ (net)
+                 16.81    0.00   37.16 v _33728_/A1 (AOI21x1_ASAP7_75t_R)
+                  9.65    8.49   45.65 ^ _33728_/Y (AOI21x1_ASAP7_75t_R)
+     1    0.56                           _07536_ (net)
+                  9.65    0.00   45.65 ^ _51647_/D (DFFLQNx1_ASAP7_75t_R)
+                                 45.65   data arrival time
+
+                  0.00    0.00    0.00   clock core_clock' (fall edge)
+                          0.00    0.00   clock network delay (ideal)
+                          0.00    0.00   clock reconvergence pessimism
+                                  0.00 v _51647_/CLK (DFFLQNx1_ASAP7_75t_R)
+                          5.38    5.38   library hold time
+                                  5.38   data required time
+-----------------------------------------------------------------------------
+                                  5.38   data required time
+                                -45.65   data arrival time
+-----------------------------------------------------------------------------
+                                 40.27   slack (MET)
+
+
+
+==========================================================================
+floorplan final report_checks -path_delay max
+--------------------------------------------------------------------------
+Startpoint: read_addr[0] (input port clocked by core_clock)
+Endpoint: _53891_ (falling edge-triggered flip-flop clocked by core_clock')
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                       1600.00 1600.00 v input external delay
+                  0.00    0.00 1600.00 v read_addr[0] (in)
+  2732 2352.75                           read_addr[0] (net)
+                  0.00    0.00 1600.00 v _39199_/A (INVx1_ASAP7_75t_R)
+               10691.79 4729.66 6329.66 ^ _39199_/Y (INVx1_ASAP7_75t_R)
+  2133 1810.60                           _17055_ (net)
+               10691.79    0.00 6329.66 ^ _41954_/A1 (OA21x2_ASAP7_75t_R)
+                195.08  604.46 6934.12 ^ _41954_/Y (OA21x2_ASAP7_75t_R)
+     1    0.64                           _19806_ (net)
+                195.08    0.00 6934.12 ^ _41955_/B (OA21x2_ASAP7_75t_R)
+                 11.21   31.74 6965.86 ^ _41955_/Y (OA21x2_ASAP7_75t_R)
+     1    1.08                           _19807_ (net)
+                 11.21    0.00 6965.86 ^ _41956_/A2 (OAI21x1_ASAP7_75t_R)
+                235.20    8.00 6973.86 v _41956_/Y (OAI21x1_ASAP7_75t_R)
+     1    1.08                           _19808_ (net)
+                235.20    0.00 6973.86 v _41958_/A2 (OAI21x1_ASAP7_75t_R)
+                111.87   29.90 7003.76 ^ _41958_/Y (OAI21x1_ASAP7_75t_R)
+     1    1.04                           _19810_ (net)
+                111.87    0.00 7003.76 ^ _41978_/A (NOR2x1_ASAP7_75t_R)
+                 29.01   26.84 7030.60 v _41978_/Y (NOR2x1_ASAP7_75t_R)
+     1    1.09                           _19830_ (net)
+                 29.01    0.00 7030.60 v _41979_/B (NOR2x1_ASAP7_75t_R)
+                 16.54   13.41 7044.01 ^ _41979_/Y (NOR2x1_ASAP7_75t_R)
+     1    1.04                           _19831_ (net)
+                 16.54    0.00 7044.01 ^ _42044_/A (NOR2x1_ASAP7_75t_R)
+                 16.55   12.66 7056.67 v _42044_/Y (NOR2x1_ASAP7_75t_R)
+     1    1.22                           _19896_ (net)
+                 16.55    0.00 7056.67 v _42182_/A1 (OAI21x1_ASAP7_75t_R)
+                 26.52   12.30 7068.97 ^ _42182_/Y (OAI21x1_ASAP7_75t_R)
+     1    1.22                           _20034_ (net)
+                 26.52    0.00 7068.97 ^ _42466_/A1 (AOI21x1_ASAP7_75t_R)
+                 11.89   10.02 7078.99 v _42466_/Y (AOI21x1_ASAP7_75t_R)
+     1    0.62                           _09780_ (net)
+                 11.89    0.00 7078.99 v _53891_/D (DFFLQNx1_ASAP7_75t_R)
+                               7078.99   data arrival time
+
+                  0.00 8000.00 8000.00   clock core_clock' (fall edge)
+                          0.00 8000.00   clock network delay (ideal)
+                          0.00 8000.00   clock reconvergence pessimism
+                               8000.00 v _53891_/CLK (DFFLQNx1_ASAP7_75t_R)
+                        -10.07 7989.93   library setup time
+                               7989.93   data required time
+-----------------------------------------------------------------------------
+                               7989.93   data required time
+                               -7078.99   data arrival time
+-----------------------------------------------------------------------------
+                                910.95   slack (MET)
+
+
+
+==========================================================================
+floorplan final report_checks -unconstrained
+--------------------------------------------------------------------------
+Startpoint: read_addr[0] (input port clocked by core_clock)
+Endpoint: _53891_ (falling edge-triggered flip-flop clocked by core_clock')
+Path Group: core_clock
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock core_clock (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                       1600.00 1600.00 v input external delay
+                  0.00    0.00 1600.00 v read_addr[0] (in)
+  2732 2352.75                           read_addr[0] (net)
+                  0.00    0.00 1600.00 v _39199_/A (INVx1_ASAP7_75t_R)
+               10691.79 4729.66 6329.66 ^ _39199_/Y (INVx1_ASAP7_75t_R)
+  2133 1810.60                           _17055_ (net)
+               10691.79    0.00 6329.66 ^ _41954_/A1 (OA21x2_ASAP7_75t_R)
+                195.08  604.46 6934.12 ^ _41954_/Y (OA21x2_ASAP7_75t_R)
+     1    0.64                           _19806_ (net)
+                195.08    0.00 6934.12 ^ _41955_/B (OA21x2_ASAP7_75t_R)
+                 11.21   31.74 6965.86 ^ _41955_/Y (OA21x2_ASAP7_75t_R)
+     1    1.08                           _19807_ (net)
+                 11.21    0.00 6965.86 ^ _41956_/A2 (OAI21x1_ASAP7_75t_R)
+                235.20    8.00 6973.86 v _41956_/Y (OAI21x1_ASAP7_75t_R)
+     1    1.08                           _19808_ (net)
+                235.20    0.00 6973.86 v _41958_/A2 (OAI21x1_ASAP7_75t_R)
+                111.87   29.90 7003.76 ^ _41958_/Y (OAI21x1_ASAP7_75t_R)
+     1    1.04                           _19810_ (net)
+                111.87    0.00 7003.76 ^ _41978_/A (NOR2x1_ASAP7_75t_R)
+                 29.01   26.84 7030.60 v _41978_/Y (NOR2x1_ASAP7_75t_R)
+     1    1.09                           _19830_ (net)
+                 29.01    0.00 7030.60 v _41979_/B (NOR2x1_ASAP7_75t_R)
+                 16.54   13.41 7044.01 ^ _41979_/Y (NOR2x1_ASAP7_75t_R)
+     1    1.04                           _19831_ (net)
+                 16.54    0.00 7044.01 ^ _42044_/A (NOR2x1_ASAP7_75t_R)
+                 16.55   12.66 7056.67 v _42044_/Y (NOR2x1_ASAP7_75t_R)
+     1    1.22                           _19896_ (net)
+                 16.55    0.00 7056.67 v _42182_/A1 (OAI21x1_ASAP7_75t_R)
+                 26.52   12.30 7068.97 ^ _42182_/Y (OAI21x1_ASAP7_75t_R)
+     1    1.22                           _20034_ (net)
+                 26.52    0.00 7068.97 ^ _42466_/A1 (AOI21x1_ASAP7_75t_R)
+                 11.89   10.02 7078.99 v _42466_/Y (AOI21x1_ASAP7_75t_R)
+     1    0.62                           _09780_ (net)
+                 11.89    0.00 7078.99 v _53891_/D (DFFLQNx1_ASAP7_75t_R)
+                               7078.99   data arrival time
+
+                  0.00 8000.00 8000.00   clock core_clock' (fall edge)
+                          0.00 8000.00   clock network delay (ideal)
+                          0.00 8000.00   clock reconvergence pessimism
+                               8000.00 v _53891_/CLK (DFFLQNx1_ASAP7_75t_R)
+                        -10.07 7989.93   library setup time
+                               7989.93   data required time
+-----------------------------------------------------------------------------
+                               7989.93   data required time
+                               -7078.99   data arrival time
+-----------------------------------------------------------------------------
+                                910.95   slack (MET)
+
+
+
+==========================================================================
+floorplan final report_power
+--------------------------------------------------------------------------
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             9.44e-04   3.45e-05   7.37e-07   9.80e-04  54.2%
+Combinational          5.44e-04   2.84e-04   2.00e-06   8.29e-04  45.9%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.49e-03   3.18e-04   2.74e-06   1.81e-03 100.0%
+                          82.2%      17.6%       0.2%
+
+==========================================================================
+floorplan final report_design_area
+--------------------------------------------------------------------------
+Design area 3254 u^2 42% utilization.
+
+Elapsed time: 0:02.54[h:]min:sec. CPU time: user 2.40 sys 0.10 (98%). Peak memory: 270336KB.
